@@ -1,10 +1,28 @@
 {
- "updatedAt": 1798153272132,
+ "updatedAt": 1798153694333,
  "topics": [
   {
    "search": "Tamil Nadu OR தமிழ்நாடு",
-   "checkedAt": 1798148040040,
+   "checkedAt": 1798153689654,
    "reports": [
+    {
+     "title": "Krishca targets Rs 1,250 crore revenue at full facility utilisation",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmx0OFNqTkRDeWdIdno0SFhMMHdwd3hPQVBFVkZLU01aWVNKWnNuTlNXbG9SWDZrOFRIaC1mSEFKZ3lhWmt5Wm1PMlk0WE9Od0F6czNPYVo3b0tfbTdyRmxyWkg5bUVKZThkWklFYnJaWF9wMWJ4TUpueUVoeVBhcjZ4MFU3Qm9DTk00U1diWEZRZVRUMUdrUA",
+     "source": "Multibagg AI",
+     "publishedAt": 1798151939000
+    },
+    {
+     "title": "Krishca Starts 60,000-TPA Cold Rolling Output in Tamil Nadu",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcS1RUG5LTzJlYkJQYXBGak83S1NaVG1LbGEzQzZCdWYtaS1hXzg2WWpJeXdqOENoTnpVZVJwcUkwckRPZnZFdzNFQUVZWU1UVDUtYjdON1Y5WFhsQ3RRTEd6SnRBQy0xQVNBNld6bDNuQ3Zvby11NG00QlloZE40QUNWZUdSTUU2dEhFeDN4Z1l3UXdfemxPMFNRTXdkNndnZ1BuYQ",
+     "source": "Multibagg AI",
+     "publishedAt": 1798151939000
+    },
+    {
+     "title": "Cauvery is Tamil Nadu's lifeline issue, everyone united on it: AMMK's",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2xYakRFSW0yb0ZiVFI5RTZKMmxKNkp6UkpObTdfWDBRd1FQSFIybEtoSUo0MF8xdGtnanVncU1uX09ZQWdQclVPcmNUbXRxbHJuVzFSTmo5THZod3pyaXhwbXRnN1diWFRWRzcxMG1EY3VMSEZrQkNCRGtESVRBTVp2QTI5ZkNieGpXNnFYX0JRQnZwNVhGWUExUUhFTl8zdGpoRFFfeFFzZktuNV9vOXVxYUE3NERUbXlKYWxBd24xVmVnbm5UcQ",
+     "source": "Magzter",
+     "publishedAt": 1798151427000
+    },
     {
      "title": "Rs 63 Crore Loan Fraud In Tamil Nadu: Trust Accused Of Using Students’ Aadhaar Details To Obtain Dairy Loans",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEMtTkk5cmR5Mlo4WE1haVpFTHNxLVo4cVFhMEQtb056Yjk3TFRGZXhhUUdTNGVfOFRITGNXYWY1ZHQ3OXQ0Yi1pQzRvNjRHdm13Z2VHbHBPS0RNYUQ5eHF5WHBXU19SSjNYUlVxN1dEWmVULS1EOUp1UzRQZ19nclFNWmJZa2JFU2lXOWdOVWsyaXRHSnhhZXdWM0NSMkl2eDd5MDl2eDNON2FOUEFpTFI2WnhYREtnZjNz0gHAAUFVX3lxTE5fb2VNZTlPM19nb2ZIOVY4dldRWThDUFhyOTZsNk5XMmZyb0JHbkd1ekRpRHhncGNJSVc4ZE9HbkdydUg5TC0wSkNsRXFvU0tIM1NuQlJIalBibEZtYVB3WXQxanlqVm50THZzRlZSd3NIU3lfTHI2TG5rTDVWaEp4cDNmQUJQdDBPWWxEdFY0T0VlYkpxbjd4MkVma0NONTFHZERta0tHTnU3V05HTFZmNmhvMnhYSERXbFZtMlYyVA",
@@ -24,16 +42,28 @@
      "publishedAt": 1798139383000
     },
     {
-     "title": "Tamil Nadu reshuffles senior IAS officers across key departments",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFR5Y19DMDloRjljdF9VNjJoOHNjMHZobGxENFdmRUVFYS1KLXBfalBKUVVqdmhlUjJVQWZ0eFpQV296aVA2c0hjdUVxb1dzQ0lrMVBpZTlvZGwybzZrNVY3ZXgyRm5jUE9XQTFDNWZFZ3FHN0xYNFlsSklLX19vNmc5Y0RONHlhT3FQUC1uemNZSl81TG1tXzVFQVVnXzY3cEQxMnBkZjlSRnowTmc",
-     "source": "NewsBytes",
-     "publishedAt": 1798139156000
+     "title": "Assembly elections: Bengal voter turnout crosses 62%, TN nears 57% by 1 pm",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaU1KZjFhRXg0Y1BEN3ZjZVdRdzFna1BUUC1jSFlOSEJYWlpCLUJLQXJNaFBIa1BkRGdVajh5SXh3X2VBU0hweXFUOUQ2OVJHUXB6ZFhWNXFpa20wZnQ4RGZSTFhkeE4wMFNBQkpaUzlVaTVCN2g2SEJDQjg4VnM0WXc2Y0N4Nk1MNGhLWndnZThEanM",
+     "source": "DD News",
+     "publishedAt": 1798139261000
+    },
+    {
+     "title": "Assembly elections: Voter turnout in West Bengal hits 89.93%, Tamil Nadu at 82.24% by 5 pm",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEpUZm1Db3REZElFWDhpRVdZOFNhdy05ZG9VS0dGNWNPVU9NeUEwQnFlSUROVHBYU09LNTVPc0xvWjlKalMxeHJkQUhsQ1B4QXpubFVuRWxvaEl1QTBQVmhNZ0RTb3ZIdENVUmowbjJzTEtyaVBHSUpIZ040b25vV0xwT01qdWhUTERmLUhmYi16UzRVbFpSMGpmYkF0Zw",
+     "source": "DD News",
+     "publishedAt": 1798139240000
     },
     {
      "title": "T.N. govt. reshuffles IAS officers",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVldmN3gyZU03UHpnZnQ1TUxwNmNJb3dMWmlVSWxOQnY3Z0NtTGZocUJOWnVESDlXeTU3TTdGcFZRZGRnWkFxWXJWVlBlWmFLcnF3UEhvT2l1YkJxMzRZWGdWYndmVVN2RHBreHNGOWYxS241NGhDVjdQMXZZUFY0WjJWcTd3TEhXRVRUTTA2TEZ2NzJSaThpbV8wcjFaUC1rM0J30gGqAUFVX3lxTE0yYl9LaXlkZzY4czVXTTdYcWlkNEtCZ0pyNkwtQUdlZkNHV1p2SEVXRGVMNUdzc3JSQmZTZkh0cUNEVXhvYWxBVnlibFJQVWdNNElZYnRTOTBMTGtVdXF1aGJTdUp1ZmVFS09sZERDUUFsWVhpSHZTM1c3RGJzdjY5RDVNSzJyc1hFcmRGLUk4S3N4TEpEa2Nob0M2cjBnRm1ZZU81a29YY09B",
      "source": "The Hindu",
      "publishedAt": 1798138114000
+    },
+    {
+     "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTMwU0lhaHVxa0Mwa1Z5OFFRM3EwcVNoaEV4bUNvTUtLbk5sRGg5VXg5NVozUUhFOTRhbGN6d3pneThCbUljdFN1MVMweUlSQVFpMEc2T3lxd1pod3J5anpGR2N1TWszaWdBQTVBcnRkOTBaSTFWSXh5Ml9IZDYwa2Z4a21ULWszb1NMc1lzZ3hicERBOVVyRjVvQkpIcXlaOGFiaDBwYnRqOTYzZ1VGRUhxdTlMQjTSAb8BQVVfeXFMTnJrM2Q4VmVIRVBjZUJkVHJSR0VOMm1yUi03SFgwOHN4MU9lUTlpRlZsaUhYd0hKY0t2Nm1ZdWlwSm5taGdxenBvQWhTSDkzTWwyWF9USVJwVnVjLV9ONElrWFVrX1Q1ZU1YRk5nU2N2Rl90QzlsYW9Udm9ySU8zeWpRQXgtQi1zSEVfT0pTWnBJb3RJWEJDM2FNUzE4LTBiRmU2ZnhtX3ctX0U0bHRmWXpjSzAxalVFS3F4akU3emc",
+     "source": "NDTV",
+     "publishedAt": 1798136273000
     },
     {
      "title": "Tamil Nadu Dig Reveals Burial Urns, Peacock Pottery and Coins",
@@ -70,12 +100,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGtXdWpmNkU3c3JRR295NklUai1UZllXMEx4VHdKdTNuN1lDcmxYc0x1bDZ2UHE0cmltb0lvTWREZGdBXy1ienhXcEV1S29mYU94LVdWamdOUFFkd0xQNmJtbXVkMVB0NUs0RmVNRU9MQW9QS3MxdHd2NkQ5emc3VW1HQzhlZWk3dVJEN2EtSzN1YzJFVzZPTFdQSGE3VFpsMDVqLUVQU29wblJtYVkwVC1oSDlpeE1FOGxrQk8yVXA0a2ZjWHJ1ZTJIYmJxclYwLUdtU0pQclZCXzk1dGfSAesBQVVfeXFMTmE5SERETnhYcUR5VC1FU1Y5R2lkYkIySXJFSVBiTjdBa1VEbGRCSXYtNmk3dXcyVmZNd05WLWNzUnJYY0ljT3l5WjBpSmtoWWxPbG5mXzVXdjVQN1hXRkZubWJvODZ2U0ZfYnZ3U2tRZ0p1enB6YXhOYVlMLW9wZjRMT0hUNVRDeDh0VVh3WGozX1Y4MXBpWFV1UGtuYnp5UXRERUxET1hPNEJNd01yYW1RYXVnaEZkRDhHNTc4bnY4OEl0ak4zaVpaZ2RHVTBnNTZ2M2xqQkNlSzUyU0h2c1VhWFJGYjVaaE9ZYw",
      "source": "DT Next",
      "publishedAt": 1798131428000
-    },
-    {
-     "title": "T.N. govt. begins process to convert short-term farm loans into medium-term loans in 24 drought-hit districts",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUJhVnU2RGdJYXc0V3RZQ3hkR1didEs4cjVQakRwVkNSWE5fc01KUXh1aGZmT1ZzRUZJNE0xTGhKRVVaYTJicVdRcVY4SGhFMEcxend1dGllWlhKTGoyUmNFaUlzWDhGN2xFTFRXU0VMNVpiQWR0bklJb1hqdVh1OTVySHVzRkJlMGJvLWwtaVF2WkdhM0xJbDZXREJEM205T2U1VS1OWUZ5WWt1V1pyZThlenlJbmJ6aDhJWnpWakx2WXUzY3psM09hYzJzRTNTNWNNSjlDZzNLV0FOTDlFNmVIckE5dklqVTBQZnQxQ19xblB3eThYUGhYSFF1WmlRRXYwZFZCWdIBjgJBVV95cUxOalVjV2Zmbk1ZbVhyR0JDV093cGNyNnJRd0RoMzB5Z1NXZVIxRUJjVXZiUjFWTFNabG5oVlM2UXgzZ2lfbURNbHlUMG4zUkFwYm1UX1FNQkJGOXpkS2RoWmMxZ0FkaXZ0QlBLNkdQMHk3bXYzSDJEeU5NbkhSVFd0MjRLOXp6RlBWOG1WYzBwZElycUtRaDVmVl9EZXIzTDRWSUp6VFg1MGVQZTZRN0tqY19pX1dKZzl3TmZoNTFCUzRqV2xwdlhaMk1NaW1ySlltLVduejRPMS1tdFpuZjFJQW5aU2pXVzctV2NOQWE0eWlxaW0xR1hrcUtfdVkycVROdTgyNTJFay1BalRiVGc",
-     "source": "The Hindu",
-     "publishedAt": 1798130790000
     },
     {
      "title": "Tamil Nadu schools to get 11-day winter vacation - News Today | First with the news",
@@ -264,12 +288,6 @@
      "publishedAt": 1798114893000
     },
     {
-     "title": "Cricket match squads | CSG vs NRK, 3rd Match, Tamil Nadu Premier League 2026",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHM2N185RjdnV0VYYVNCbE84QVJTNG5IY3NYdmhTUjhGV01MYUE4czhRVU1ld3pQVmpUOTU0REFJYWFPNjZlUm81UmE2aktzREdFWUxoVVV1S3otZFdxdnFFNTRTRUk3WmxDdHRSWWpHdHJFQ1d1UDhWQjRSZGRmVGJiTjhBZGhTSWJWM2FSNGEwa0h5bVNVU0NneDlKVGItX1hET0g5OA",
-     "source": "Cricbuzz",
-     "publishedAt": 1798114806000
-    },
-    {
      "title": "Tamil Nadu CM Vijay considering demand for separate state flag, says minister | India News",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2hjTUM3R05QYS1wTnZwQnNZWHZPX2IydEdvMHZDd0FLU2dWQmdRRU4yRUlTeTFDd1FGVUlSYmFFblA2SzMtQ0wxNG9wYUs0dm4xSGs4SDJvb1dQU3J3UFVZbERBYW1FOGhqYUZhamZ5bUJEZjdhODJWYkFEVHNLakFXbjRZaURWU1M2NlQ0eDJvYko2YlhITnlBY0cwTjNYcC1USm9QXzRlTFV1VVNsNnZhWnZrd3YxNmtLNmhvNlBOTjJVVFZKc1VrTy1KaHdFSHp5WEZ0bE5sT1Y1NVHSAeMBQVVfeXFMUHRGV2w5UGdWckx4NjNXS0tJNmJ3VDloUXl2ZE42QzBpVmVQVGI0a1Z4TktkSTlJdDh5d0VlTGpWSkhuYWlQWDZ0R09iWlNEM1NueTYzNERFdDJKRDFkU0h2R3ZsNE10cVNFa1IzaDJNY0lyMjV6eUItbTJqVktTTjVTNm53Y2NRMGNpNG9sLVF5NGp4enpFZ1RmcnNvdXcxNGxLNm1iS1dtelpGQVVQLU92VWJkOVJhZ0Zza1pkLUJScURkcjlxNmNVZnFPT1pBNG8zZFZqUHM4aFRvdFlaMFdqUlk",
      "source": "Hindustan Times",
@@ -280,12 +298,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXJFZVpIa1hFVUZSRHd3dGI0OWpmYWgtb1pkVnUydlI4Q3BnYkQxTGZKcUtFOVdVRy1leXROVldIUTJpa2RWTDBMSTdKR1o4OHJYa3VQSnlsQkN1RnNxZURPVnc3OEtBOW5WNGJlUGw2UkEzdmtIMmx1THRjVTRwUFkzWXk4eGhJNl94a3RUOThWQklsMmhJd1JFTV9BOWJvc3BQdjMxSXR0QkplNExJczE4SHRFVU1ROFRpeUkxcGVhWXRBQzI1b1U0N0FFZEZEd2xrUlJiRTJIX21GanltN3IzNzQzWFh2NHlNLVZmNjJ1QWxDdHBV0gH8AUFVX3lxTE9OUHJ4VGFGVUNIQXBDVjZNdU9sQl9RRm9uaHJxTUN1cGFOWFh0U01zVkhfc3lDMGhpOWVUVUtYT3VRcTZYZ2gtbVRiWENETEdOVnlQcUJSbTAyUTh3bEc4ZEZRRVNfbXI0eG5tcE50QXJ3Z0FELVhCZE5PN0pjaVI5SmF1cndVRlQ3ZXduazBlbFVOU2txUjBYZFlsbmFhQTFRS0hkM0pLNUpSRUh0SElzdkNvMTJxSHl3VEJReUcyUjBKRHFUekMwNHFwMFJLeWM0YlBfc1VSbGp3QWNxNU1GWEo0MEZIa3hTRkhKX0dMelJGQ05XUUFUdjIyTw",
      "source": "ETV Bharat",
      "publishedAt": 1798112660000
-    },
-    {
-     "title": "Gold Rate Today in Tamil Nadu (24 Dec 2026)",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4d1FDNEQ2dlFBQTlDNWJ2Tnlza1NwdTFxLUgtak56bE1QT055NzdCTFV6U2ZmdmZTQmFMSThJQVdZOVMyTVVqNDNFN3J1T2xtOWk4MjkzNXlNRVlTY0VkbzhKWHZCdmxqUUNDcEhYY3pTZlVC",
-     "source": "Kotak Neo",
-     "publishedAt": 1798112219000
     },
     {
      "title": "'Another day, another investment gone': ACME pulls out of Rs 52,474 crore Tamil Nadu project, BJP targets Vijay govt",
@@ -354,28 +366,10 @@
      "publishedAt": 1798109181000
     },
     {
-     "title": "Minister Vanni Arasu backs demand for separate flag for Tamil Nadu",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3QxWlkzYVpiV3VrSG41bnp2TWpNdjBLOTFUTkFiM0hBOWwxWmkzTUVwbkpVN0E2TG1fcjZLQV9PS1lLU1pua0lPMTN1MHVJU2Jud0I0OGlMdmhNd2lHQi1oMzZPTjZYQzBLM0dySTItTjBPRE1yUzNpNEhWa3ZSZnBocWRhSmhhVWRmV3J1RnZBVVNQV1F5QU8xbGdHQjN6WC1nWlJ2NzBORDAxNUJRcFBtX1FmaTIwekZTV21YWW00NWFJdUdEZ0ptMDJESEh4TGfSAdgBQVVfeXFMTzA4Ty1kaWdTY3J0TGVPTTJEXy00T2RNNFFmN2c2OGZBa2tseDRqVWY2b1JYUTY3RVFrSnRVX1UwdEluTDkyeUVuR0UtTHpRME16T1dQeG5jdjNFbTF5cnVUVkxXWU1iSFEyQUp0LUFGdmswb1AxcU5jODdPaXBEVHBYcThCY0tvQzl6X21zYnRJSkpDeDBuQW1KODFlaWFrQ0xneHZRSnI4dmVuWEZUa0ozaC1BeFpsV3labzJCR25NbHRka29RWm1mRkNKU2NqQ2ljMDg0Snho",
-     "source": "The Hindu",
-     "publishedAt": 1798109152000
-    },
-    {
-     "title": "Heavy rain forecast for nine Tamil Nadu districts till September 20",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEt2VUp1cEZaUG9PXzlUQl90SGVWbHREQXdNMVlNWnNQdmQweHU5RUpicExPcFhqYVNhNmRNSmgwcjM2U1kzRkFQb2xHazJoRzJhUzNRc0RSLU1JMEdaNzdiZV8yM05td2hvX2s3TUpienZjdHpzeVJpUHRQRjFTeWFMUWlYa2FsMF95QWMwNmxqay1DQTh3TA",
-     "source": "DD News",
-     "publishedAt": 1798109152000
-    },
-    {
      "title": "Tamil Nadu’s transgender sports event to be postponed; community seeks wider consultation",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVENRZWpodldaQllsallwMFBVQVJYbUV6S3c1S3JzQXI1Q3gwS09NSFhLNG9MRXUxaDRRVGZNalNDTTV0SmZwUHNWV3FNV2JKc09SNVV0dzFZa0M5c2ROQU9wMGttTWJ2YV9Ea3o2VnJKWmVVaUNUU2oyTmluWEVwWHpyVE9KbjI1Y3pzWUZwLTdraGl5ZU1YSllzR1p2NnIxY3MtRXZmSENmRnVZYVNSckhRYUJMQ1E0SUFBanpNYmRXUTNpbl80Qng5aDBmR3Nkdy1TeDFKMkZUWGlpWXpnclFHbFFvLWNNTHg1Qm930gH0AUFVX3lxTE1aa3VhTjhLMThWbko2LW40ZjlzRGlhcTQ1R0h0WWJGeWhFNGt6c3M3Z1hLUkNaRjZ3SlFBeWpWMjN1U1laRmhMMVlXMTZRcUtjWFplRXByRTdRU0trVWM0NnY4dnp3MjVfUE5IYXl0NGU4dVQwd3gyVUVlalVrZWhvaU51eUhfaWVxUmR2QkpYbDVMeF9RdFNvbVQzcTRrRnRaU3dyX1NYbWd2MjhhczgwcG5uYk90WmJKUFdjRUd3dUtRLWM4ZlU1bkNPMHMwcGhCU0FxUnlOTzN2RTdreHdnbm44OVBNN0k5NXNuLVk5elh4WGo",
      "source": "The Hindu",
      "publishedAt": 1798053613000
-    },
-    {
-     "title": "Tamil Nadu Medical Services Corporation floats tender for 25-year master plan for healthcare infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWU1MUEZHdndHQ2hVb2dZTnZtZFBpVFFUTmZDVlRvQkZoaDE3ejdHaVdjc2lCRlJYZjlROHk5WkplUm1ZTTRBcGJjLW9lbzNGRXVra0NUdGtLWjVteGFIelMyZVh6dXAxMjd0TWsxSjNETFNEdGtfQnZodklWYy03THNuOXpGQ2dwUzdIM2RzdUZZZ1FoNTBVaFhyRWF2UEJnMXdxb3dXQTB3NV9rdHZLbzZTUl9LN3NsNmhNTGp6MGN6R1VaWGFqbG1sbDVUdHpteE51UGtLQ3Uxcjg0R1R4MHZzclo4MUxJUDF0Z2w2NmJlcHpQd2JibEQ2Y3RIMzIycWRGbzEyQ2TSAY8CQVVfeXFMTUVkRHBRZlp0VFRCcWhKenU1eXhFMWhqQk1JM1N3dU5kVlo1Wk9EYmpPYVczOGFCclR2S1ZlUEVNVzdlRVNOVTBTR1JiVnQycXEzal9CeWRNekxEbVFYNXdJNG05R3FZOVIydVRqSDNPZ19oY2pfeXpFWWhDZndFbFlFLUFBSlpRbmlDa090TGVRWHIzZlJ5b0thZXFVWG9RbWJrT0FRUmpIZUgwMHJkeVRnU3NKcW1SV0lRX3kxNURYUDQ5QzJ3LTRvU2VRcjczZXBIaUFaLUpxNVFiN18yVzBoMFBBaEdiLUdsQW5sRUQ4dXRuZDJfRGVwZmJZcTFlNTY1bExvZnFiUmFDZGhOUQ",
-     "source": "The Hindu",
-     "publishedAt": 1798044220000
     },
     {
      "title": "Tamil Nadu govt declares 24 districts drought-hit, allocates ₹1,000 crore relief",
@@ -414,6 +408,12 @@
      "publishedAt": 1798024500000
     },
     {
+     "title": "Private bus operators in Tamil Nadu to stage 24-hour protest on January 4",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS0d4eWp4ZkVTVlNEWEFGVnBySzVLQTZUZG8wVklLTzFnVXpVWlRJckhScEVmRzBzZkYzQU9sQ0xHNk03MUxkYUlzdVVGU2xEekw1LWZqUVV0elZxOXFqeGtTU2F4b2JIdXFvOHVzV0dOTjRrcjhYUy1aeU9PbW9GT0FKZTdRczQzbFVIQl9HNVJSSDVOYWxISlNQcHBxZF80QUsyN1JZQi1tbTJaOVZFYnBDcW1JWUJuY1BaZ2I0Mm55OEZLYUpadHF3TEI3NEJjT1YzeE9WbDE1Z9IB4AFBVV95cUxNVFcwYjI0bS1TZEVtZnJsWlJvTjJIeXBCU0w2bjRDSVVQVkhZa2pVNmp3b1YtMUpncmg1UmV2UFZpZ0NZcUdxTmctZjRjTUxueW1sWl9teFo3dmZoRE9ZclhieWp4cjRZQmVMemhIQkFnQXVCOUxFLS1hOTR2TzlQbHRraE9ncklCQ2o4UmtKZmxJUzBKVHFxcDhvMnVZcXpWcjZDRWs2dmZXdF9WbEwwaDU0cERQd0J0alhMSnRzc3QtYmVlbFBPODBFZXNaeWFjeGs3dzRSbTNoZHBmOEE0QQ",
+     "source": "The Hindu",
+     "publishedAt": 1798023332000
+    },
+    {
      "title": "Tamil Nadu declares drought in 24 districts",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNnF1aVhFU1ViTmM0eUdTUHE1WG43RDB1T1dBcVBSMmM5d1h3NFFtc09FSVN3akxYMU5vN2FfczJUSHJoQ015VDRQdWJqWmZ5RTAzZHNyOXh4b1o1d1hNUXNCV3AxaU5rSFV4YmFDVEhPVDFlazlYTnpmOTZqU3JjZTFn0gGHAUFVX3lxTE93Y0NMaGYzYTVGblk0cVdYTS01QXNJaFc4Rng3M3Zfdjk5eU8zMkpieXhPVTRGeW1WdEpxdmNreHBKWmxHVkZFMUt1QVY0V0dleXVYelR5UC1wakNwd2F2SHZ3TXhjMExZOWtWcWJjMF9IczVmSjNhNFNlVEhCT0NWXzZXRUl2bw",
      "source": "Scroll.in",
@@ -424,6 +424,12 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWdtNVdGWlFfak5Ucmx0aUJEY0Q1bDN0U1VhX1dOblJqN1AxSnZLMXFwa1RTeVIySGxsWGtDc0t2MHo5Skh5OFFtN0NpMnM5YjFsUDdvOTdES3VtdWtXeWZpQUk3SkpNNFR5NkFPbGZSZWt0SkJXUEx4bTBGNkhrWUNJbl9kMDVPUDFPQ245cEdubXZsX0tzWGJxeGRWY1o1M1c1MG03VU9ReWNydFHSAcABQVVfeXFMT2NXSS0yMDExQW9WUzZVRTFQTGw3bXMwSGM5U0NFWjZGQVY4aGtnSUFjUUsxVDd5NU5xaGNrT2RmdF9vVkJOblpfSFpDazN0OWV2ZU1vaDJnckJNZS1wVVpXaWJfdTFNel8tNGdvT0Zub2N3Wm90eHJ3UHNJZGxReUd6TzlTak1JdElfV04zRFRvT3hDQ1JPUVV3MTF6S010ckFJQ1IyNVhwY2RkeGo5R1UxeUhZb3A3T29zU3BHb1Qx",
      "source": "TheWire.in",
      "publishedAt": 1798007275000
+    },
+    {
+     "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWhwaVRTazBMN2ZxYjdXRDdlaVZsU2U2UzdxeEl1eG9pOE9IOWNYM1JrOHphNUIzZUctbW9UOW9YWlVGRmd0SDlyOUlwLWhSYXJmQi1qZHVGZ1J3ckZvenJNQkdVbFZrN0xlYXVxZ3BhcUhnbzYtY3pMcVZhNXVuV1NWQldYaUlqSm5aYkxNY2NmRkoxSWxFWTdYeVlhbERkZ2ZRY3pLOVRvS0Z2am5SUE9CTG1zVEVQZUEyQU8wTVB3djdIUGhGWU1saWNFVDluMUhJVnRMN0FzQdIB5wFBVV95cUxNQ0tVeU5HN2dOMFUtdkRJeGVEQlBrOEo0VXZyNXNONVIySUpTbU9oWXJPaHhxNUo0aF9FazhLOTV3c3FHMHNuN0RoZ1JvQXBZLXpmdF9wRldaUFdFNUtIMlRPZG9lbDBDU2RxX0xZWXJ0VXNGVXA3UUFlSldjbGVlUDI2S3hFX3loNGIzRnlfbVVRX1p5aTQ1ZnRUT1Q1R1h4NmppZjNvMUhWR2JDQk9BWnJBS2NuaDBBQTV5YXZSc2tmUFBDUnJVaUxITUlsaEN3ZWEzUWFCbTNJVnRqcGpZUWxMTnJPS2M",
+     "source": "The New Indian Express",
+     "publishedAt": 1798005273000
     },
     {
      "title": "Tamil Nadu U23 W vs Uttarakhand U23 W at Lucknow, Women's U23 One Day Trophy Elite, 23 Feb 2027",
@@ -516,12 +522,6 @@
      "publishedAt": 1797853512000
     },
     {
-     "title": "3,000-Year-Old Human Skeletons Unearthed In Tamil Nadu, DNA Analysis Underway",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXN5d2FNLW9MMllXSFVsRFo1UFJSay1FUWQtbFJPSlFMaXR5VTVQdDRaRlV5MGc2X1RENDJ2MmxIaFhOYVpVS3BNOWJGdzZwNTYwd3hhSDBFNFV4ZWZTV3dDV0pKZ2dLSGhjYW84SHdsNy1LOEIyS2IwWGhjOGpWMjk4WlUxdHAxMDV5UGd3Y2Q3NlpsdU5zclhfa19aTWo1SEpaRXJPeXYxWWNyRUNCQk9ncFlTSXla0gHAAUFVX3lxTFBJTW9HdklvTjdkdHZ1cnM3d2VfaDk2MUVPQlBPLXA3SkNMYU5oZDdBNzFBcVFKVENsSldmdWZqVjZIXzA1SXNxYy1yY0N3czhudi0xZGcyTHRBUWd5MWd2Sk5BSDhFWHNQR0tmTGJMZVhHMEdMakFCUW5SMGxTOGZkOVR3azdMQWQtX05Uc0tZRGRrT0pmM2czYk4yMEJRcC11aGFUa1BaWktDNHlTeHNIVktBWVVWdVNsRzlmVEhCdg",
-     "source": "NDTV",
-     "publishedAt": 1797852434000
-    },
-    {
      "title": "After SUVs, Tamil Nadu MLAs get Rs 2 lakh monthly perk without bills",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNem1QcmRWRVVNM3VjUC1DRGNiX3hJNXVtMDZCWmstN0Zxd0IwNWtBNlV0WUJkV240NU44azlicC1wYkEwVG5rd21pMmZ2LTZ3UmF0Q05nYU5Rd21zVVJ1ZWxlWm1zOWtuSVRjcWk0UV9NbEdvV3JCVlEtdzRVT2RjcnBDQUktQ0tzcWY4UWRTR0NOekRGZ2JIZDBKMXEtYWF3THljU2Q1V01YMkFlX3ptX3A3NEdVQWtna3BTa1lR",
      "source": "Deccan Herald",
@@ -546,6 +546,12 @@
      "publishedAt": 1797845546000
     },
     {
+     "title": "Tamil Nadu MLAs to get up to ₹2 lakh a month for administrative, office expenses",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY04tQUlKVTQzOGV0MUZmRE50LWF1LXZJZFlSMk1XMWQtZVR4Rmw3Y3VzLXpIVFF1eC04MWliYlp4b3M1cFZDclVhSEVzcHR3aFVGaWJjc3RTOU1SemNTWUFuRlhoS0FYSkRhdElCZTBNeHVCVk80S2JoYk1mYnVKb2ZKWnA5R3dzb2JBTllqcEJxMGlnOFk2OXhjYU5uTTJEZDU3czFONmJnN2FHenlEOExtcmdKQWEzazdMMko5b1ZRTlRKVXhUdFIwN002MWpfenNhNjA1Qml4S2F0V3U5R2F30gHoAUFVX3lxTE5CX0VyVV82M2dyajhZTW5KMTA3V2ZlYnBOaFFwUy1HNEI2VEdaTTh4MHJ4R1RGWm5oMWdBbWM4UmtjMDY0RV9uSTFaRGhQNUZJTmpXU1Y4VDNuOW0wOGhYTWgwbXBiM05tek0zb0FxUlVKUXhEZU5Qa2oxN0JRVlV4UFFrbERHU1pmM1hUOW9MSW5YbEFkYUdnREZNV3ZUM01TVmIwSFhfTW5WcGpkbVpFYlBpUDZLa3l5VmhwOVpIMHc5dE5QSEdGTjR0ME9CNTI3OS1yRGFESWJCZXFFdW1XNEQxMUxKb3E",
+     "source": "The Hindu",
+     "publishedAt": 1797843870000
+    },
+    {
      "title": "'What's Your Problem With It?' Tamil Nadu Minister S Keerthana Slams Trolling Over Her Airport Attire",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORTdWSm9hRzNTeDRELWhaaWp4OUZEQW45QkE3Z2M3VXNoNDZTcjFYTGx2bmUycnZKNGh1Ym80NWtUU2lZdjJTdUJ0R1hOOF9PSWtucV82WWNNOU1xV1gxN20wUmpSaDEzcjFBMkd5dFFLenBicWhib2tqZEFDOVo5bGxxSl85WWRSOHBiUVc3cnIwZkxtQTVMa3dFX2ZXNFV6MGE3SjFPUHplQ2Z2VG9oM3NrNlc0R0R5bVpOY2tnWkVQNHZ1WHBVNmJSWnE2RU5BNkJpdVlvcUgzbXfSAeMBQVVfeXFMTnVhQ2g2c2VKSG9CUTVFR1dfUFhqMVpFMkVLXzM1QWtlRmdrODZtS2ptaUQzVnNkakEyOFJUdzhxRmtzdUdIT2lzS2poRHJVZDRHMWI3T2hvaElTQ2FYZGRKRUtCbXM1YUJaOHZJN25UdnkyOWhEQ0cwRlpLWGQ2aWU3amFYT1JUazNjYzBwRGJZNTY4LWNzUmxkcHVUTXYwXzZ1R29lSU53eGJYc185ZElBdmtZUGJEcGZBZ1ZSV1pZY1VIQmZLekxLUHVpZ1RjdDYzd241bHRyNXZOZ0NJS3phMzg",
      "source": "NDTV",
@@ -564,22 +570,28 @@
      "publishedAt": 1797778491000
     },
     {
+     "title": "TVK is Tamil Nadu's only political future, says Nirmal Kumar; urges cadres to prepare for local body polls",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOalZpeG1WWF9Ya0FWdG9CaGFIc2hTQUZJOTQyUWxxTGF4SUNldm1WMHhqX1BZQ0xVYWdRNWJxaFhmWmJ2OW15cWltVDlNdFRKTkdMaFlvU3FoS1hwbEZfMC12UWhRVUljSVM5RWt1WW1BSFdtY0dkT3dkY1RlaG51VUZlYlk3cnpHM2FybGdiZFRTTGVOZGFmRUZmWXY2UE93S3JKOTlTN1VlLWtPTDlaY3ZRa2NkY3lEbkctTHNqYmdydE9sRUdlb05DUlR3akFvcUxCbTg4U2RGUkJPVkZhLVcxMXZyNENod3RNd2xFUmFPQ244UUFR",
+     "source": "ANI News",
+     "publishedAt": 1797777420000
+    },
+    {
      "title": "Annamalai faces an uphill battle in Tamil Nadu’s changing political landscape",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlIYVN0Y2FheGtFS1Uxc0tlWE5tUVJmcElncFNzWXhrZGNfNXlSVHQwSlVQY1FVaGdzNHp4azZ3cm5JcXNjQ21MbFdCTFlEYi0tM3RJVlMzUVV5S1hLVW1RN3NxNHBqeGVCaXowY2FxU3lwSUFuMlB4Y1cybzllU21KZ29lRVhDZ3hpTXNveHZhVWR0Nk1JTXFoLVE2dEliZUdHRmVnWThHYUdWck9JUEZrLWk5ZGRkV0xRQV9xbHdNRHl0dWJtRkFmV3VSbW5kcUNnWkQzRTBSMkVKRklN0gHmAUFVX3lxTE1naDAyQVQ1eHNCX0FRRFlTamI4Zkd3T21ScVVSOEczNUhfSnZ6TllUR25vU2hqd3BBSGQwRloyYTZTS2wzWl9TVUVUbXNsTTM1WUZjTDZZTlpSZk9yald2SENyNFQ1Nmg2bmlqMkdhTXloY0luMVhJSTcxclRndmJXd3BFaXZ3emNtVnlQbEd6c2l5MzRxQV9sT0dQd2d4OGs3TTJzTGlwbUFzSzFtUEg1YVgxQ1paUjJKMkRzSV9Qai1aMW14SEp1ZnNwZ095aS1jMHZuTXg5ZU5GNEcyUXVvaDNNNzFn",
      "source": "The Hindu",
      "publishedAt": 1797776299000
     },
     {
-     "title": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZm1DU3VyNVFiVWpWV3dpVzBnSEVoTkpCZ1JsOC1aVnhYQWk3cTdRblZYX3NBbm5tWUxvcTc0TmFGX2N5c1diS3dHNzFlZDl5aTVZLVlSYWl2aUVnd1VNMGhTN0x5Yy1TdnFvWEtYLWJLb2V3V0VZNmdRaGdaQnB4SGtHMGJzV3VsQUtlSDFuZGt6U0lzb05TTzJ3SXhNeVlBXzdjUnRnM092WTRxckJUQmxLOFpJeVZFSkVJVFR5M0VsUmFOREF1dTdudE1SZEkzS0NIcmZLLUfSAd4BQVVfeXFMUFgtTUd6aW9jNHN0dzVNYklQcnNRZ2N1RnZXaGp3ZWNzd3ZiUDNMSDZST252SjRQbmo4QVJTQlJ0d1JFODM0RWZCQmJhQWphbDVIZUNka0NNLWV3RG5mUGxLUksyS3dhY05OaE5tSVpOWFFPVUI1WnRiaUg1VlJ0WE1qaTkzRE9YcF9SekswbXZxYi01ZGpyNUk0Y2xfTm93bm1Rb2NJUGJvNzhrdE9ENDJHbHI4VmZWdjg4eHZBLXBIUUtPMERkLXhsQ0tneWR4cVVFbHIzR05zb0dDRHZR",
-     "source": "ET Government",
-     "publishedAt": 1797771623000
-    },
-    {
      "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLTR2ZV9zc3E1RUtBc3llX09nZFpBODY4RE80dG9ZWTFEODlQOWs1b3VjSjloa3VfLUtUYjZ3NU8yMEhmU3NHYV9OM0Mzd1BJV3lfQ05OeGZ2VXRIZWlyR3lQeEVtMlpYbFJwWFNTRWVDdXRMVTdMUnpOYVN1WXBHVW5VNXBOYnJobGRsLWtDakFxZ2Z4c2paSTR0dEZXdGlaU3B4Nm00cUdtQ3JYVzBUUXZqc3d6SmFSWmRMVFpDRWp3ZlpoQ1BrUEgydW7SAdoBQVVfeXFMUFVoQUxEdGxveXR1SGpOTHo2Y05xR0MwSExtbjhVaXRWaGFPa29VdTUwNmxDbDBCSXBiTERtYVgyUTdJV1JqVEdYdkRFOE1aRmllTHVMcmNuLXotUmlHd0xDTnhINkNlVzZXdVh5TWpRQVQxblBYTFQ2NEU1enF2RVhxVUNXbXZOc1htLXBmOUZHdTViVGZ5UGFKaGhJUS02RmpRNFAtU3BSNG5hQVpjWkxCNlJUamhCUFhjclQwTlN4b2NUQUhxeTMybEJJTjNlcV9aQm5lNVlXM0E",
      "source": "The New Indian Express",
      "publishedAt": 1797770133000
+    },
+    {
+     "title": "L Murugan discusses Tamil Nadu Defence Industrial Corridor investment and job creation with Rajnath Singh",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZTdEOUtPYjF3Z010ZDlqMWl5NlltaExIV19pTHJiOTZxWmdEbWRnZG1FbHdfUnJTWmZGNFZ1T1ZRcHRXRnVHZGttdkRuTlN5VE5MMnJ0blM2ajVRa0RYYWw1M21FTlZSb1hsaUtrU19VOFZVaEwxb0NRRGJSekU3eW0tc1NNV0JGMmNGR1FfVzF0TDJmX3RCOTFuRXNVQ3kxQ044NDhXVW1KLVVQUXkyazYybmVVc0ZlUFR3T0Nmc3Q5bExQYzVkUTZmTGdkWGxXWjlwTHpGMDRvaXh1ZDBDaDhEQ2kwZkJJUG5Ta0lWdGxxanctcEFJVlNMcU14MEY3QkJsY1FuY9IBjAJBVV95cUxNOTlqSE5GZ1FGUVBrTWdpbFAyUWU2cmVZRTVRYnVtM2hQOEtFZi1iYXFmTlJIWjd5RWtaOXFlR0dIemxQblB2aWtkZzQxRHVCODFtdVNoYVlyTzVsTVkwQk1lZnRSY1dCMS03dVJqQlpXMXBkeHlpSWhpSjZyNHZzRG9wN0FTRDZwNnY1b1FucmRkR0xUMk1NVzR1Z3d6ajJFSTJ1TW4ySXdSS0pvRm9zOHpNX05BejQzWTZ6TXluSzRWNF9WdTgwZ0VGSUtZVDYyVE54WXNNLWlmUnVlTnR4TmpOQVhFLWVqcGwtWWRhVUJNdHpsMmxvZ3pVUk90cXE0d0V2SDdKa21lX256",
+     "source": "ET Government",
+     "publishedAt": 1797753600000
     },
     {
      "title": "Tamil Nadu CM Vijay assures new houses for homeless families in Kolathur",
@@ -598,12 +610,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbnhEUzNlMV94Q3ltVmxyeXpOalRNSlZneDdkbnBfNTdHWU81QTNvZmV5cUN2dGh4dktWdk94UW52TW44a3g4aFczdDhXWGVHM2k4dThoXzNTTHVoeUZEZm9Pb00yWXQtZWR2VzVheWE4M3Qya0xkME9TRDVzMEswS1VyZ0dBNHJ6TTFfUWtPUFpFZUU4aEVDYWVtbm91aUNaRmQ0ckpIUHZyMVo4dW5iMzgxREJHcUNEVngtcjFRSVJTUdIBxwFBVV95cUxOQ2UxS0dxNWoyTlhabS1IaWFMZGJvZE1IYjlyUDZEei01QnVFOGJMUENHVmZvelRLcWZMY2tXSEJZeGdRNWJ6TU45dEtkdURsVzZBdnoxai05cjA2X2pfdTN2Vnhhb2g5Q05uRFVxbUNfZ2M3TVVEVi1tRlM1ajZBZ2lVX29pMVRBbkZDbjFidXlrWGs2VVJTMGducWplM0RmX05wNHEwVUJfczdaLXhVal9uaDIwclVEQU5EdzEyRl9EOWNza0F3",
      "source": "ThePrint",
      "publishedAt": 1797733851000
-    },
-    {
-     "title": "Tamil Nadu U19 W vs Saurashtra U19 W at Valsad, Women's U19 One Day Trophy Elite, 12 Jan 2027",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFZBWjM0LWZmUFh4el9fLXNmSFloOW01a3RYNTFwcDh0Y1lRMWhUQjBCSnRJUTFzNTNURC02aGpOc2tvZnNsREp4eDNNS3BjdF95aUVYbzFETUhGaC1YSHVMSGJIR0tnX3dKdFNSYUpDeF9OVDdWelRNSXJLTUg4VlZ2UWhwR1NhQ3hRa082ZDd5S0dVdFJ5QUpVRHVpSHZ3Wk40TXFqZWF2OE0",
-     "source": "BCCI",
-     "publishedAt": 1797701006000
     },
     {
      "title": "Tamil Nadu’s hero Andre delighted with fulfilling his role",
@@ -666,12 +672,6 @@
      "publishedAt": 1797618935000
     },
     {
-     "title": "Tamil Nadu MLA's New SUV Meets With Accident. DMK Renews Attacks On Car Scheme",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1VuS2RzWWJ4SXFmYU51YnJJTDVzdV9uclpHZWxyUUlQdkZRcGFDNnlWTjRTWnhOMDhUUU5URkxhY3V5d1lHQ3cxYTdxTmNWajU1Tnl2SWFNanlZUFQwNXdPX1VnN05jaEwtVFNDVm5HVlJwUVd5V3ROLUNXODBRRkdmZG9LUDJUS0ZxT3MzZ3lBT0JmM2x5dENyaWNGay1TdGZDMVNCS2lJYkw3SWJwd2tTRWh5S1My0gHAAUFVX3lxTFBLQjM1bTY0R2hOTVdSSEc5VkxMMGpsME9iNWY2WHpkMnpPdFU1QmNFb0ZmZlNVUjE0OFhMdDlLZGZnSTRySS1MZ0VwSDVJWFRUY0ZXRTJHOHk2cm9fRFNOblY2RUkwMGk2NW5PVHo2SDBQZDZqM1JIalB4MmJjanlBeUVZNndDN3lNTGJIQmZ4aHF2bXFWN2N3Sl9saE9HellqYWZWNjVTeTdhaXNpRkJuY29SVTVmSjRaeW9OU0NEag",
-     "source": "NDTV",
-     "publishedAt": 1797616663000
-    },
-    {
      "title": "Tamil Nadu Retired College Teachers Association conference in Madurai",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbTBWQjlUZnZSb0FVUkZDN3NyUzJGeHFPdVM5Z3JDZ1hHWVdwQVVEZUg2S055aE5lM0hCdmRLankwN3JROXVoVHR1Q1VfVFpDSXpJNUs1QjVUdXo2M2JUQzZ6VEFpOHoxY0VwTlRTOC1WdE1YeXVTNnFIZ1k1THJSR3dJcE1UVjlLdFlLd09wb0lfVXlUcnZITDRoTWtiVHY4Zk41YU5NVjNEZkVzdUhKZkl3cTc1bHMxNU8zN0dHVnAyUG9Hd29PRDVTTExnaWPSAdYBQVVfeXFMTTV5c291MGFyaGR6TDY5Q21iTW50ck5lSmRBNENwMUdGMUFOenBwUlNCcEEwWVdlUDZfMV9Wc2tCeGdhcnpuSDRHZDNYcEkyaXVXZmgzZmxZbGRDQ1cwRE9zS3FtMU8yeWpLQVVOTHhaYmpRSUVWOFkzcGZ0Y09oMUNQRndyZzExMEtKVXVMc0s3RVNjNnNRYlVoVTNaZURLcjdsMUoyN3haZGZEVjk3d2NsN1g5OGgwQW5DY3gzaDVSdmtkcUwyTmJMX0JLaVU4OTI0TGdiUQ",
      "source": "The Hindu",
@@ -702,6 +702,12 @@
      "publishedAt": 1797578479000
     },
     {
+     "title": "Tamil Nadu MLA's new car crashes into bus near Ulundurpet; none hurt",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWpVdW5DTGR0ZHRQLTBRanZZdlJ3cnRhQkZZeVBjcXFHMkF1a3VBeHp3dTZaOU0tcWNlUHFKaFp6VFQ5Ul9tS0R5eWlocU02Q2VVOTJoNlZjZzN4TEd4ZEIzY2FmMTFIUks3Q2tFUkZGT3poTHF2NjRzVXlrV0xKQi1UYWs2RUxaYTJweTNRWWJDb205alhLRE9Fb25scDFzMmtoaFR3WjdlRmd3aHVKS1pWY0RQZlA4TjIyLTdHcU1jWjJsX08tMdIB1gFBVV95cUxOTExxNmRVbS0tS2hTNnM4bGZONXNPMHVOSWZ3Z09hSVZ6WkhiU2hrSDM5RUxkUnVrb2xhTkN6V3BrM2NHc3ZKMlJKLXlMV1pzM3ZROUcxNDFLcTBnSS14VXRld3QxT2ZnUGN3RGFZSmpCYTE4dmRfRjNUNXdJMU1nQ2trZ185Y2o4TFphM253eHRLS00xRjkxRi1aLUhfT3ZFRms3V0Y3RUd6d1RLcmU4TEtveVZoamRHNzRqZmdTYkFldjJpd21IX0ltbGo2clpHdmQ3QkhR",
+     "source": "The New Indian Express",
+     "publishedAt": 1797576332000
+    },
+    {
      "title": "Tamil Nadu government bank holiday list 2027: State government announces public holiday calendar; check fu",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxON1pUd2x1ZklmVGRuamY1ZjRDb2ZINTA4T1NVX0w2dnoxLVdNdkI0Ml9DZWdsc04ydkxxLThfVG1US1p2UURNTk54RjFmekhtOWJRRTlPQjdSOUVtV3RhYnBBMkltdE1zUkNnd2VtRUNQZElGdW8xX1dPT0ZNbDdBbG5sSzV6YV95dW9hLWpOZ3dVM2E4Nlc2dUQ3VDZZYmJuUHBhdVNrZHp4RkdfeDdQWWhlU1JmUXB0SXdVVVBKT3ptR0NEMFFvV3RNQUVDTnhsU2N3Q240WmIwYXFpZmRDT2h4MDQ3UHJ0UFV3R2xpLV9IOXlwQWtudG5ucGFrX21EcVpNRTJRUUZzWlkzVkdRd2k3a2jSAZoCQVVfeXFMTWx0TUZNdGJiZ3dKS0NNY0c1c0ppRkNzX0FOd0FUb0MtenZZX0JWUzJMX3QwOGdYMmdRUllsYWE1UzcwRGFPd1BHSURGM2RIVGdtRTJlazA5LW9qa0ZnMENWbkFxTEVlUy1zVU1QbllKRUE0bUdaNERPLXVDQl9BczhjcENTV1IyOC1RQjNtTU1tMnMycFFHTDVMQ28weE13bkw5TFhqb1FpQ3lqRTJ0aDNOWUlsSXRObjU5M29HZ1plNnVMcUVMTmJSMHZhcTdiWFBaR0hBR3dPM1piMUdJV1U0WWVwNTJkM0VCdUczLWkxUm5UaXBWT3h2ZGd2NEpyVWFPbzFSTUlBYTgtX1h0dUxzRmRsZDVhMXJ3",
      "source": "The Economic Times",
@@ -718,19 +724,19 @@
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNelZRbFZxdDZZa1plZXdNR2twMFY0LW1SLTBRVGJ6Z00tbExiUmNMcmU4ZEpxU0tzN2xQcTNBNGNDVTFLMmNOQU56cDBTT1h4aE81eWlONGUxdWVJVUtoNzdlRkpYSVd0ZEg1ZWVfNDAyT00wS25BLVlVSFJqMUVtdzVaT3dIOEtOSi00VFk1QzZQd0R1SnlwUkNuLTZqV19ibW1RWjZXdzZEUVlZZjZhQVdaVGdzcWpFa1ViUE1neTZIWkNGaWRfVXZfTHZyaWc1X1FOUnN2dGVrRGx5cU0yVWF5VXh5VDVvQTF0ZW9WVXBUUFIzdlU5dnpFSUMtcEJSUlF1cVZkckxBYU1PZXfSAZMCQVVfeXFMUGt5X253LWFGVG1sMS1EZ2Ywb1FacTB5QWRYY2pBYXl1aUVlVE1Bckp5NGtLZzZMTUQxSEUtRGJ3QVFaRUk2cFFSMHJRV3R2YnhuYlZEVGFmeGJpMnRDQVlNR0FHYU1lcEJtcHV0MWppdXJVcS1HZTEtZERHa2ZIN1FyZ2tjWHY0MlNXTVcwSlJ6dFJ3dHhEQnBjUVdJa3JyOTdfMVpMMWdzX19vYUdWMnpsOG5seXotYTRuQWpQRXUzZmQyeG1SQ1EtaV90WV9kYTFBUlRxQWhoWnNJRDRRZGZJQ3AtaW9LMlhPZnc3YkVnQVFaV0ZyRkU5eDZaRWZldlluRFdRTEdGZXU3WU9lMUt2cHM",
      "source": "Hindustan Times",
      "publishedAt": 1797569885000
-    },
-    {
-     "title": "‘Shall We Order President’s Rule?’: Madras HC Pulls Up Tamil Nadu Govt Over Non-Implementation Of Court Ord",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWE44Nmg0MldmYmx3SmdKQ1gxa0tPWHRlV3NzVmtrX21jdVRkUGp3NGVwYjdtSWNiTnd5UnZwaFUzZy1MZG1vVTY1LTBtNThGLXRTYWNIeW1Ld1dLOTd0OVVNdEctUmItdk1GQjdld2Y4UEI4eDE5ZHFWWFY0WFdKenQ1TndEcmdkb2JzVDJPLXRtSTZteEwtZFVjQ0VHOVMwOVVLd1MzRmREYzJOb2tHUEplaUM1MjhnQmRkRlhibVJCVFNaMnJQaUVyb2JxLTNELURWN1Zfb3lpc3BCZ2hBZTJhWEM3MWNHYlpR0gHwAUFVX3lxTE5OMThES3ZpZmlMb0l3VXoyTVFsRURBNXB1cFY3d3Y1c1BKSXJTeERMcHdfWS03R1U0cTJqWDN5TnlCOFNLOUhjd1FXU0xESnlWcXgzSlA3akMzNzJTajNrRXhaOHptbU1qclBuRVBwS0daa0lmQUJ4Q3lUWC1BeW1iazFxcHB4R2s2VVJscG9YNXdLdmdhTlF2VWRTTnhqT2NncU1aY1JId1JqeXN5c3QyYmhBY2hOa0s5MVRIQnBPSmg0NHBBVEk1c0Z3YTNPb1dYVU9pbzIzNkJuMDNZdEpxTW1hNExZSE1ieFpVZlpueA",
-     "source": "News18",
-     "publishedAt": 1797548684000
     }
    ]
   },
   {
    "search": "Muscat OR مسقط",
-   "checkedAt": 1798148044696,
+   "checkedAt": 1798153694333,
    "reports": [
+    {
+     "title": "KFAED inks KD 31.25m loan deal for hospital in Oman",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUE90WlZZZ3o4M2pjb25zTVBMMUl3ckc1ZkRMbDZuN2k5eVN5V0FnT21HM2NhY1RwcnJXVWJscS1aakNWaUlqam1BeEFfSkc0cXo4WjhhMDVOY3dPMjkxRk9XaVcySHpxMjVlTTVmWnU1WGMxOFZfeHhSQ2h0X0ZCLXpLV1VTR1VwcFQ4Rk1nOUJRUQ",
+     "source": "Arab Times Kuwait News",
+     "publishedAt": 1798150493000
+    },
     {
      "title": "KFAED signs KD 31.25m loan agreement to finance hospital in Oman",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaFNvNnlYUVdfbk81bVE5WU9NZjR1MGhrSnVTYm5YSlY5QjlfUXpBYm5TTkNacklTbkhxaGZPSm5NcHdtaWJ3RXpTR2oxVDNsT3ktZ3ExOFNYb2xVaTJVeEVXRHlidlhneUJQQUNNTXVpbHoxOWpTUDEycHg0SHpVQmFqNFdSblJraEdReEJHVERJemp4eFBHek0wS3ozYjE0bUFjTzJYT0V0S3dqalBnQ1RZdkMzRFQxOTBsNtIBwAFBVV95cUxOaHljR1pnWlhtVENSVXp6RnFXOG0ycUZxX21UdV81Q09nWW9EUi1TUXlOMEl1ZzhlUzhHLW1fdWNSS2UxOC1LZmR1M3A5aEdCczJpMXVfUTB0dkEwSDJub2NicVZPR1pqT0JLUGRELVJuTDBUVWQ0VlVFOXRRci1UMGJhbDlSRWpTaEtQSGZYR0dyMjRRQWYzMlBReFJxbWlrY1dkOUU0aWNmNjNVRG51V0xjckxzVjVtaWFHTTVhWnk",
@@ -744,10 +750,16 @@
      "publishedAt": 1798138405000
     },
     {
-     "title": "Fahud (FAU) to Muscat (MCT) June 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQ2UwNTBIMzdWcGFjSjFrSDFEVjYxMXZ0NzZEay1NcWlQR2Y0RWkyYzlRdEZuZTBlZFVQNXZYWjlJXzFZMWVSaF9vTml1RGtpRi0yZHJIUXVtNy1uREtzcTl2UmQxMFpjQ2Fudnc4bk50bW9RTEE",
+     "title": "Muscat International Airport Arrivals",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmU5Z0JYRTBJRDBndHp2VkNobzFQTlNtZjNrNHpoa2hDOGtFbVY3aFQ5bjVvb2ZrN1dOSXJPX0JyX1pJdXFwbl9GRGFrTnk5MDVobzc1TEZrQkRkNFdyd05GUExMMEdoMG1CUHFxYkdOSnB3d19Db3pMOUxoYTk3WndHRk1BNWI5Q1lNcEQ0MXpBbWhSV1NyZjA3cEV4RFVrVGVIYnlKeld5YXY5VTNJ",
+     "source": "Flightradar24",
+     "publishedAt": 1798136106000
+    },
+    {
+     "title": "Fahud (FAU) to Muscat (MCT) May 2027 Flight Schedule",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UGQ1aTVwbFRHdm9scVlSRTVNRnU3Y3htMDNHT0FwNmpmNmN6am9XalQwTlhtM0tKdWxoRWNOcGxiM0dlS1Jtc1JGemtmZWluUk1UUW5sZ2ljc2JrS3MtSUFIMmEwNmMwX1hRUDVqUmxMM1VGUFE",
      "source": "FlyTeam",
-     "publishedAt": 1798135363000
+     "publishedAt": 1798134568000
     },
     {
      "title": "Muscat (MCT) to Fahud (FAU) September 2027 Flight Schedule",
@@ -781,9 +793,9 @@
     },
     {
      "title": "Unified Gulf Inmates Day highlights role of technology in rehabilitation",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzFxMVN2TjhqVkwyLUltcVhNYkFpMllmdW1nTEFkZGpLTXFraEJnSllSczJMd2ZUMDJNZ3lnSlB2RFZFM2lBRWhWWmpteXo2OFZDWU5ISDZleXYzM0EwOUM1eTNlcDYyaHhBNUYtV0VQQVp5dFdMWTRKeEdjZEZzS1VWdktJTXpWR3RKRVBBS21ORHJFd0lxSmpzNXJQcTJmR25jM2xLeE1QNFRKTk5lRDVxMTlhdktlOHZTNkhSb3ZGaFk",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzFxMVN2TjhqVkwyLUltcVhNYkFpMllmdW1nTEFkZGpLTXFraEJnSllSczJMd2ZUMDJNZ3lnSlB2RFZFM2lBRWhWWmpteXo2OFZDWU5ISDZleXYzM0EwOUM1eTNlcDYyaHhBNUYtV0VQQVp5dFdMWTRKeEdjZEZzS1VWdktJTXpWR3RKRVBBS21ORHJFd0lxSmpzNXJQcTJmR25jM2xLeE1QNFRKTk5lRDVxMTlhdktlOHZTNkhSb3ZGaFnSAVpBVV95cUxOTHJCLVd0ZmxPR1pnRjJWc2JEcElUdDQ1dTRmZVZPZm9SZTVJblp6TF9yMW5aTGRJdnZmYUJnTFBtbVRldVdWTTRkMTB3S3FNUzBhQXlIblJRNFE",
      "source": "Oman Observer",
-     "publishedAt": 1798132621000
+     "publishedAt": 1798132699000
     },
     {
      "title": "15 coaches attend WABC Level 2 course in Muscat",
@@ -798,12 +810,6 @@
      "publishedAt": 1798128422000
     },
     {
-     "title": "I'm flying to Dubai. Track my flight on Flightradar24",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GYzhCVW9heEhqdmtydXJ1RUxGbEVqSGc1dDRsbVNYZ2pWYXByS0tHTHlPQVF5azJETlVEX1AzQzZlUG43Zk9nYXYtMlBjMW9XdWs4UENMbnRVR2Utc0lMMVRSSEJxeGNKeDh4ekpEejdGWTFCRDBCNQ",
-     "source": "Flightradar24",
-     "publishedAt": 1798124849000
-    },
-    {
      "title": "Omani ensemble revives the art of muwashahat at historic Bait Al Greiza",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVgxb29XS2RsWkJqNXNmUXo3SlRmT0E5dDB4YVlONVpOVHBjaFhtZFItb0l4NU54WUM0RmdNQkl1VDVqMnJNVDFiVHYweGFKMWlqT2JLcVlkV2tzamZBUU9qVmtWWGdjcHdEV181dWVRTHM0NGpjb0dSdDk4d1FQdHN2SXNUcllrc21YYzhibHJEeGcwQV8tTlBRdnlabGctWlBuaXo5WmEyZXhSLWRsWTRkcnBuTG93VndfeHVZaDI3UlAzMUtiYVln0gFaQVVfeXFMUEp0UThXREV2dnVMcEhTUlhsWWROd1d0WWt1RVlPTjZINlVUbUNOblZMTmxvZ0tMM0hMQVNJOTd4SDYtWWI0OUZTcHlCUnk3WjZkOExQeE5CZTBn",
      "source": "Oman Observer",
@@ -814,6 +820,12 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQblZTRmF2YlVyRmVNcWgzYU50Zlp1M0g0TDJ0OTgzTjhRR2JJT2p4dkRQMkx5NUZCRy1nS21GMXZGeTlvbHRGUkYtTWxtd0c0MUpYNWNMS3M4MlRpa2cxMGpOSy13aDZwQUd6WFFFRFhhakxOckVZWlhOTlJMMDBtV1BwU3MwYzlRRDdOVHZyb04xWDNfdmNsSC1sd0ZoNTgyU2JjdC1Bbl9SUUNxem9XbE15eUVGZnliaXk3ZERUNkJsdnZjU3lWVnZn",
      "source": "Times of Oman",
      "publishedAt": 1798122480000
+    },
+    {
+     "title": "Admir Brdjanovic",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTY5N2FXaHFEYnBMU3VrdFhTV0JPTU5kRExvREtYc3pRQjdiX0ZhNXNuSnlWb0lCTHFnTWdhcmVtYW5kVHY2SWUzMmRBWGhaMmRoYjZyMXVQY0JPNXRwUzNyd1FhZFRUdl9LbjR4RXdSU2Fha0NOcnA0dkZXendJZXlQMWZFeVF6",
+     "source": "Transfermarkt",
+     "publishedAt": 1798121741000
     },
     {
      "title": "Oman Crude Oil Price Drops USD 1.92",
@@ -846,28 +858,10 @@
      "publishedAt": 1798115856000
     },
     {
-     "title": "195A.T Interactive Stock Chart | MUSCAT GROUP INC Stock",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRXRTV3dvOUhWYjZFNFBHV3U1YTdKNFJ4YWJBM0didVRxb1d6OGREaGNNRDB4WXBOdjJiS243V2pBMUJ2NVNYUmZnT24wNnZy",
-     "source": "Yahoo Finance",
-     "publishedAt": 1798114495000
-    },
-    {
-     "title": "Shehbaz Sharif beats up his podium in frenzied speech about Pakistan's stagnancy - India Today",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ3dhWkU0T1lmUXdpS25FTmo0OEVMTGNVQWgxWHlMekVmTTduVjdZOTAzVThOam9MM252QWNZQ0Vjb2h3ZHczWjQtQlV1Z2dlWUhDMWRXMGI2R3lYWGU0cGo0c2JOS1BHUkxqVzBfZWhKRlBxVzQyOGdsTk1QOUJHTG96eTJ6cnVZbWlyZ1NVYl8wVlhwUjh4TUw5YXdraEtPTThhcnZ1VGtaZEdwc2NVc1FGRFcxWFhtOXpOeEM5SWF6T1p5T3FMcjBUT2UyblM5NUVOSGh4eWtaVnFhM01sUWpB0gHiAUFVX3lxTE5Dd2FaRTRPWWZRd2lLbkVOajQ4RUxMY1VBaDFYeUx6RWZNN25WN1k5MDNVOE5qb0wzbnZBY1lDRWNvaHdkdzNaNC1CVXVnZ2VZSEMxZFcwYjZHeVhYZTRwajRzYk5LUEdSTGpXMF9laEpGUHFXNDI4Z2xOTVA5QkdMb3p5MnpydVltaXJnU1ViXzBWWHBSOHhNTDlhd2toS09NOGFydnVUa1pkR3BzY1VzUUZEVzFYWG05ek54QzlJYXpPWnlPcUxyMFRPZTJuUzk1RU5IaHh5a1pWcWEzTWxRakE",
-     "source": "India Today",
-     "publishedAt": 1798113577000
-    },
-    {
      "title": "Oman Open",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzFSOFVub240ZFA5WlRPTGhFTmtxUTFyM2F1ZUZJRFdvV1puM1pKMVdic2U0U2haWUV3bk1hel9WSVFlRldDel9ZV2loazNTTTluVmx2RXNiU0tkdGFKblc4VUxsMi1IaUxFTFZCazhkZGZIZmpUQndHU1cxVUJGag",
      "source": "DP World Tour",
      "publishedAt": 1798112869000
-    },
-    {
-     "title": "Interior Minister Meets with Governors",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdy1vQ3FqWmJxQS1Od0t6XzZMeXBWWkVITC1XRmo1QWVkbFdLTjV2Y1NObllPaGZHdWV6ZjBod2xTa1RNZVpRQTZzM3l4cjhDTnJUUHowUlVMWW05RHVRVDI1eHpwOWZ0OXJ5UEZsalZhUUtYNm13ODRvREVBa1JzV2xqTQ",
-     "source": "Times of Oman",
-     "publishedAt": 1798112580000
     },
     {
      "title": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat",
@@ -888,10 +882,22 @@
      "publishedAt": 1798112192000
     },
     {
+     "title": "INSV Kaundinya’s Oman voyage an inspiration for youth to embrace adventure: MoS Sanjay Seth",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjMxWl8zbzVQTFowOEF5TXU4eGdPTEpVNkVaN25reTdDOUhZYUJfRTdRZWwxX1ZHSnU2RnB2cHdqSGVPTm44MFJyYzktZG4xUXNjMXAzcS11MjVLUnAxVzQ2NWdfcjN4NHpNZWdQMWg0ZEg4OWxHRFRob0VqbTNrMHp2VFd2SEVZWUZaSnNMalkxd0lZdnBtU3VMNktySjNjYVQxU3BsWFVKdlk3Y1YzQUo2RmNqdw",
+     "source": "DD News",
+     "publishedAt": 1798107587000
+    },
+    {
      "title": "3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY25EbHRfei1IakJveDNQZ3hYUmN0V05JT1ZIOTM2QWY0cmlnY2dILTQ1bmo4alRfV1c2MjRXOWZxZWotTG5Xb21SR3Q0eXhLT0ZxSlpEMGNsalJFamN1dDR4WnBMTXUzZ1VheTV1Q1lMaVJXTEs3dm9CM3NjdXdGS3g0ZklWZGEyM3diYU1UWi1MSjNvbzFFZkNnNnJXVmVxb0l5LTVLOW4wSEFnMFNvWFlOUENGc0c5MHl6RQ",
      "source": "The Shift News",
      "publishedAt": 1798103930000
+    },
+    {
+     "title": "US-Bangla to fly direct flights on Sylhet-Muscat route from Nov 17",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjNUSVl6LUt5dTB2ZVVUUTVqMHloMHRFbGFPY081UGFqTm95VHhWUUN2RDR1dXMzM2NPNHFyWld2ZXRTT3B6c1E2LVBTaE9ta2NiTUY5VHEtTndldTVIVk0tVDJuaWkyWTZEOXlRRWZNVUJqSWNsVUVXeEV4X2FhN2RTN2VlNl9wZHlMLXJWM1Z5ZllIZnJTR3k0eUJjb2I1NUY1bWQxVlNBZw",
+     "source": "The Bangladesh Monitor",
+     "publishedAt": 1798103138000
     },
     {
      "title": "Tanker struck by unknown projectile off Oman’s Shinas coast",
@@ -912,6 +918,12 @@
      "publishedAt": 1798100100000
     },
     {
+     "title": "Arabian oryx recovery puts Oman on global conservation map",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGlodzY1dVAxXzRUd2prQk1xV3VrUEh6NS1jczkwRXR6YTR2dWw4cWdhU0FDQVAxWVJlTVozOFpIcmJhdnlpOE9pZDRjMmdiM05KX0x5SF94ZS1SdGt6U1VkTS1YaXllM2F0TndUN3ZaU3JweGllNVdBbk5xS3NRVjRxeVpWSHA2dUU4RDhmbkgwMjF3c1lBNk01Um1Rb28",
+     "source": "Muscat Daily",
+     "publishedAt": 1798100041000
+    },
+    {
      "title": "Magnitude 2.3 earthquake recorded off Oman’s Masirah",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlN6UkVfQTJUSmtHWTdGeDRPa1V2RVRBU25TZWx5WjRyc2pkelp4RnpVbDZSZXZXd1F1UFh3ZnNwanhvaDYzZ1paQkkxSUx4TlpsVmlBUDhaNzhYdUFFMWI1MU1NRFVSRFZkMjJBLW1aRzRoVUtaY0hRVktDNnBremhGdFBCdzY1bndSUnhjeUZQQm1DVGJaSEw1LW8zVkl40gFaQVVfeXFMT1dHN3FXcjRnREFOdkNQdi1CMHMwTDFhbWt0T21MUmU0Q0hTWW53NVVFZk5YWVB3aUY4QnJoT2xEaGlYeVRpMUQ2aTU4WnM1cWliWXZ3OTZ6c1FR",
      "source": "Oman Observer",
@@ -924,28 +936,22 @@
      "publishedAt": 1798094519000
     },
     {
+     "title": "Muscat International (MCT) (OOMS) live departures",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXhOSEZPdUNwb2k3Ump3a252ZmxYaHNqbnhqbzZQM1hLdV9QZjhOOWw2VURuZmlWMmF1UmxnZVNaaUVtOF9WRk5ZSTc3dS1pOS1fSDdtRkNVaDhyTENiWk5zUkNuaG1yQklRNUZHWVM1dko4Rno5TUNYZjl4SWRwVU5wZUY2aVdBY0duSWxxQk54VVJsdmVlQ0k4TWM4dDlWdE5PdHlzTVczQzZTYk1jY1BR",
+     "source": "Flightradar24",
+     "publishedAt": 1798094280000
+    },
+    {
      "title": "Dubai and Middle East flight disruption: Bahrain and Saudi Arabia issue security alerts",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2o1TzJwVlRoamJMSEp6SkE5all1eUtDS196Ynd4RGh2RDNMVzN3bTRzb0pyOUVQUVNHejQ3Q0V2RjRwVzdnTVNHbndISngtN3RqdVJGaUp2Y29OQ3JaRFVSSTFHS3BDVm5aWXhkMnA3Nk03bU9GX0hkYnpacGhfUXR1U0ROSXhhcHhGNkFrd3dFZjhvdVlnTHhLeWZvTVdkZXNmcG1vUlBwaHZlYXFJc0o0aXNCT2RGTTIxNjcyVQ",
      "source": "Condé Nast Traveller Middle East",
      "publishedAt": 1798093133000
     },
     {
-     "title": "Muscat International (MCT) (OOMS) live departures",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjlYZmQ3WnIxUmx4TXVRS3BxN25vdTRvMVNURGtZZVJaMElobUdmTUJhUHZRSlpheVlYNmVpUzFBN09nSVYxU3FfYnR1LVliaXkzekdnX0lBN0xQUW5WbjU4MTVCWmpOYmVaa202RXlpSTg0NU40Q2wwNkZXdS1QTDI3clBPS21KRjd2Q1VhUHNDQ0ZWalh4Y0daRHNEWEVQYmZiazFrV3Ytamh4Z191YThn",
-     "source": "Flightradar24",
-     "publishedAt": 1798091287000
-    },
-    {
      "title": "Muscat International (MCT) (OOMS) live arrivals",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREJyQ2RDUE5jNHBJdm5rLWlXUGpvYV9GZDd6LVlXU2xPbS11ZWtva3oySVRsd3JxUjlEU0tZT2otX2pZZG5VYW42QTJXdUNLNUxIT1dXZWZNWDN5emJlbkJ5NXZINTR6SjFXc1FnM3NhOU5xQjhxYm1BbFpEWV84RDN0S1JNRWx6Mm5QUVd3TzVodVpwWXphQ0hmdnJPN2tVMWpOem1jVUFjU3BMeVNv",
      "source": "Flightradar24",
      "publishedAt": 1798090563000
-    },
-    {
-     "title": "Shamison Buttigieg",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmh6aG5PS3daSlZlT3JUZ2xpTGp2Z0pzN0IybHVGZDNiSFd5R3dBZURDMU11NFhaUU53Z2dia0tOT0hPWndHMXV1dHFYQldmR0RsUzFKN3pkVFU1S2xHekVyOWFMbUpnc1RyQVpwQnVIZms0NlFkMHNjUDVVSS1ESE5iV1pXWU9BbnZJ",
-     "source": "Transfermarkt",
-     "publishedAt": 1798087413000
     },
     {
      "title": "Hometown Hero helps Santa ahead of Christmas",
@@ -970,6 +976,12 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Kbm5HczVYSHVrRXNRbmdLamRLUXhEMmpDbUxwYTFuV2VIOFVYV1VlLXhpOEJWSy12b0Fmak80SnphZlg4NGZHcDI5NktVWVdReDA1cDBCY0lZQ3lydHl3cjdBdmxsdjNXNjlSVHU2TVRVMlNBU3Z4T0N3Y1pXZDA",
      "source": "Fresno Bee",
      "publishedAt": 1798077120000
+    },
+    {
+     "title": "I'm flying to Muscat. Track my flight on Flightradar24",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWWZDckNBcDdEZEhSbW92akpGeHdQS1hRdVBheUR5cGhsUlpfcTZGT3hnUjRmbVptS0VSeTQwZGF4TEJxV2IxMFFQakdWVGRwMXNZWVo1aHFqcjlLYlY0SVplZFhBU0trMXNvQkJ5NTQ2bjBXeDdrdU9n",
+     "source": "Flightradar24",
+     "publishedAt": 1798072841000
     },
     {
      "title": "PM's Arabic remarks to Sultan Haitham highlight deep ties",
@@ -1104,12 +1116,6 @@
      "publishedAt": 1797834825000
     },
     {
-     "title": "Won Over American Palates... Tous les Jours' Shine Muscat Seasonal Menu Sells Out",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vcF9rbzBOclpHNjFQcE1KSXdNdlI2d1FHVG4yNkdMeWJqRTFfYnRNQUVaZGtoVlV2LVBfWlEwRHRfc1VDN0FmdGJTQVhKeFBpbFBCZUxaRUpMU1BCekRfYTQtR0I",
-     "source": "아시아경제",
-     "publishedAt": 1797834032000
-    },
-    {
      "title": "Mukhaizna (UKH) to Muscat (MCT) March 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5va0FlTzdMdnotNXhKTjBtVGdTaWdmcGJiSV9UcUxKR0NiVEVieFdUQk5HRHNpNGY0MDktdDF3Y1pYZVRGWmpBcnpSYXpDcjg5NG1oWkpXakk0YnVJNkNPNUhtMEhBRzZyc05DMkRQUDhsczVLcmc",
      "source": "FlyTeam",
@@ -1120,12 +1126,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XUlRPWWlNT2JFU25RN3BNQWpobldjdndoU3VMTVdna0w5UnVxZ2pnSTctdFFqODhHdnE4Ylc4UmdURUgzX1BoMA",
      "source": "Dawn",
      "publishedAt": 1797829273000
-    },
-    {
-     "title": "Kuala Lumpur (KUL) to Muscat (MCT) May 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZzI2c1RoanZzWS14bkgyaFZJdm1oM19DYzZDNThyUEIxanQtdzNhUExUNy1ObERJLXkzai1iWWhBWTBTd2R3TFVVTHc5b1JlbTZMU0Rlby1GNFFQaXkwNzlHUzVEVGlMckxsS0RpUnRaZy1IckE",
-     "source": "FlyTeam",
-     "publishedAt": 1797827911000
     },
     {
      "title": "Manila (MNL) to Muscat (MCT) May 2027 Flight Schedule",
@@ -1164,6 +1164,12 @@
      "publishedAt": 1797821667000
     },
     {
+     "title": "Top 7 Must-Do Activities in Muscat, Oman",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DaHloLWMzbWQ5VnhISXdyNWVTNGE4Y3loM18tV1lMM09aY1RxeEo4TlZVTVIyelJ6bkdnX2pKeVNSeUY4OG82dFNjVC11S21ZM28weVJmb0NlMDMyeEpiTkdMbWlhdExCU2M2YUVyMzVJTWVaZHdpTg",
+     "source": "IslamiCity",
+     "publishedAt": 1797818423000
+    },
+    {
      "title": "Peshawar (PEW) to Muscat (MCT) May 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5haU1DcXZHN1owaktJWTVhbnR0UWFJdWFRZTNnSDZ4QUI5YzVEdzF2WEhrWmF3ZDkyLV95dVAzamEwVHNMWjh6bUJCU0pDUGttNExaWm5hVkEyemVpdVo5X1lYWmNkM1FadG11ZFIwLVhtZk1hemc",
      "source": "FlyTeam",
@@ -1192,6 +1198,12 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LWlRUQWt1NEtxeXphdjZ2YndjMEpZdW1kTjZDY1lrT3ZEN01OUTg0b3QyRFIxZ291LXFBM1VxN0toUEJVRWh1YXFfeEVFaGxxRE4xRHB5U0F6MzlpdldUeG1tVlcyZWxnS05uMHdHNW0wMTBBNnc",
      "source": "FlyTeam",
      "publishedAt": 1797808511000
+    },
+    {
+     "title": "Colombo (CMB) to Muscat (MCT) May 2027 Flight Schedule",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZGozNGFPMDRtYkY0d2RzN0RLZGt0c2NnWm9KTjROTkdielVzajQ3Y2ZzcWN4eXJYNTBDd1M2REVlZEVwQV9JNWtfMFBsQjJWdW9tTk43WkhaRWk4Y3Z3V1BnaGRCQ2p5eV9FeGZmTkdyelE1WVE",
+     "source": "FlyTeam",
+     "publishedAt": 1797807784000
     },
     {
      "title": "Muscat (MCT) to Medan (KNO) September 2027 Flight Schedule",
@@ -1266,12 +1278,6 @@
      "publishedAt": 1797770609000
     },
     {
-     "title": "Muscat (MCT) to Islamabad (ISB) August 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OcUNwTDdYRnlKbW5lN1lhVWFseTdLd21MZ0VjYmRPeGplX0pURXJ5aW1uemhfQjZsZHhIZHN0V1BweGtQaGp6eEJHM2xjMHBiNGpUbmsyODlwVlJXdlFkb3p5eGhWX20ybFB5NDdyZ0RuV0VUYVE",
-     "source": "FlyTeam",
-     "publishedAt": 1797770343000
-    },
-    {
      "title": "Mother and daughter found dead in Muscat laid to rest at separate locations",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMWlCRFlHdEJ5dXhoY0Q4bEdRaThGRXFqZ3lLRGpsZlJlN1o3QklhaV92Z0tOWE9sWTBvR3hfUWREQmNtRVgyTkZHZjROMktQbm1aMC1lYjFZZmdGYjF5cVZ5bGhyS0FWSnd1ZTAxWm1hc1NTLVdPWmhBY1pmdlZOZnNjaGVXcE5jU1ZhU2V6NmdFcE81clgxNGM5am9TclFUdTkybzBSOS11NkpoM01iUldMakpGQ0gwQjRMZ3o3MkNQLVRtdk1vSWZn",
      "source": "Onmanorama",
@@ -1332,12 +1338,6 @@
      "publishedAt": 1797667200000
     },
     {
-     "title": "Muscat International Airport Arrivals",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWs3Q0R2X1c1SXNXR3l3b0NDd2p2Z3Fpc2JxX1hldC1uU0lQQ1hIZ1ZvelRqbmkycUdnby0wai1sYkxvZERnX0VMZ1hoNjREZnNGSXJlV1U1RzdlMEc1TnFBVlhvMmpOOVNfSEZXOGlPNE1xSTZUNXFzQkpISnZKUjVTNlNoaXJaYU9KZElBTzdfV0pmT01nRzZuajBwbUtQb2pKUHV0VW5UVE1SOGg0",
-     "source": "Flightradar24",
-     "publishedAt": 1797664172000
-    },
-    {
      "title": "Manila (MNL) to Muscat (MCT) June 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jMmxJcDE2UTBVdnE4OU44NHdGMFIxNmNDdFc2aExoRkNWUmJFRHkyWlFha0Q3QUdGR25nTFlVYkdhN1RLZEtfQ3NQY1o4NWJuYjgzVGtEX3UwMGg5OVoxbU1RdVlTYTkyTGRXNFZnaGVLNG44LWc",
      "source": "FlyTeam",
@@ -1360,12 +1360,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQZkg4enpObkRUcm03b2xkZ044RXY5QUh1emR1aU9zMFRZaVNBSnpaSERDa18tX3ZRTnRJR19qMnhVQ1FabmpiNlRkYzlJMGNCMkY3NkNrZS1YZHltQTNHT3FTTDh1SGwyME9UblZpTm5tOWxhU3c",
      "source": "FlyTeam",
      "publishedAt": 1797633376000
-    },
-    {
-     "title": "Muscat (MCT) to Hyderabad (HYD) November 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbWI4cmFRdjZBaDUxY3dUblMtN1g2eFN1eFU0VmkySjY4RG8wRHM2cHhkRWlVTmxFMzZTYl9TN3d1OVIteU1uZ3lyVXlmT0t4ZndLT3RRV1RMVUMwNzhidXhoVUl6Rzc2b3laRy12SlNucElwUkE",
-     "source": "FlyTeam",
-     "publishedAt": 1797632826000
     },
     {
      "title": "Muscat (MCT) to Colombo (CMB) September 2027 Flight Schedule",
@@ -1422,12 +1416,6 @@
      "publishedAt": 1797594113000
     },
     {
-     "title": "Muscat (MCT) to Peshawar (PEW) July 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtWGZJSkRnT1NWQVdqN1p4TzZka3hVYl9oLVFtSDIxa2NXSWxfT2o4QnBPeU0xQi11LTY4dmpma19TekZuSFJ4UnVpdHFpaFhyY1A3TjNBWEN5OVh1czVyRE5wWW1mTmdtNnoxVVY3cEVfMUlzNXc",
-     "source": "FlyTeam",
-     "publishedAt": 1797592759000
-    },
-    {
      "title": "Muscat (MCT) to Shiraz (SYZ) July 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWWduWWJ6ODVQRGdxdXc1WTUtNUpEWGpPS3pDMzh0dEd4ZXFaZFZ5Q205eEU4aHBaRFg3UWt3RlFjeHRxYWlVeEt0TDFRRUdIQ2FnVkUwWU1mb2FVa1UwZDlFZmF5SVQ1czU4UG8xQXVXUVkyU3c",
      "source": "FlyTeam",
@@ -1440,16 +1428,28 @@
      "publishedAt": 1797584702000
     },
     {
-     "title": "Masirah Island (MSH) to Muscat (MCT) January 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43cHl0UFkyeFFFS29WYzJJcS0zSDl1VzZid0tXamhKSmZZUHZlVE5tSVZSV1d0UEEzemlmeWFISGZxank4c1JiSlVWMGoxRkxqS2JjRG9ydE5JekY0dmpOTURDSDVkVFJYNi13ZkMzbWhTS0VsekE",
-     "source": "FlyTeam",
-     "publishedAt": 1797582532000
-    },
-    {
      "title": "Mogadishu (MGQ) to Muscat (MCT) April 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aGJwWTVZQWRUeEVHWWJTbWNadllEZXpOdWdlOXRqTHRVSE9mZ2VMaEk3eXRJMHExQ1NaVGpjX05lakZqSENMQ25fOElNVjUtQlROejdBOFJoQXhBSVpRV3VveE5IcnlDWDVqZGFEMV9KNjJtOHc",
      "source": "FlyTeam",
      "publishedAt": 1797582224000
+    },
+    {
+     "title": "Muscat (MCT) to Amman (AMM) May 2027 Flight Schedule",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5welJ4TGJPS2FOdlpfdVJ4bzlQcHN2X0NmRFg2ODNhN2I3QTBtcksyNGs3clBCODRudXZ1TzZkQ2k1Y2pWUXpwS01lRnZwT1dxclZRU1JFV2FsQmVwM1VYMGE5MmlOMGZVb2pEVU5fVHdPdUVfaGc",
+     "source": "FlyTeam",
+     "publishedAt": 1797577299000
+    },
+    {
+     "title": "Muscat (MCT) to Peshawar (PEW) March 2027 Flight Schedule",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CWl9Dd1pIb2g2ekI2TTZGVkM4c004cnA0bWhHQzNtN1Utb0FzTWRWTXpxSWljekN0aUU2d0NKVlR6XzRPcjQwQ19oVXlELUhieVFOV1ZmS24zckJXYkhva3ZjOXBaUTlCZVRob21Fa3d1MmUyVFE",
+     "source": "FlyTeam",
+     "publishedAt": 1797569319000
+    },
+    {
+     "title": "Quick-fire questions with Hakkasan Muscat executive chef Dai Chuanyang",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1NWWmJOWTA5SDktODZyeHNfdGgxYnp2QlRQcmM5WFdjZnNDVHRPZGVnMU00bWdsc05iYTdqbVpCMERuVGtySjQwNXl4TmlJZEdMR3VpYm9xZkU3OUF6ZVdhc1pkb0R3SmJHaDItSERiZm53VjZqc0drQTRzNDdzcHN4RTRzMjNCUUhMYW9tVFRBZEFiMzJEVEphQktiQW8yNGZ2V3d3MUVKQ3lUT3ZvNA",
+     "source": "Caterer Middle East",
+     "publishedAt": 1797568200000
     }
    ]
   },
