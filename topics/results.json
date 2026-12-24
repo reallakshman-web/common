@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798148054529,
+ "updatedAt": 1798153272132,
  "topics": [
   {
    "search": "Tamil Nadu OR தமிழ்நாடு",
@@ -1455,13 +1455,49 @@
   },
   {
    "search": "Cricket OR கிரிக்கெட்",
-   "checkedAt": 1798148049585,
+   "checkedAt": 1798153267254,
    "reports": [
     {
+     "title": "Operations Dept wins NER Varanasi cricket championship",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSnEtZFROdzIzWktPYzkycVJyUGFWT0ZCTlZ6dHJ2YjgwTmJIVzdEYnkzbDVPQ3ZOaDJGaGdDUFNmdlFZVzNWbEpibWFiRXltWURZY3B4cmkteDdLMEJlMjZKc0NoR2FxOE5JMXhoN2J3Rmw2WW5PZjItZE1La2VvemRobTlrYnpaSlNoYjJCZmxUT24tZWJUU2U5d3hWQUk1UDVra3BjMVRpYXhlMTJrZXI0TWp0c1dJLWw2TkRwbllOcEVOdm5DMVNB0gHPAUFVX3lxTE02VGJva0dzc01QZVdkckV0ZVliZXR6T0xiMS1wSlFIeFpQOGF5czVXZDdDWEJ2Mm9xVGtFQXJyV0l0ZkFjSl9JU0lLbVY2bG5NVXBwTHJKNjUyb0hicjhJeHJWY3BILUFwb0pZempaYkhLck1qQ2FzckR0MjhrbXNpTmhyTWdGSkt1QUVnTnE2WDd3a1ZRQ2FTZnA3SC1wa2V6cTdUaC1yREtGWGpfZDVSNmVPZnN3ck1OdzRxSjFaczBPZE1uclh6VThTRzMtOA",
+     "source": "The Times of India",
+     "publishedAt": 1798152780000
+    },
+    {
      "title": "County cricket's off-field chaos offers a reminder that sport is best decided on the field",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcnZFWW9KenJSRzBFXzl0d1gzcUR0eXNQODBHMlV6QjBPUWUycUxBLWp0QWhfOE5kX3FSV0loVHQ2U2VoTDh4NlRPNmxJOWc3aTJFcVNreUJ3TmtrMmJCc1VUaE5sTjJzZkFYTV91T3VlNDkyZkF6VEp4dW1iRkY1cEk2Z0c0eFVKbVBVZW11SVV5M2NrbDRTa1pmTDJVTHk4Yl9EU2Q3M3luYmNTcklPRzZES0hISXNmclMyZXJVb3U2MjlUNllNSXBCT1VRUQ",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOFJoSzRaX0pPcy1vZm03N1poODlhYkRwUGdpOFhoT2w2UFBYdWtHVzJnUUN4cHlhdGRMaHdtWjltWEY1YWhqZ3F2Ri1aTlh0RUxETFhCZEpjLUNwcXRyMmg4MVl2VkZ4SEJYdWlLYTBoS1BzU0VsZGFpYXpvdktnNHBzZjhLcTJudW9TVmJBNHdKR3NnX0hkcmRlYlJVMHp1WVJILS1hTVp6TC1TTGo2WkhjWEVtOUU5YUZodFFFWnBpbXJoMU1faUhaRXVrZw",
      "source": "The Cricketer",
-     "publishedAt": 1798147534000
+     "publishedAt": 1798152477000
+    },
+    {
+     "title": "Nepal PM Balen Shah discusses implementation of agreements, cricket with PM Modi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnFlOG5BRV9RcjkzRmFQRDFCenpSS1RRc0lncURpZ0ZObWhFSjcwN0EzbXJHYmYta2VNWnhLR1hzTWN4OWl1MmVmN0I5UHRMdmdPcU5hcXduOVZabE5wa0VyQzNBRjlNQjJBX3A1RC1hUTNZMkYtd0F0cllVaUJIc0NyY1dfUmtydXNrSnZ5dmQ1LURNZHBwMW0yTklzNlBfMGVTRTNmUWdfMm9Uaks0OdIBtAFBVV95cUxQS2xzYUdFbGIxUG9EUkRCTFV6Vm5UR0t5REJNNTZ0dmRqU09SSzRxNUVvYjlpRlh4WEpvQjM0WW5UM3drSU5odEdfZzZOOTN2UU9BR1IweUI4N2xIUEFlTDZwQU1DS3h3WXI0TkJYeUJGM1F4MGcwWU8zaWxNelRIVHVCUm1vdTBxZ2lKZlZNRUtfWnNqeG9Kc3otMXlwcy1CTmJWOEUyQlVJWGNHWUxXS2ZQbTE",
+     "source": "Daily Excelsior",
+     "publishedAt": 1798151678000
+    },
+    {
+     "title": "Latham speaks ahead of Boxing Day test",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFlzcEp3dDlKRnF4VEFROERhblAwZnhYR2huMWZmbFFvRUVoOGRzLTlZWTQ4T0ppWk1GcFkyRTZXNlZaeFNkaUhNc3JXQjNGNEd3ZmkzXzM1NFM0dHlUaW43cFNMX2RJZVh6WUE0eUhiMTI1UmRrMXNNNFFidUxXSHpRa3pqaFdmWlJWa050X2xfN0xjZEpCREtKNi00YU96alZJUnhPX25weHE5Vm02ckNn",
+     "source": "Fox Sports",
+     "publishedAt": 1798149015000
+    },
+    {
+     "title": "Cricket fever grips Odisha India-Sri Lanka teams arrive for Barabati T20 | The Pioneer Bhubaneswar - newspaper",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVTMwdW5uQnRWUnRrZUdQbWhBeHRfNU5OeWNuNmpBM2c3RlQyTHlPWHpNdjFYQUx2WVJsTmplTGpLd3dqYThXUENLdXVreF9lXzVfOXhEb3hzMGs0T1hyYzNCZF9iYzZCLVk2R1phMmVPeS1VX2lDcWtlNEdHUXdzU05NbHBDTWkwU2RZdEtUREczUkdEc1FvT2JaZ2ZQbXVIZFBNSThTQVhNTDRLcVl0ZU15V3ZiTUl6VEtYcW9RMlpaMmdmUllJYThZNjhLRHlfTzFr",
+     "source": "Magzter",
+     "publishedAt": 1798149003000
+    },
+    {
+     "title": "Fraser-McGurk shines again as Renegades secure another win",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFZzck1GNjFlUzhQZTJmb1NybmFad2ttQWJsVzlPalFUZVJlZHhSUWxJMUdNSVBReVE5Zzg1VlRiVmJDWW5BRFl5UUZzTFpsNHBsMXpZS3JRNEFQd3ZDNzd4THdCMVA5QlBudThoYjJ2MG1yTzZiQlNPV1VLdGNTM2dCcHhTWVc3RE5IT0dVcXdIY0tlWHlZZExvTm53YlVKVzMybGFxamhuaEI1eGEwblVTaHBWSWJPSE96TURQSjVmSUlwbWZuTU1rRQ",
+     "source": "Fox Sports",
+     "publishedAt": 1798148764000
+    },
+    {
+     "title": "'I'll start by being honest...': Marsh breaks silence on $13m move as Aussie legend signs new deal",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZnOS1vUFdQcjYwVGVmYlY1M084dXFVSzF3Vk1CSXdPNVk3V1BvMTd1MFZub25HWkg2VHllLXBuUUpsdHcyZldyNjFxQVRSNzBTaWZuZ1dBbHVjOWw5LWZDUHk5eFctMGo4MkdYVnNkVERra2ktQzBRaFRwcXp1bkRNZUt5X3pPREZ6eVdKM1FmaVNJWDRiNVhDVWVnS3h0aDJTNGZIWlNTTEpIcFk1emF5Y204REltWHYtS3NKaWstM3llVUdBM2ZpMEhaU3pUWkhRa2MwNDhpaWs",
+     "source": "Fox Sports",
+     "publishedAt": 1798147211000
     },
     {
      "title": "St Martin’s Cricket Academy Celebrates 15th Anniversary",
@@ -1470,10 +1506,28 @@
      "publishedAt": 1798147165000
     },
     {
-     "title": "Cricket: India mark landmark with T20 series win over Sri Lanka",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkRSdUxLTVY0TFc1NWtiT3l0ZmNPQV9STG91UWllWFRUeUwyVzdtVlFWeUcxWmRZcGpBWFZLVzhkZUxqVElUbEZoZnBqeEdRWE9iYmtzSDJ5bV8ySjUzUGQzaUtRajFJelhvUGk2dG41cENhRDJKeHFvUzBibEZHZmpxVWpsa2s5XzR6Q1Jn",
-     "source": "Sport Nation",
-     "publishedAt": 1798145279000
+     "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz",
+     "source": "Cricbuzz",
+     "publishedAt": 1798146421000
+    },
+    {
+     "title": "Obsessed With IPL, Blind To Own Decline: Pakistan Cricket Priorities Are Backwards",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVYxc0tyUTdiVGR5THVKY1drMmNpMktJbXdxN1pFdHhtdTRsRU9FZU5lWEVzRE5KNjRCc0xhT0dTUG55R0pwazhRMWZ1bEN1SG5oS3JRS2pKLVlTWjJDem1EbWVVRlpnTEk4Ulg2QXFFRVFEdVFCYnptN0JjLUF2SFFXS1JwSUtvalVjQndfUDZmYzg5LUQtbi1JSWZkUkZod25STGhnVFlNNnVsTkN1b2Nma0VvVnd4aFlMQnNyX0NRbHNqWUFUeVVWS01Gc2c",
+     "source": "NDTV Sports",
+     "publishedAt": 1798144846000
+    },
+    {
+     "title": "Women’s Cricket: India lift U-19 T20 Asia Cup, defeating Sri Lanka by 65 runs in final",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzdXRUhrTEhBdzY1MWMtdGdJem5QYTZMTUtXREsyOFZybkZfMUJFQnhqYi1IcThwVVkwVE9kNHdKVUVZeXFXREhFcFJMVzgxUkRpVklhQWhsdVBPWWY2dWlHNU1JMDhQWW4wdmxuU0JDc3FZNUhTWjc5QUo3bWFrOGFzWkJHWnVvcjg5VWw4cXJsWXVGd1V1elN0RmlTdk9pU2FLZDhteC0yVU51aFJxSGItUnBrNnBtZkF1UGx3",
+     "source": "News On AIR",
+     "publishedAt": 1798144788000
+    },
+    {
+     "title": "Bleak reality for selectors as hidden cost of Adelaide defeat revealed",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWTJvVWJ5SnVJa1d2bkZmVWgyYUZrT1ZYakVrV2RVY3otOHZwb1M1b0JRTjRta3NDelF2cTJMcG9vTnlneHRsd0ZlYjBYM3J6U2NHTENuaFNMeWlPc2lDOUpmcUh2NnB0THRpelNkNXFPS2l4UjBiV3U5bzNVdnM2TzlqRWU2YkV3WjZlZFRCNldmc0w1RExCSkdFRHYzY3dyRU12QUF2VUVtUVFZbF9tXzVJSkpoOHlfeHAtMkI1dDRrN2d2N09IRG5B",
+     "source": "Nine.com.au",
+     "publishedAt": 1798144309000
     },
     {
      "title": "Boxing Day Test Cricket: Australia vs. New Zealand Preview",
@@ -1482,10 +1536,22 @@
      "publishedAt": 1798143926000
     },
     {
+     "title": "Cricket match squads | INDWU19 vs PAKWU19, 6th Match, Group A, ACC Women's U19 Asia Cup 2026",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3BuUnlWOW5YWWx2c2FXN19vVWdNYnlvdnJVMHVkWG9VMFI1bkFIUHhCTHZSS0hUZkFzWGR4MEUwOUJ1TjdpRll3V1F4ZWJhRkFha1lIR1ZYTG5Zay11ZzlwNDUtU3JOeDYwd3R0bmNZQXBmbjdfZjZoelhSaExtNWs5OXF6Rm9aRkxqR2h0d1lEZlhqMkxpODdDMG05WEJFRHB3aGoyeEFoU0JqZV9SWG85MjdkWlVUWGc",
+     "source": "Cricbuzz",
+     "publishedAt": 1798143660000
+    },
+    {
      "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1djcUdfZGFnZm9GcWtPNjlBVmNsejVscDY2eFZITXBfRkJNR2UtdHBRQW5tQVh3bXRVQ0t2NWNPajMtUmxoMkRnbGdzX1dqZXhmd3ZfVFpLQ0FtRmtodkZsQmZuazBvY3REZzhlaTZoV3lWZnBTd3pvZTFYWklLYkhzc2I0NGg3MnlhOFJLYVBEMDBpSlQ1aXFLa1RiQjRra2lPVDlDZmQzRjJFcGY4",
      "source": "The Guardian",
      "publishedAt": 1798142400000
+    },
+    {
+     "title": "Cricket match squads | HAR vs JHKD, Group B, Vijay Hazare Trophy Elite 2026-27",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHFiMVU4QTN3SUNxbXNKMUpOTHNTQmdSV1VzMXRjY1JUeWV2QTU5dno4VVdNYnY2YU5KbVkxS3VVQjMzdXhmdlpIU3hNZ21TZU1pbmJZV3dNUVZRWkJBbVQ5Q3EzcU5DcDJrdEpGYlpqTWJWbVNtMjB6QkwzUjZwenJZcWdMdFFmY3JkcW5pdFZTX3lBb0ZIMkt0S2h5MmF5V3B5ajMzME8yQQ",
+     "source": "Cricbuzz",
+     "publishedAt": 1798141594000
     },
     {
      "title": "County cricket ins and outs - all the signings, departures and overseas arrivals ahead of the 2027 season",
@@ -1518,10 +1584,28 @@
      "publishedAt": 1798139027000
     },
     {
+     "title": "Cricket world calls for rule change after Aussies dudded by 'unfair' moment late in second Test",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWW9OOWtueU8tREJfdVBZS2RhS09IU0pmeFIwMHpqSWRBTGpwcGpfYmFJU0JSNE1CM0dMdHE3YVhQbkl2SjFIUDA0U20wR1p6SFVKaWViTkN2ZGlfc19rRzlrWGUyQWhEYjlGRDhoaFJYWnJPc2ZBOHluR2NyM3BnYUJXSEpTd1NvTi1lNHhwc0NRenJBNlg5Z1Fwb1Y0QWt6cVFHVEdMcWpnSEF1UmR0ZWZucy1VYjdKbnUxd2pMakl4bmNSRnQtQmxGSHVheDA",
+     "source": "Yahoo News Australia",
+     "publishedAt": 1798138800000
+    },
+    {
      "title": "“Batters not taking responsibility”: Sri Lanka captain Kusal Mendis after defeat to India in 2nd T20I at Cuttack",
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYTJMVWNlSWpETmlaVDU5MGI5MW9ZWkxyYi1qX2VPSk4xMEZyTXEyNWdWazFtekdGRDdRWG4tRWY3d1FpdEQ5N0tXWjM2VTJubk8zR0dvcmptOUpTMUF2U0kzOFoxb0tXWEtoSUF2dE1ybUFscGZqdzZVcVBZSVp4MHp5XzA5Z0RFNVllNkF4c29vRWNQZWg3N3NSa3JyZHV3aGVhMkt2TGdBMV80TDdIVjF0OTNwNmNIdU95TjlXYkctbUdubF9vMEdjYlZCSmY3RUtHcGREcUFSZURsWjY2WkMwYVhWdGtFUEIxWUt2SGh1UjJSeC1sRExXSGJrWGpxUWl6cVlB",
      "source": "ANI News",
      "publishedAt": 1798137900000
+    },
+    {
+     "title": "15th Match (D/N), Afghanistan Premier League at Sharjah, Jan 16 2027",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXFBQXh4cTBTelFzMGhzdk9wUFFDMnVEX3A1cnFadVNzX2NhMGt2SFRfcXBFZWROVFRQOWdCRXo4Vlpmb2FzX19RbE9XYkpBZDhzeEMtV0loenhGMWZmS3lGckhOZ3Voc1AzVlVPX3VxaVhpNXNWWnBqTEJwMHdWZ3k0UjM2MzEyTUJTQ3l5UG9YSHoxWFdjeXdZVTZRN2lWUVpKQVpLVVBOeEZEd3FOSi1LcHI2Mk5uV1dzWHN3",
+     "source": "ESPN",
+     "publishedAt": 1798137781000
+    },
+    {
+     "title": "Gillespie: The Boxing Day mistake which could ruin Indian dream",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUkhvSXQ2OFd2WXU4WkRtQTc1ekxrRnlmLTJaSVM3SUc3TGtEQnBOcVFud3hhc1A4QzVhekpiQ0xQeDRfQUZucjBoZElVRUsyV050MHhtbk9ObzFHcDdya291aTdWMVlpUkhXcVBTNTAyc0d2Sl9yQlppQXluMzA4RnE4TGQtQ3diSEtLN2FBdWd5dFdkNktwSjljZUhobFpQRjR3bFBPRnR4eGRiaEl3R0puWWVqSlZPbGNKZjBlLXFtLWhpazAwTE4wRmFhRjBRazd1MXZKRk9hVW1QUkhtRkRTQzdydkVrU290RXhqNzhRMDhvN3RUMl90Z0Z5RV9seVNtaDNHZkRldzFRaTJ2Y0Nkb3J3UQ",
+     "source": "The Australian",
+     "publishedAt": 1798137520000
     },
     {
      "title": "\"Nothing more important than winning series\": Shreyas Iyer hails Ishan Kishan as India beat Sri Lanka, clinch series 2-0",
@@ -1530,16 +1614,10 @@
      "publishedAt": 1798137360000
     },
     {
-     "title": "Wouldn't recommend my kind of journey to friends: Koushik on switching from Amazon to cricket",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2dkdDNzc3RTSFpKVzRqZWp1OUNOOFVzelV6U2VHYXhkMTItWDRrdmVTTUdoS21wZG8weVM1eWtZZEoxbHZObmdDRTAtMmxrVC1aWHRxRnNhZVRBVE5YY0tlUFVCOTdxMW1vaTNESVFrTVZuaERESW5jc1d6Z0ZCckF2WUY5bDZ5RUQ2cVBTVUJQaUdRc3MzLThVOHd6MUJUOGNuUWR2SmhRRWtQZW5XSG92VklUM0FveXBMaFBoMXhHQ21aWmk0Tk9YTkNqUXhXWUZTUDdYdjJNQnlh0gHqAUFVX3lxTE5OX3dBNXh5aWs1VDJhRzhEaW1kaUMyekRWTkRacWJOMnBBdGItSkJ4VWc1SDhqRlJfNkI4UFB5a2NkWkZUMm9tYmlBb3U2TmttTXRkSi1wNDVUUG51b2Z5MTBJYlMxSmZXS1lOSlR4akhGczh4QThndV9YN05TalZBUTZDcHlRVnZLbkp2OUxZQUhZWkxZdG5KSmRxM1Jvb0xTNWhabVJPTmktOVhFdUczWkM4UTRSTkp0dEd6cGVFNWVWUXRBclFQQWkxdDNnd1lCbjF1Q1N5Q1Z2ektjMDdZTXRrSkR3cW5TUQ",
-     "source": "The New Indian Express",
-     "publishedAt": 1798136824000
-    },
-    {
-     "title": "Lucky Star Blends Live Cricket, Interactive Shows in India",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTZ6dHI1RzYyN3g0eHF1R0pQRHNsWU1sbTA5eXVzSjFXZmI1OHZyZERVLVYxenFQelZOV3dFR0gtbU5QQ0t2T3N1UlZFai1JRTBGUGtTTHNNQmxYQ205T3hQNUVTY2lPcjRuS0FSeHdoanRkajRKaW5Hc0ttLXg0bWVaSQ",
-     "source": "tennews.in",
-     "publishedAt": 1798136692000
+     "title": "India celebrates 2,000th cricket international with T20 series-clinching win over Sri Lanka",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZVo4cGtvdzVvellDYVFiaWdlSjZBNWhrTWdvdWtUdFdhMkk3LUItaDR3T1dpNGNaX29QZW5MbTlJVndSNlFJcmxOQTVrdVNZWERnOXEteXhaQkk5MHN5cHBubDlreXZLUGxyN1MxQnIyMDVRV1JwaU01N3JQeFFfRzFURjd1YkFPLTVfQUQtTUpRTlNzWnhnMXc3MWptaUNWS2hCOTI4VjVxRGdqRXVuc0lkTzVnOWFVeWl4cExJNUFicFlDcmFNeGlUSDQtVDZlNVdzTXpHemVUZHNuQUl6dDNYUll5Zw",
+     "source": "Japan Today",
+     "publishedAt": 1798136423000
     },
     {
      "title": "Cricket-Kishan carries India to T20 series victory over Sri Lanka",
@@ -1548,16 +1626,10 @@
      "publishedAt": 1798136036000
     },
     {
-     "title": "Terdthai Cricket Ground, Bangkok details, matches, stats",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnpuZ083OWlMN0Zhek9QT0Jfal9wRUdFM1k2djdSR0lmbkd6Vi11azlGakVDSmZhNjJkZFpNN1k0OG9OVW9vckNLb1RhOFFaUnFzNWJQRjlUeG5tVzdFNnJsdjgtREl2bTZCQjlsX0NhODk4M0NYRVpXVUhZUTd0MEdGbmdKbXVIMTRJUTJYN0RMZGhHNnYxd0JWLWFjVEFzSWlublQ5Rnpxa01K",
-     "source": "Cricbuzz",
-     "publishedAt": 1798135837000
-    },
-    {
-     "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz",
-     "source": "Cricbuzz",
-     "publishedAt": 1798135588000
+     "title": "Cricket: Kishan's 82 leads India to T20 series win over Sri Lanka",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjlZM3hZNEJiRlMxV0FfYjNGN1FncjFieTVlbWhnbHhYTUY2SnhadTVJY3M0UWJyNnc2SzRIZTZTei1yMEhab0VIVDFRZXlUc25GU2hkdEg3cGRvblZVUTIzaDlmOHpqMjZKZzY2Xy1ZWDhUaFZRVjlfNjJZaFpHQVR1dG5GUGFKTXIxQWZHTlVmTmx0QU1RVVFEWUlmUQ",
+     "source": "RTL Today",
+     "publishedAt": 1798135791000
     },
     {
      "title": "Think losing to the Kiwis was bad? It’s about to get a whole lot worse for this Australian team",
@@ -1590,34 +1662,16 @@
      "publishedAt": 1798134771000
     },
     {
-     "title": "Obsessed With IPL, Blind To Own Decline: Pakistan Cricket Priorities Are Backwards",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVYxc0tyUTdiVGR5THVKY1drMmNpMktJbXdxN1pFdHhtdTRsRU9FZU5lWEVzRE5KNjRCc0xhT0dTUG55R0pwazhRMWZ1bEN1SG5oS3JRS2pKLVlTWjJDem1EbWVVRlpnTEk4Ulg2QXFFRVFEdVFCYnptN0JjLUF2SFFXS1JwSUtvalVjQndfUDZmYzg5LUQtbi1JSWZkUkZod25STGhnVFlNNnVsTkN1b2Nma0VvVnd4aFlMQnNyX0NRbHNqWUFUeVVWS01Gc2c",
-     "source": "NDTV Sports",
-     "publishedAt": 1798134718000
-    },
-    {
      "title": "No India-Pakistan Bilateral Cricket Matches For Next 5 Years As ICC Prepares FTP",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSzU2Y3p5cmd4SUdWUjItVzl3S0k5UUdKUXJzczVXd1VVamdnN3pfLVlQVVNITmU4Y3FOOEVIcVA2WlkxSlQyYzRTMC1vMnNkZy1lcVpSbWg2a01DSm5rRW5MTFJuNmt3Y0xaaGs0NFdyb0pOLTl1clAybXgwblR5Z0laTk9HNWRJMmd0QnB2UzFPYzE5LWItYnVTVXhNN29idlhEcHluWXJZTnlKUkFBWFlYdXB0Z2JOWkNjM1dYVXpsb2ZZc0Faa2xR0gHPAUFVX3lxTE53cjdwcXJPLVJjYmlTMFFwdDJ4YUNGY0g0Y2xzX3lTZmhhT3UyVkI2TDJlZDFIaFBHUXVzTjk3aXp4ZS1yaGI5X3ZMMnBPOW51MU5acUpqRFlXRGNsUWxrTm5QbThNdHk2emhSUVozaDZleVptRkoyMDFqdWtsTTBBbERWbUdsNkg1aDlMYTVvcVJUdWxkNkJ3dFllSVd6eHJtZ1lFT3p2ZE9VMjNkVk5idm1KcTI1ZGFfVkUyZm9ENHlqRjJESG9xNlRLcGgwZw",
      "source": "News18",
      "publishedAt": 1798134057000
     },
     {
-     "title": "Kishan's 82, Arshdeep's early strikes power India to series-clinching win over Sri Lanka in their 2,000th international match",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcEtMZXZVY1dYR2E3R21jdktDSWZpajFfTkZTMDdTUnpFNU1MQk5WelVvRXlnUnQzUnk5N1JEQTlzbjNvbWZjUWhLVmtJZUd4TUpsbXdPVE5FVXpNN1ZYV3dNNTFSS0taMC11NXBVQ0NvVlRRZTZNaHh5bDBBbmQ3c05ZM3JwVHNRQWhNaU53bVc4TWswQWs2OHc0Z2s3VmFhM3FlX0UzTF9OUk9GU0FHV2E3Z2lWTldDdjBtM3J6OVpkdzBNdTNlMmUyRXF2MkY2VjdMMndUaHRpcWdlT0tya1RfZVljT2VZdk9MeTgxbXY5cUxfbDFMVVNpOExuajl2NHIwM1R4RzB0X2s",
-     "source": "ANI News",
-     "publishedAt": 1798133940000
-    },
-    {
-     "title": "Laura Wolvaardt Urges Fearless Cricket as South Africa Face India in T20Is",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb1NEV0puVUVidml5ZkdaSUU5Q1Foa2NSME5DSExKQnB5TXlTZGVmMDBsMjZCQmFLVHNCOVJ1RndWWEc5cnJtYWxmSU9NV1d0YWkxa0hsRmdvY3hKQk8tNmFtMDJINy1MTjZKTTZpdmJiZm50SmloZVgycE1MMG9XLWp0UWNyTExQYXlCd3JKelFSOVBwNHFBT09DUVc3bHlZNk94OGRnRWtwNnRQeXN5TEF3RGFVb2hfdUV0SjJWdklmbTRXLTNRM0R0MGJ0NmNtUUF0aXlPLXhlYzFtZW15Z2dYUU8",
-     "source": "Female Cricket",
-     "publishedAt": 1798132833000
-    },
-    {
-     "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVFlEamVoWTd0SzN4eGRkSEZxZ3N0SHkxRGFNTTRaSmRJb1VxZEl1QndFUHpkZFVGdVFrSGJzcjBLTXdXQmROWnJMUTJHRWdTZkxFaFRRR3Z3cTlkSm5mOGpsOVBmbUNialdET05GVzdSdUpyOUZaYmZQZlJWUXRwOFYwMlB4NXJmQTVsVjA2YUlVWF9vMXJoazM0MHQxQXYzOTBnaFhsTi1kd2VZTGY0Y3lCREV2NlYxOHlUc2VWR2pOdw",
-     "source": "The Guardian",
-     "publishedAt": 1798131600000
+     "title": "India script history as Ishan Kishan's 82 powers record eighth straight T20I win over Sri Lanka; seal ser",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZ3pBbmhERmV2dmkxQW1kYzRBaER5blpxQjcwOTBNeHhlUVhvVUtUNWQ3Rkg5Y3Y4ZmZMaXAzNG9DOFJoX2pkQk1HRHBJQ2RyWVRpcTF1bDNycWxpQW9feUdEVFE5VmxKNkpTZlFxb1ZSZFMwb3g0enBMVDhyTGZ4TE9sdWRwcF9IYWlUVFNRRUZNanBaRE5DbTVWSVFVX1RjU3hrM3ZnLXVUNUtvTXpMaVU3UUhtR0pWVHZnRnBSVE1vSXRNejcwX0Ryb292cEY1QUluLXpfcENXbkNRWGNSLU1OTnhKeUlNNE4tMjVHd2YwbmwwNFlXZHFwVVpJTnZiaW9iNlRaWGVxSzd1dmJIM2FBdU9HaXVqdXJYeU96NDlHWDVvTURlR09FV2F5QUHSAbQCQVVfeXFMTjJMTDdjaGZ2WjJMbThTSFdsVEJmUWpTUmVwTEJodlNTcExhcHNvSTVNUWl4Qm5Jb1NvWjVHWHEta3ZsenhPdm5RVF8wdHZqV2JsckxfSUFUNV8tQm5nSTlwMmdsYzVIWXBlT2wtTFgyYnkyUERTSUZWblZlYmtjVHF5OFlrOXo3RmtKc0tCa1M4dGtwVUFNdDFPZDZrTUJZa2FtMEladkFTRTFUSVQtQWFFUTZ3OXRKRmM2R1RUdm1KM0xWamRjZTRraHFHazkzTjFjOVNiQlBya3R4ZTRUTlFNdTFWdWNpMEFPT0djMEQ3YU1RY1VMYUdVNUxWVVpIdFhEUFo5aWlSQm9PN3JodG9vWHpWX1pxWXExQlZ0RFhxamhIM19VSkFRVHlSMThsVkNBMjE",
+     "source": "The Times of India",
+     "publishedAt": 1798133820000
     },
     {
      "title": "Bihar assembly cricket league set to begin Jan 5",
@@ -1626,16 +1680,10 @@
      "publishedAt": 1798130760000
     },
     {
-     "title": "TNCA president Srinivasaraj: A second stadium, either in Coimbatore or outskirts of Chennai, definitely on the cards",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZFMzdXl5Zjl0R1Z3WVRpWGF5X2FXYVpSVXBtdUhieldGeF9za2p2T0xkd1ZFeVdhVzhYZVc1eG1Ba0lyUU85TF92ems0WTB3Q1FhaGg0UTB2bjB4TXlqc19aVmZiNUVpSy0zVkxuS1o5N0dzQmpMTWtkeTc3cUN6SWQyRDBuVzIwUmdWRlM0N0Z0MDU5YllmQV9QRUNna1NWSVJBalFGZDk1VXBRdzNwMGZDQjlJWUYyc3NfNC0zRGxIZktEVGFDN2ExMGZQSDE2NjAzZHgzeFJpVnNBVE5EMzB1RHQ3aG1FelZCWGxXX1dhamxoTENJOVJPUUpielgyT1HSAYgCQVVfeXFMTVRLZGk3Snh4Mnk2RTdURF8teFVhaFowSGdBLXR2UU9xYnJLZHNNakdua09JNUg1ZnM0a0JQQTZ0ajVzTGNUd3podXhQeTY3dFQ4SEQ0bTlYU0xpVGotWURERjkxQVdmU3dwbWJEejh3Y1RYbWhqeVFBWDBrbGVoamdiN1RsdWZhNkNFVFdTN29WZmRYc203ZUduZ3dMOEI4MmVUb1h2SVNpUjMxZVF0R2dLaHlXMnZTTGRrdWJ2R0VOaUhENTZhcEpGdC1nQ3hvNlRxTHI5S0tZZEpnVEhjTDJVRUFyVUxwX3Joc0x3TTkzNHhCU1RKdE90VGNkX09vRjA5NERsOUFp",
-     "source": "Sportstar",
-     "publishedAt": 1798130160000
-    },
-    {
-     "title": "Ishan Kishan Suffers Back Spasm After Record-Breaking 82, Ruled Out Of Fielding Against Sri Lanka",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjVjeDBTUlRQZU5jSDhBRTBJZTRtMlVobDg3T1Z1LURLcUE1WW8tM3JSc3hCZUFhVV9SbmJIdDFiQmxxTU1DNzlhMjVsbDVUU1dzZ0swX250N18zSVU5SWIwcFBWWC1JMHVQaS1rU1RuejczRFIxWHFneHFEOTd2NVAyNkw4cWEyQ3NFaFhDRTZ1dFFUc1BVSHhUcmZqN0VLLXpqSS1GeEt4MnRtcU01dWFyc1BCUUxadEZ3TWlNMWZTRGxpSXY0NTdweW9fbU9MUEg4",
-     "source": "NDTV Sports",
-     "publishedAt": 1798130150000
+     "title": "Cricket Tournament in Son’s Memory Draws Criticism of Rural Municipality Chairperson",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlhLRlNtRnRQb1IwM2xTaFZ0R2Z1NHl2SXVrMnZuVVJSR0t0dnNsMHpmZlFSZFBoM3Y3RFVKQTBoTGZCNGNUTHhncFI0TnR6VGJYRGdlMDk4WnFTbXVaNFFITFlOQ1VoS1pEX2RocDRmSXRUUW1Rc1lfZmh0YTdzbWllOHR2aGdlRVZUT0diemxQaUNuQm4zS2NmdEtKXzlyWGhHZVJQdGRlRDVYb1N3UjRBd3VsZHVpc2R5Wjd0eDNuaXg3MzlPeHNQUHYxS1ZZU0pONg",
+     "source": "Ekantipur",
+     "publishedAt": 1798130587000
     },
     {
      "title": "Bangladesh's grassroots cricket remains stuck in administrative limbo",
@@ -1644,34 +1692,16 @@
      "publishedAt": 1798129726000
     },
     {
-     "title": "Ishan Kishan Suffers Back Spasm After Record Knock Against Sri Lanka",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXZ1c0VaN2U3VlhhTnpuWGtseldXbElMdTFRdXZzdWp6ZU5NZkNPUU9JWUZ3SzVIQ2dLQWRzRmhRV0hrdEc0U3NGaWY2UW56TUd2TnhxWWFzaVRMajVTMUlZWi1ZMVNHTUhFR0xJUW5lTDd3RGctQS1tWmhaVXFOQ0lkVmFjMmY0d1ZMbHlIUXdTeE9vZTV2SE9LLXo2Q1dYekFkZFNNTDJyUnFrenN0Q0hwMjc4RHZEekdkdmhESdIBvwFBVV95cUxNRXZ1c0VaN2U3VlhhTnpuWGtseldXbElMdTFRdXZzdWp6ZU5NZkNPUU9JWUZ3SzVIQ2dLQWRzRmhRV0hrdEc0U3NGaWY2UW56TUd2TnhxWWFzaVRMajVTMUlZWi1ZMVNHTUhFR0xJUW5lTDd3RGctQS1tWmhaVXFOQ0lkVmFjMmY0d1ZMbHlIUXdTeE9vZTV2SE9LLXo2Q1dYekFkZFNNTDJyUnFrenN0Q0hwMjc4RHZEekdkdmhESQ",
-     "source": "News18",
-     "publishedAt": 1798129387000
-    },
-    {
      "title": "Why Prabhsimran Singh has replaced Ishan Kishan as India's wicket-keeper in 2nd T20I? Latest injury update",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3ZCbDVXV19qZkpuRTRKVTZpN0Yyekw5Mnl4V3ZlaC1GZHktbG1iRDNBQTlzZnoyQnVzM25fSlQ2RW1UMDAwUTE4UjhWQXZUczRIQ3NMd05GZ3V2MVpyOHYzT0VoREtyZHVfd01JV0RJdkRXZ2xkMDNKOW9rSWpjOGtQa3lubVhLUEtJWTNRblFYeHVjb2d0Vg",
      "source": "Yahoo Sports",
      "publishedAt": 1798128840000
     },
     {
-     "title": "Mitchell Marsh Breaks Silence On IPL Exit, Reveals Money And Family Behind PSL Move",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2hicUllZVVmdmozY3pPM3pldXU3dmlBZnVubFV4LWxFRWJNalpOR0UzWndLc0l5aEZIVzlULUtKUnhaOGZDWEFHcW52TjZfR3lwREZFd0lUcnBrVUFjMXNNbk5KS0xmaFM3bnlaQ1h4T0F1VEN3c3ljemhGR3JmbUoycG9hd21zU0h3bFlKUXlkV0NEUVBwRFo3WEl2ckl2RWRWWjZCM0VVWGhtanNkckR2SzR2ZFhIc3Njelh4V18",
+     "title": "Ajit Agarkar Makes Big Suryakumar Yadav Revelation In First Appearance After Exit As BCCI Chief Selector",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMllWOUdnXzdFMDhMMGpORUxhNWl3bklscVFQNjE0em9INkk0T290VDFUN1lib1NjRXlTQnZEaTJzTHhzbFlBVk1RZ2dIS3pmSlhmc283YVd5eTBwdm9sQlpjemN4WmdRSW52OGpIaTlxS08yR0d3bTJGU3I1YzEzd1lDTGlJU0k3TGFnZDZWN3VVeXFUd25IOWF4LUM4Z1hTdkpjWmphZ3hrbzhTa0ZqNWI0aWZ4c2xrTWVHRFY2T1BXYUFSS1Rj",
      "source": "NDTV Sports",
-     "publishedAt": 1798128549000
-    },
-    {
-     "title": "Asa Tribe doubtful for second Test against South Africa after missing England training session",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdzZwRUxndGVvSjhCYkJvMWlsOFV2ZU1pd3JXamJHUFltYTdvNGE3SzZFNUJnOHhEQ3p2cnY1akdxLXZxQ3RCSUhOYnFBQTloWmZhVVdQMGk4MGFSa3RZOGJBTlU4N1VkLTlYS1d2QS1EOTVSRXp3RVJZOTVWajJ1T055a3A4Z09yQTJlb1RHNFpIVWRDcWFtZGpaSktfT2tINDQtRngwZ3hZMkx0WUFjYjMwZ2F6OC05bGktNmNjSExhYVhMaFpDTFd2VUlrQWNPdUNncXI5cGRlN0ZPUGxZRjNMN2M3OEU",
-     "source": "ANI News",
-     "publishedAt": 1798128420000
-    },
-    {
-     "title": "Ishan Kishan Scripts History, Breaks Mohammad Rizwan's Massive T20I Record",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGRRN1Jqb1NjV0Z2YmIwelNXV3k1ODQ3eFhGMzRBbkRlNHR0NEo3WDlVcEo1TlU1aWdJeXJGTnc2Y1dzb2l6Z1Fuc2c2a19UZ2wtVHpYRnI4ZjNMby1OMkFDdUNmOVhUeG9xX1FtRV9nRldTTmZBalRzZTRPd0VNRjR5YTY2WXpkdC1TRi16cEg5ZkRzZkRmYm9rOEVvMmlybkpXMWFpeVdrZzE2bk1SX3ZnLU9DUjRE0gG-AUFVX3lxTE9RNG1wbXN6akZ6Z3Nwa085NmVKbEg2WmRCbDloeVctaWM5Q1NhUGxoVmxJVG1IeHh0OXdGWUFIS2w2eGJwTG52WFQ1azloSFh1NmtTR1ZsQzdrcmRCSnNfZVlCYXJzS2JJS0I2YjZwRGlkOUFaTmZOaGJ2RlN2LXVuRFlGNEY5dkFZazVjcVR0SkZYS01HSlFpSHp4WTZxbXdiR2xPSzk1elI5UjNlMzJlelViUDBqcERFbUNOV3c",
-     "source": "News18",
-     "publishedAt": 1798127707000
+     "publishedAt": 1798127273000
     },
     {
      "title": "3rd Test Match New Zealand vs Australia - Cricket Match Predictions - 26th-30th December 2026",
@@ -1680,22 +1710,16 @@
      "publishedAt": 1798127061000
     },
     {
-     "title": "Modi Talks to Balen Shah, Review Progress on Decisions, Bond Over Cricket",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczJHNEFhSm9PdkV1UE1UWkZGeFpaNmhUX0RBVXdHVy1JWnpKekRIaC0yMzEwSHJqWjJtT0RjSFVEWnUyMzBoYTh6OWZaWWFvSWh1cVdqdGlpUjI1clhwTkdMWllqZldXVl9jak5JaTlqYndSNGtKaDdHRFRYT1JsakpmOTNNaS1JaGdBdFJESkNoUDNCb0hXaWR4Ykl5LXdYSHZWZzBmUDVWVVZTd0MtYm1nZENpOW85Z1HSAb8BQVVfeXFMT2E2Rmtmb1NKcVI2eFMxVk1SWG1CMkFKN190TV81emk0ZVZqY1k5UlRXU045V3diS2c4WFJfRlB4RTBySFZKTmVQcHUwZTZNZzJIOWp5blc5RVExRVBrNjlQTmowYjNMN3haVU85c240VnB5TV9UTUZqOE1nalRWMzFlMGlob1hCbEw0YlZySF91Sl9tZkUtRzlQcGI0TkM3MlZWS0FUa0FKa1d1eV8waW1DbjN6VWMwS3FxeXMzMzQ",
-     "source": "Deccan Chronicle",
-     "publishedAt": 1798126796000
-    },
-    {
-     "title": "Top 5 Players Who Established Themselves as Future Stars in 2026",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXRUcEhGQnVMT3d0bW1zWUE1Z1IwcVFHTUtxRnM1dVV0ejdRTGhvZF9hdUFldE1ybGpwNWdJcGwwNTNMazdyUnFYM2pPZWthMzgweFVxcG5ockVOWl94TnlhMkJkeVZaM0tFYTk5TnVOUWZKMlgyMGsyUFJ0RTlYT0w5YWlNekFDTTdoX0NrRzhaN0M3YU5jeHJaNUVpeU95RGFBUkg2TE5EYWp50gG0AUFVX3lxTFBsd2pMVnY0NFdvZG5ROTRaaFdXakVuSHFMQXZQNHN3M1U3S29ORnBPOFljdDd6eFJBTS1iZFdlYlliR0JPMHNtZnpsY2pEUC1USy0tMVR0TE03RlJhSERyd3I3bmU5cTY4S2hVaDRqakVGSXZ4NXVxeGRVSzBtU2tJOEROZFY4MlVvb1huNVBRUkxHSDh4dVNtTTQ0TWJrMmhBaElTUExsdURURDFtZ25ZTlNmVw",
-     "source": "CricTracker",
-     "publishedAt": 1798126500000
-    },
-    {
      "title": "Abhishek can be the next rockstar of Indian cricket: Harsha Bhogle",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUE0aXVMbmRFSHE0QUgzVWZQNjUwTFVVZnJVSUU4TEtzVWpXSk9ESjIzLTNaM1p3Mm5hODJQcXJBS2x5VER6WGRiYjFpU1hIM2JTdjg1VmNLV0phSEtIUHhlNTRnSGx0RWxTSVA5STZ3OXVYQllYQ2o3UWdNV2VqVHJSZnhsd1BPR1FYZWhfRFhQaG1wT096ZWRZZldKWUFjby1CRUp6TkJXSE5YZjY2LXVn",
      "source": "Cricbuzz",
      "publishedAt": 1798126492000
+    },
+    {
+     "title": "Removing Suryakumar Yadav As Captain After T20 World Cup Win Was Not An Easy Decision: Ajit Agarkar",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdGdYT2JmZDk3UEhhWHZMelZLb1NkZUw5MXZ0OVFmc3BwWDFPdjhWUW5jb3k0TzNqVERzcUpCTTR4M3UzRUw4MlRHSk9pT0tDVnlOOUZxUEVUNkpnV214Smx3NG9lMVEybGt4RU9INTZrMXREYi1IS3RNUDRhYVI2U2hqazFXN0kxVXRSWllMYkJNVEY3NHA2ZGp3U1hyQUN3dExvMUVfa1ZadnJtWWcwZWliYTV1TG91d2pOVjA0QkMtZ29KQ1lfSy1RRnowTjNXTlQtXzRCajJyQVpnMW9uS3ZVd9IB5gFBVV95cUxQTXJNR29WSk9oeVBPMzJ4NmJhSUZpT1cwMmdEQVVjOVZ5STNqeERpd3dBcDhVMjhpODg1VFRZZmE2UFhFeEVZTHhqV2JFNzZobDR3LTJ6RUpXYnRwOTlCYnVuNGNLRlNpVlFJVWZyV1hKbXlscm9Dak5MTFJhYkpoaDBLX094U3VxTDVjUHdEY1F1UFBqOFJDUWxHME9FeEVsVnd1NVoyUURmSEFFdi1ob1RpMHYwdmdzQlZGV0k5dkdSSFpPWTRoUnRhNVdlY3FSbnEtUWNYeWptWlZfU2ZkSUdvenFSQQ",
+     "source": "Rediff.com",
+     "publishedAt": 1798125989000
     },
     {
      "title": "Cricket Photos - MUM vs HYD, Elite, Group B Pictures",
@@ -1704,10 +1728,10 @@
      "publishedAt": 1798125392000
     },
     {
-     "title": "December 26, 2026: Dubai Royals vs Karwan Cricket Prediction Market",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1E5MF9OenBUXy0tQ0NwUkMyTVJNNFlNYVU2TmN4WmFXNmJXRVBpYjVjZ25OZ0xjQmRfc3pWUUIxMFB0b3g2RjhzMHJ0RUlZZTFueGhaV1BNcUlQaXZiRno4d1Vza3RSN0hJdnJiT0EtWVZZbi1VS3hkV29IZm5aRjNvMDRJeVN1R0xVNW9JZm5DaWt5RUdwVlhRd3pjdw",
-     "source": "Robinhood",
-     "publishedAt": 1798124876000
+     "title": "Ishan Kishan Shatters Pakistan Star Mohammad Rizwan's World Record, Rescues India vs Sri Lanka",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUdDbm5tUE1tMU40Z3BfSVY5anNpNkIxNmZQdXhmbmhkS3B1RldwMGhsVUtTaUx2SmdNdzdDMzNEMk45YUF0ZHluSDJkUk1SaVRkZG9Lc3JiazlvUVE0LWM0U1VKai0wTnBNOGtJaEVqRGRnc2Z0Tm1NMEVHWjk0SnpCUHlBaVRKOHdoR0FycjJCT3lFWTU3Y2xFSWsxRzRtNzdMckVtLTh1UkpyX3lxQjdfdXR1S25jNF93azl4Y0NQVzhXMUQweExWWTgzTVF2VmJ6UnBHNVBreUhMbWRnel9IdnZHYmM",
+     "source": "NDTV Sports",
+     "publishedAt": 1798124961000
     },
     {
      "title": "What’s behind Ricky Ponting questioning Cricket Australia’s player contracts? ‘Multi-year deals for stars…'",
@@ -1728,22 +1752,10 @@
      "publishedAt": 1798123500000
     },
     {
-     "title": "\"From grooming kits to grand delusions\": Venkatesh Prasad mocks PSL over 'unsustainable' packages to attract IPL stars",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYnYyYWhBRG10M0JLZzVTZlhPV3U0N3J4QnliVy1VRHNpdkhMTWpTVkl2V09HMG9MUVJRVExGMGNLQnNXRUZnZHBxTlNiTnBGNndyUENSaXYtNTJXVE1GbDBXcW52MDRwLTAyOWVwMndpUUY3NHlUWmZ3enNxTmt2Y2E0YWFPV1IxNDloZktyS2cyd3p0RVN4UURUT09yUXZWUURxQUFubV90aXZNUnZLT21acVdHZTJuNEhWQ2FmTDkzRDRGdHkyOWNseE4yVGU2R2R1dnl3Tm9ZQjVZRHJmQTlqR1p3aThJUF91U3RGS2VlSTVkdUNTTUduRG9PZW5C",
-     "source": "ANI News",
-     "publishedAt": 1798123440000
-    },
-    {
      "title": "South Africa vs England cricket: Asa Tribe a doubt for second Test at Centurion from Boxing Day due to illness",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYW9xUEh2TWY4LUphb1NMY205R2hieWtrOTR4TGZtU2JybUJJanFSQkZRM0xya1pDYnpaZ045eW1yaENfb3pmMGUtUHg1MjdNSVR6RTJ6M2ZBdi0yRm5QZWVTYTNpNGRabkw1U3dxY1JQWGVTYTJrTmN6TjNZS0ZpUFVhMkJBRFJDR0ZXdXFHWHd1VFNRRkNncVFjSkdnVV9iQmdqQXpEekxTR19oMFMyc0MyanA0MVVMVFlxY0FjZGJLRi1ZNThWeDdYTzdpSndxZGpyR0hnQkVFOTR3RHJ5T1VXNmlwc0RNVERjai1n",
      "source": "Sky Sports",
      "publishedAt": 1798122591000
-    },
-    {
-     "title": "Sameer Rizvi's 82-ball 159 helps UP beat Assam | Cricket",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUZzbUJ2d09RbmRXcmIwMEkwd0FCWC1LeUVIbmlkekdNZkxWV0wtT0cxSDNoZlNMQzhDOGdWLUNuUkJvc2IzekpyWXV0TEJ6SldpSmxsakQyOGFYdjB2a1BqYVdtY01CMllTazdIdmc5Z0owSGlBaXdYd3EzVmR2ajBvTGNkOWxqVFpqeXdlTzhtaGNjU3ZKTGZDTnNOZU1NakJJUkFpU0bSAa4BQVVfeXFMTm1uQy1welVYOUU0dHZkVjdVVkdvc2owMTRfVEVqYlRRREdaWGFJTlk2OFhuOXpJTzZBeHVibERoNWUtT3BkM2drUEM1TG02TDNEZFZzQVdvZkVaR2hTbGRhQ1RaRW5pX1BYTTFNVHlTZGxtR1ZqSFNXWEFFcjVHNlFzdUJ1VlhpdE8xOFo4eV9MMkpTVHVBZjJuX1cydVh0bUVmbFAxeHJ4YmNVUFFR",
-     "source": "Hindustan Times",
-     "publishedAt": 1798121979000
     },
     {
      "title": "England Men's Cricket Schedule 2027: Fixtures, Venues, And Dates",
@@ -1752,7 +1764,13 @@
      "publishedAt": 1798121115000
     },
     {
-     "title": "India vs Sri Lanka Free Live Telecast, 2nd T20I Live Streaming: When And Where To Watch IND vs SL Live",
+     "title": "\"He Has Scored More Than Enough Runs\": Shane Watson Makes Big Claim About Devdutt Padikkal's No. 3 Spot In Tests",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjQ2LXlRZFNvVzBYT2UtU2dyY0VTaks0S0d2bVlnN1FPQkNwTkZTU1Z6ay1MVmZsMXlWVDMzQTJGTHIzcmZod0NHbGZKQllrOTlpdUJEalhoYUVuaU9aaG5FVmhhNDFsb2ZrSkdrVHdxemg0Q291MHk1d283TllhbmRpS2hkd0dzODk3Zm1ES0dUUHBFZUlwaTZUX3QwYXBwWVpqdjl0U2ZsNGI2ZzFfSG9hb0Ixc19POFE",
+     "source": "NDTV Sports",
+     "publishedAt": 1798120560000
+    },
+    {
+     "title": "India vs Sri Lanka Free Live Streaming, 2nd T20I Live Telecast: When And Where To Watch IND vs SL Live",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM2ROWVk0YzRsMzFBVms5VjgxYkkxaWI3bHNrT0RkaXJWQ0k1dmxOQ3AxU2drdzVrajBJNVlHbUlnaHBwT2c3NU4yQm4xSlJrcmZlVURINGhiNHRQYkdFZFJWMjY1WXJRNVFsanBiblo5ODZLTnFFalRWNWtWRklQOFd5NDZ5Q1NtT2RqZExXTWxOemU2Q0ZFZFRTLXNCMkRBZlNSazZHRlhGQTVscFR1VnhBNUZabTNMTzlSTTVhZ2tHOWJCSklELWpYN3RVS25UU2lhcVBMQ1E",
      "source": "NDTV Sports",
      "publishedAt": 1798119580000
@@ -1764,28 +1782,16 @@
      "publishedAt": 1798119478000
     },
     {
-     "title": "The Ground Decides the Shoe: Picking Cricket Shoes for Where India Actually Plays",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ193VVVCQ3BHLXhLaHo0cDFQREdvYW0wY2JnWmVPVHIwdm5KbDM0TUF5amdPRmE4ZTk5U1lQQVhmQW9aczVSV3M2QWd3Vng5WW1YZGpzNUh2Q2o3bHRNSFlxT0RVeFVVRE5ldkpOQ1RRcUJMOHVMVHZScFd4R1Z5Tk5QZDVrVXhYYmVOTTB2bC0xclkzS09uSk1rdGpaaEtzU2ZnNDZwU3Vkc1MxZjMwd1l0MUU2T1Z0Ri1YNlBHZldHQQ",
-     "source": "Rising Kashmir",
-     "publishedAt": 1798119048000
+     "title": "India v Sri Lanka - Sri Lanka in India 2026, 2nd T20I - Cricket Score Centre - Live Cricket Scores",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObm4zV25vS1ZlV2haZUszLVBlWjk2aDBOMzJFbkEzQmN1S3VsaVA5UTJaRVEyUVRrNzg1LUx0OXpSM0N1cXV0aDRtTVl0VXM5djlZa3YxdS1rTUJSS2pWN2tVek9QMlF4ZDdFdmRWN2lsc1hSYXVpMmpBamM2YkRUTDBhRmZBQQ",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "publishedAt": 1798119000000
     },
     {
      "title": "How tennis-ball cricket paved the way for Maharashtra pacer Vivek Shelar's IPL contract | Cricket",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU3ZXWkp4dFlHZmp1UzAxMl9KaE0zbEliTWRqOTFXQ09OaG53Y21qTkRtY2pjYTQzWDJzNloyaGo2NU5XdDRRcEFqRzlEeWxMWFRwTUpYQWVBNDRNeEU1RnVlVFJkNEpZd1RqZldDdUtQbWp4M1RmNTFZZWgwdkl4ZWZmU25ockl0QlZLakU4dWF2T3JZamw4QURzOXBGcmxxX3k0UThSUmZXNUpKTE8zRVBwTG9nSDEwckhJXzhsTHMwekpzTDVBNUZ1LWJJX1o3U2FfZVhvZVVXempKSWsw0gHkAUFVX3lxTE9hT2xSRE5vOVdJUmlwTVE4dGNTb2FMem5QRVFVQmpNMlJPMVMyU2JHb0FTN08yWWdBUndmX3hBZ2VfTVdPZzRaa3F3eTB2WnhEQ2NneldKbkgtcVpwWkNNcy1RR2JzamxTWFl4U0pzYWhCS2Y2NGVQOFluTFNnQnZuTkRLT0pIYlB1QXZQLVRyLWxfRUh6SFd3R0tBR3ZneVFzNHRTWF9DRVdIQUNhU3ZCcFRhMHBtMV8wWFRMTjhTTFpvVUNNS25vT2I0MEFNVExkSzBoQjJkSnNERjhndEQ4a0ZEeA",
      "source": "Hindustan Times",
      "publishedAt": 1798118741000
-    },
-    {
-     "title": "‘Won’t be a problem’ - Litton willing to return as ODI opener",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUFZblg5cFNXc2o5VHFnbks0NmdyM2xvMXh6VFVQT1JDdHk0aXd0VnZmVXRiY0dERTB4QU1ZSWx3Tk9UWk9LdkhyODA3YVlFMENscTNsR0tsMms4ZGd4MDRONlpsdzNjSl9tbktJWkJVcmRhSlp1OWtNS0NqQ2RkQUY4TkdyVkpqVkpRYXAtWENsN0xRcmZOYTMtMnVVWFNqbWlZ",
-     "source": "Cricbuzz",
-     "publishedAt": 1798118509000
-    },
-    {
-     "title": "17 Sixes In One Innings: 23-Year-Old Breaks Ruturaj Gaikwad's Record, Makes Indian Cricket History",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeVViSkJMTzFoMkUwUUU0Vmt1ekpxRXZKNjBDalBFMU40NktMUjN3YnhRUThTRTRIWXdHa2dkUDhsSTYxd2JxWnlvekx0bmd3eGFJOHg3d2FOZE5XY1NPQlVoX29lMXZFd3gyWXZrUUxFX0lUaG5Lc2VzcmtNNlJuNkI4TFhUcVg2eFFFMFlNR3E3dmhlUDlHOHNLS3hLMjNrLWdlakdSSjR0RE12dGhkSWJqREprN0Z1NXc4RUJYZk5TNWlDcEhQQ2ZTWmF0emh3WGx5cm9oNFJER0MtdEhF",
-     "source": "NDTV Sports",
-     "publishedAt": 1798118239000
     },
     {
      "title": "IPL in a league of its own, PSL owners should avoid tall claims: Mushtaq Ahmed",
@@ -1806,16 +1812,16 @@
      "publishedAt": 1798117822000
     },
     {
-     "title": "South Africa v England: Asa Tribe misses training and doubtful for second Test",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wOTdOQjhmSmtzNUNKYnQ3YUs2UGtfVVFjR2ZHeElYMW9hcl9hQlFZX2RLbDlZLWRUMXpic2JmbVhRRjdpSHdFZ0pLT0NBZVZZSHY5ZHNfQ2tRN3JMN2IwenRPMkhMdTA",
-     "source": "BBC",
-     "publishedAt": 1798117045000
-    },
-    {
      "title": "Wolvaardt wants Proteas to throw first punch against India",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWtxcGlyUUpLV1JjTTBqWUl2bmdtcnA3OGczeGJSS3RLQUZxUFJpXzhlWFhWTlpUM21kWU5GQUlpdG1GMUlnaVphRlRtMTQ3UDdSTVNSaGVLbm1VSGExQWZZN3RCY1J1WVUwaU9PRU9yeWg1bFJQY1E4eGFMUFVhZ1pIZG8zUWQtelV6a05DaUo1d3pMR2c",
      "source": "ICC",
      "publishedAt": 1798116252000
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifier Play-off 2026 Points Table",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVZfWXpFU25hak1pbElkYUtLNmtfRWptNGZsT29Xa0Q2OEllY1puRGRkRkFlSFFmT0F3ajJrZkk2ZjRUeEZjUFF1Vk5nMGU1cWlEbTdWRWdkTEJicnpjZG50RG9OU2l3T1lTaHF1M2dURU9RTDJFaVJOSTk5MTJ2b2ZDQXRtWmxsb2U0OXVuWHdWSG9iMWJrUjFTNkVJeXBuUzFwcjVoOA",
+     "source": "Cricbuzz",
+     "publishedAt": 1798064898000
     },
     {
      "title": "Aussie young guns set to take on Ashes rival in 2027",
@@ -1842,12 +1848,6 @@
      "publishedAt": 1798052615000
     },
     {
-     "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1RNZUxOdlgyUFVKeGNJWlhlRVBUWEltX1JudUpNRTdveGl1OTdBTGNvWkp3dnZQT3Brdml1cTFUeDNUcXllbVd1MjNGU3kzaTl3UjZCUDJEVFBaVGJSZ3NJaVU1dE9IdWoyeThkbzZmLUpnWmwzYnNLZzZpWDBoa052aWlkU2t0MjY0ZEhDNTg4UnVxb0xjenBLaGxkTm5nbTlqM0RkQVNOcUd4MmdXYXBkMHZXSzU1Yjdn0gHAAUFVX3lxTE0tWHFZYlRMcDlLQlRXQTJqMDNkT2lqbTZDMjNoa0Vfel9qSTlZNzhHYXU3cXMxVXRNUC04Szg5M25BUzFxSnl5ZnF5WlFHMDNaN0lubE5zV1FnS2o2X2JHWURlT2JYTkU0SEdmd1poT3Y0b2NMMU9fYmlUWkUwNEw2Z3Bwa0tNZFdXZXlBa1FPUE1JN0FtZXFRUXNacjEtZ2JHWVZGVGFucmxtdThibzJVSHNEeTVrdUVOSGpCV25WNQ",
-     "source": "Al Jazeera",
-     "publishedAt": 1798039219000
-    },
-    {
      "title": "Harmanpreet Kaur steps down as India women’s cricket captain across formats",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUpvVmVEWGpaZnR4aTJyVUdzcTlwVEtlbDZjVTVmb3ROQ2EyRklOazg1U0RiZEJfbXJjMDEtcGk1OUhleU45TmtpWGIyb1dtR3JCX0daNW5PR3ZEV3F6Wi1rRHJSQS1ROTh0Q01QMS12cVppQVYyNURrVGxnazBmTF9zZDdQaUsxdEJ5S0lfOF84SFkwWUVSbEo0M19JVmxBTGc",
      "source": "DD News",
@@ -1858,12 +1858,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU5pQlJmWFBORnJkV3ZSY1FPa2xmNG45eGhmdVI1N283eEk1RHBsOEFfWGlobXNLSF92TjhZVElDYjBTZDh2T2dPNDVFZEFJQjNDSWYwQmpNRFFqLVAxaXBvVE5iTVBGS1dabC1hV0ZWR0hRWTZiZzh3NXpKTnhtUWNvRkFzNk4xY0JWRDBuSWpaWjJYS0dlNlZXek1tb2hidldhWW1SeUlQWmpLdmtFMUNuMXdyN2R5Q3BQNEFIWDVUQdIBxAFBVV95cUxPNlc4eXA4LUhXYVF4cGs1Y2JXdzBBX1FVb1c4RmVZaTR2Y0lWeUMyMHhKYnlGYUN3Tk1hcy1udHJPYXdDbWR1ZXpsZ3JzZnQwaHQwMUNCamwtNmVZV19na0tFQzUySW1fU2dTaTFFSXBxcndvZ0Z5QnNQNW5wRkVsbTNfdUtxbEJzM1pneDg1TUZETnIybjRGc05BRndoRnB0ZXo3bjZjckVnOTQydG9JYU94Yi0zY3BldWVKWDlXR0ktaE4z",
      "source": "Rediff.com",
      "publishedAt": 1798027761000
-    },
-    {
-     "title": "Carse avoids further sanction after regulator reprimand",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vZFdUbXA1MWt2Z21mTjJSUjFFczgzZ3FMV0tXVzRfam9vQ2dRMElXTXdxQms1UWJCelpuVEpvVmFnRWdNR2d4b2ZaYk5sYXh6bkl0dWRsV2FYT3F2aWxtRHJoT3VVZTQ",
-     "source": "BBC",
-     "publishedAt": 1798027297000
     },
     {
      "title": "England cricket: Ollie Robinson delights at becoming world No 1 Test bowler",
@@ -1878,16 +1872,16 @@
      "publishedAt": 1798013048000
     },
     {
-     "title": "Lalit Modi: 'I could not create the tamasha on the field, so I created tamasha outside the field'",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUC1LNHo5ZUJRTEhYLUJoQlNqODBKVGlnMlFWXzZIeFJub010aXlZTHVfU0tUYU9UeFlZcUZEWWU0b3l3WFI5MUtpQnU5QnltZGNxVDFrcHZlZnJRa3RpUE5SdzBYRzNkcXR0UTFPa0F6Qm1DNTFEVE5ET1RZcmxRTTl2SjJkOGxOZkcyRXZVdmwxbzFiR3o1anFOZkZnSUdRRGRVZEZHeEU0WVJCcHJoU0VGbm5LLXpCcUlzeno1dVBaMjhBMHRLaG1yS2hmY283",
-     "source": "Cricinfo",
-     "publishedAt": 1798012800000
-    },
-    {
      "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEswT1FnM1NTbDBTS0I5aVVFNHNLc3M5VVl2NDVLalZ1ZUdTVXhQV1RFaXpnQml2Y0FINDFPcUFmbk53OG1hQkNBNXVsc19od1BQNHRuaEN0NjRuS0tEZnI4MndOeWk4R09neE82aDk1VlNOYV9qblk5N2JnV2lqdnJhX182NkRrWWwyRkVR",
      "source": "The Guardian",
      "publishedAt": 1798012800000
+    },
+    {
+     "title": "England batter returns to Test squad against Proteas | ICC World Test Championship",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0lBcGMtVWF5UEZzaldnYnhiYncwM2FKdFZKVUhaa2luUEFQMzlJeXhES1lPN2pyUkdYcFhUNVpka2tNaWpYempGRTRXcUVWUVQyTlFVSU5KbG0zSkwzUVUzY1d2b3A2ekszbTVOWHJIZDhZMUtMbWx6M1c5VzA0ZEpTT3BMVi01UlpiSm40R1JMRHBpVENuamVvRm93LWkyRGxzSldmRFNhb0pzMjJGd3phX2EwdTRDM0RWd05n",
+     "source": "ICC",
+     "publishedAt": 1798010682000
     },
     {
      "title": "Cricket trivia: Who averages the most runs per Test in men's cricket?",
@@ -1902,22 +1896,28 @@
      "publishedAt": 1797958200000
     },
     {
-     "title": "Most Searched Personalities Of 2026 In India: Cricket Stars Dominate Google's List",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTTcxRk5uT0V5LW93dEQ5ekU5N3lIVms3ZkVkWnFiMXpDZGZWZm9pQmlZUkljVndpNGp1Q3drV2llRnFZT1NndUZyTjFDQ2xNRE93VzBaR1hYX2pxZlBkeDhtdE45d1NYOXo3cnlLV3NiXzFreU9kUGtKbTdlSGU4R1ZSLWJuMTRUNFU0OVZjMHVWX25QT0VoYmQwRmQxU0x5NjFlUTJreG9rMnc1VlNWU2RKcUU4R05iMlHSAcIBQVVfeXFMTlJrVzIxdUlreFpZNlpoY1FIY3FDb0cyeEYzbm5FSWhRbUstNGVZM1V2UlVzckI2NmFJVkx0eGkzS2ZxeUdraWpuNDA5bkV2QUlTWWNWZU85NnpUbTVyZlNnakZXYVptYWhERjZRRUZsTUhubEgwenhFWTJ0aTZrVm0yRWJRMVNLdkt0eG1lV0JtUFZtUnE4cmhVM1k5Uk00dG5TalZUbXJZMS1LaTRWVWxpcGdKNVRzYnAzOTh3b001aFE",
-     "source": "NDTV",
-     "publishedAt": 1797957210000
-    },
-    {
      "title": "Red Bull Speedster",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yZUM0Z3EwV05iQkNFZE8zZzdzQ0RFX19KVnFSdExET3ZDVS0tQlJSUGRoaDZfTTRWUG9haGJ6WUpaa0NjZ3ZsNXdNbVlfTWVjMDU3c2RyS3o5aXFkTEhqQ2lNNFNyd0s5Z3JjYVA5Mk9mNjZB",
      "source": "Red Bull",
      "publishedAt": 1797955187000
     },
     {
+     "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakh1UWU4QllqMVVqaHJhak8zSjBFVnFmVzA3akFOeWZjSklNTDljZnFUSFJwRG45TFBOcUtYb1ZCeGdsYnZ6aExHcVZMeDlzQ1Zvd1dSSFB5aVh0Y2lUSWJoZnF0NExHcHUxaXBQNnI2dkRoOUtIVlFlNmtUdXdrOFhibUpwbzVFYzRJM2JvaHUtdnhieGlRR2xORXNIa3hjTlQtZlJyS1FVb2I3WFFJ0gG0AUFVX3lxTE9LTllCX3hWS0FoWXdiTURIRGdNc2lMc1h4X1lnUW52N2ZlVzBrbFV3SThPMEo5bmJCOUJJMHA2SW8tcWxlUFpoNVlySnFpQUVRZUZaT3ZBLVNjVlRJcG1uOXU2M1k3ZFVUeE1vX3BZWGNDU19qb2F5OURpSDhLLWNXVUhMZGlKcmw5bUt1M1B0RjAxa3k3Q0hDNzVvbzhlX3U0eXVtUWgtXzJBaTZDNkJhaWV0eg",
+     "source": "Al Jazeera",
+     "publishedAt": 1797941876000
+    },
+    {
      "title": "England cricket tour of South Africa: Venues, dates and squads with three Test matches and three one-day internationals live on Sky Sports",
      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZUUtRUVuTW5JdS1OUVhUcTFlUHd6cUw2U2ZWSTg2bUpENWtuaUtDa0JZRkx2WXp3LUhab2dHWDQ0bVhkeGc1VEdEb3BfX18zejkydkFMXzNvaUlQdEtCa0IzYjVOa0I4NG9LYzN2MmpHaEdtSzZ2cTJGSmVUTHdXMl9QaGFSTHlqX2hYS29GUk85eXZvalNMX2Z4SmROaXhMZ3hOWURUNGo3bXByaGVjdlBHTlJOSnFpMVd6Z2pKSE1VZHZlWWdDbFZqWnhmNEtxZE5MX1VzWGJMWlJPeW52MnhDenExUmQzek12OGlYTnFFYnhpRkRhZGdIQ1BHTzJuRTk4QnZ2V2hKYXhVNEZOd05B",
      "source": "Sky Sports",
      "publishedAt": 1797926400000
+    },
+    {
+     "title": "Carey rides the wave through career-best purple patch",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWURZZ280MUZLN3EtVmxLUldfNDQ1TmdOZlc1elV6RXVwVjhsVU14RE5pVkRaLWx1Q3NqYV83WHhNY1BkRVF2VVZlb3Zmd3dFcndLZ1VwS3h0aTdzUUEtUE9rSXczenhSeFVUMFhjZ25qRy12bUUxMExWNUNxcE95eXBqRXpuOXNCSGhTbTdkY2ZrVU8ySm9QOHgwZDBQelNJb1I0YnlIOG1vTlo3TDhSYnE4MUtNTC1GdFJwdg",
+     "source": "cricket.com.au",
+     "publishedAt": 1797923561000
     },
     {
      "title": "Nepal ready to grow as they close in on CWC27 appearance",
@@ -2010,18 +2010,6 @@
      "publishedAt": 1797777452000
     },
     {
-     "title": "Italy v Jersey | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNekhSell5WUJqU1I0YklKNXdIcnF0dzhwendjRnFudk92cnh0MGl3TldnSERPUGJYblBSSkpRMHlQQmJENWwwMXpOaVpvbU1OcGlONGxQV3N3aUkxRFVDT1NKZXVMcUFWUjVNelEyd1FtT01mWjZGTHdDZWFpbFRUZ1ZBV0tWRHlVM203N0VONElQbkVmSEcxWUNmclZBUF9KVVFQTjBvYlhxSnZt",
-     "source": "ICC",
-     "publishedAt": 1797771741000
-    },
-    {
-     "title": "Women’s Cricket: India lift U-19 T20 Asia Cup, defeating Sri Lanka by 65 runs in final",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzdXRUhrTEhBdzY1MWMtdGdJem5QYTZMTUtXREsyOFZybkZfMUJFQnhqYi1IcThwVVkwVE9kNHdKVUVZeXFXREhFcFJMVzgxUkRpVklhQWhsdVBPWWY2dWlHNU1JMDhQWW4wdmxuU0JDc3FZNUhTWjc5QUo3bWFrOGFzWkJHWnVvcjg5VWw4cXJsWXVGd1V1elN0RmlTdk9pU2FLZDhteC0yVU51aFJxSGItUnBrNnBtZkF1UGx3",
-     "source": "News On AIR",
-     "publishedAt": 1797768752000
-    },
-    {
      "title": "UAE, Namibia seal CWC27 Qualifier spots; Jersey edge Italy",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzdaM1hsYXY5a1FpNUdFYkFmM3RWSFNGRklDUGVKQ0Z4cDNsUVN5dnhGaHVYTkJ1UmJwQzVORjdEVUM3SjRrVnphMHJhVm51Y2tuYkRRaFdTTTIwR2JHRFJRN09VSzFPcnRDeERBbGxDYVoza0tWMm02aFktalJwOUs4ak1yUFpYZ1dnWk42cEtCcnc",
      "source": "ICC",
@@ -2064,16 +2052,34 @@
      "publishedAt": 1797744600000
     },
     {
+     "title": "Top 10 most attended cricket matches in India & worldwide",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblRyaGcxVy03RmtRSFhvN2M5SUgwUHcwUVc2WW5Sb0JtSGpacW9UU2J4aG1ZeUR5V29laHk0S0VwWEtPS1hHRmd4UFRUdUpEdGJ6bjUxZHZpOW1VUHhKWGdEWDZYZWpTQ3FJSmowZ0YwMF9PRmhKbmVTN1dXNkthenl3dDhneDJCSUJ2WHZR",
+     "source": "Yahoo Sports",
+     "publishedAt": 1797740340000
+    },
+    {
+     "title": "Chandra Schaffter: 'As a poor orphan boy, cricket gave me entry into places'",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEhtQnczNkxVWUFaeE9rX0I5TFV1OGIzT2JRRTF1djlOOXZYazIwRTdpaER4WmFDazYxSnZBNkZTNFFNQzBLc0dqWWkyaHF0ZkYwb1Y1bXEyUjRBSmQ4alNEYUVsU2lpc1gyaDA0Wm90ZjgyQVdrc1dUZ3BEMy1TQjdDc2hXZ092NUxtUWVPekV6OWF6aGhxeDFuektFUWJvdzUtakltVGlBWmlYUjN0WWdXMkU3SlViQnl1aWVEOVF6Y0loeEVXY285NGRmRUhxM09PbC1zRTFwelnSAewBQVVfeXFMUFY1clc2TlFRWDZ4aDhIcHlTRGRJdmlVUWlEZU1id3F6aWZyZ2NVYTJpVXJGTEdtbjdNNWhhMWx5b3FCQnFHV3M0LWtNLUxQSkd1WkI4emYyekpBMWJwWXNLYmt2akFCbkR5WWFoV2tqZ0FHd0xEOFNxOUhsTkkxVm5KbWVZZEs1dndSQjBjN0RnMklPSGtBbTRMN2lCS3RWckJyYjJjZmNOZXhzb3FnR0dxTmFKNF9WY19iVnpzdXVrZmdyWGY5RTlCU2tCd0dsOHhTSmRYTHdRN044VGFkUlF2LVRHeWJxVmFKZ00",
+     "source": "Cricinfo",
+     "publishedAt": 1797736051000
+    },
+    {
      "title": "ICC Cricket World Cup Points Table",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHM4WmZneWVuTjA5dEQzMjM1ZXV2RURDb1l3ajlNUjFta2wxZ3V5UzZhdk1ULWkzOXNMRDVkcFF1NEhJanVhckdqWW9ZUEk3blpCR3hDWkhXMUdSOVdwSURWcmw4QkZoYjE3WXBZUmtLWnFGNWUxTlJpM1ZwTDNpSENxeVFaTjd6LUlwTXVvb0p6Z2tYYmw3NUcxMVVZNXJCeXJ0dVdqNHBFTFVaYUkwcHJOMDZzZUVB",
      "source": "BCCI",
      "publishedAt": 1797724349000
     },
     {
-     "title": "Head: No franchise cricket for next ten months",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnc4UlpMZzljTHJzRkJ0d2M2aWVzSC1BUDBHS01ic296eU40SEdQUTZxcFVPZ2JraTd6V3pxVV90WjVyNEdHbjdTZmF3RF9ZdUtnOXFfaE9SaGZDbGR2SV9COFprcW9sbzlfZ0E5OUprU21jQXo2VEFsMmpjQkRvUXFKR0VER0hiRWYzekR4aEJ0bjcyZXfSAacBQVVfeXFMUGVfeGJCdFhDZXZXUW16Z2xGNWFOcnpzRUgyZVhMeW4xbHBxanBSWnpUeG1BT1NTOVJBTklsYVAtM0hKTnZqVms0YWVRU3J3TFJCbFNfQ29wVUQ1UXRGOFZJZmd2QlNCY2x5aXd5eU1GWFg2QmdBdG01M0F2U2xXMmpFU3VCYzMwd1BmaDAzdTRTYjllVWhqWWJ0dnYwQm1ROEM3U1l0UUE",
-     "source": "Cricinfo",
-     "publishedAt": 1797702600000
+     "title": "Australia vs New Zealand LIVE: Second Test, day four, Adelaide - cricket score & radio commentary",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5aU5MZXp3N0dQVy1FZUVxTmd2Y1ozTlZIRnlyYmI2YjQwRGpEcldoLXlUVld3SW9saVNpWG9DN2xoVDZqWl9JWF9LYVQ4Ri0tUWdvbTdYeXZJeTZfMWZCLWt3",
+     "source": "BBC",
+     "publishedAt": 1797721099000
+    },
+    {
+     "title": "England close in on success in Johannesburg after Root ton | ICC World Test Championship",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSEo4cTBMaFJ4Zkc3T2JKTXB5bTZkNmpJRnpoYk9KdUNGNU85Y1RWaERDTTIxeUVXVUJHOV92WmJDYXZNWkFDY3J5OW9ZT0hmdlNLdW5RaE1YUzU3R29wVUdHYThRTWNrcUZiZERPakxMeGhheUtEUktLVTl1N3RZZ1JOdi0tLWpTREE3cVdnUnhheUNqQzdUU042X0Y3Z1J5Q0lMZmozd25mU3JFOTdRSWUybTAxdTFLaVc4UjdONFktaXloVFE",
+     "source": "ICC",
+     "publishedAt": 1797701058000
     },
     {
      "title": "Zimbabwe spinner calls time on career",
@@ -2154,40 +2160,70 @@
      "publishedAt": 1797597093000
     },
     {
+     "title": "Nepal v Namibia | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjlsem1uLVA1NjU1NFA1b1NjQi1CWkZzYkJHcTRNRUJvU2ZLSG1JTThNNDBkSHd0OHhjTnc0T0tfQ2sxR0o5dmRRME5BcXo2RVFxcnhMZk5zZFlvZTJnQlluSXJkUW9xelBVUUpCTG5KQ09BX1I0MHI0d0h3Y0JTd2otMzIxeDFiZUYyQ3gxYi1WQTF2bDRNQ085ZkNFV0l0SlJWTGQyNWpza1BHZFE",
+     "source": "ICC",
+     "publishedAt": 1797595153000
+    },
+    {
+     "title": "Terdthai Cricket Ground, Bangkok details, matches, stats",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnpuZ083OWlMN0Zhek9QT0Jfal9wRUdFM1k2djdSR0lmbkd6Vi11azlGakVDSmZhNjJkZFpNN1k0OG9OVW9vckNLb1RhOFFaUnFzNWJQRjlUeG5tVzdFNnJsdjgtREl2bTZCQjlsX0NhODk4M0NYRVpXVUhZUTd0MEdGbmdKbXVIMTRJUTJYN0RMZGhHNnYxd0JWLWFjVEFzSWlublQ5Rnpxa01K",
+     "source": "Cricbuzz",
+     "publishedAt": 1797587022000
+    },
+    {
      "title": "36th Match (N), Indian Street Premier League at Verna, Dec 26 2026",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa1Rad3BTTFppVzZ0UEltMnB4QWhtOFNuTF9yUW5xZG4yd0toNk9uLWJaVmI3bjZ2WTNNSlNYODE5S2xsVUVYX201WUMxZVJiQ1hwdGhLZ2pCdUVqTG4tS0lTWUpsY1NPSnEzSzZIV2R0ZjNHYlVWYU1janoxWXo1bzZia1ZUVUlHcXVNYUdfVmkyVW1LQmU3MlpSWC1iZnNydEJuTkphQnR3SXhKNWVwWWVwWTRUYVl3UXNCSEdIaXJYamJaNXJpSmI3bXIyS0xkR3prODhxcE1nSHduSTRsSg",
      "source": "ESPN",
      "publishedAt": 1797581542000
-    },
-    {
-     "title": "UAE v Uganda | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXJjWmZQSEpHb19yajlQT2tfUjFtdUhQVmVMbWl3eUlmRi1aalJDTjhBSTlkeXd3cmF3ZWQzOXhsajNlQnFUSXcycHEzdWM0cUVQR0tYWU1mdUNBdUxmV0ZSMVBJT2lZMlNpWnpUdzVRN2N6NWxiTE80a2R4OENhUlpjNC1iQ2YyemNDX0VabXZzUExUNVFhTTZIV0Nqakg2bG42VEh2bnlmQQ",
-     "source": "ICC",
-     "publishedAt": 1797580377000
-    },
-    {
-     "title": "Asian Games Women's Cricket Competition Photos",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm90UUtGUmZPT2FoSFYzNXFBZFpHNlU1eXRJTmY0SWNxUHRXTkRpLUtEa2dqNTBEUkduUG9PRXhRMWVnUGJPQ2hGZDNWdzVpQW9TeFVmbFNpb3h0SmRNMng3WXZKTWdCc0FlWFBnWlhWVFJMdnI2bjJRaHRrQ1FiZ2RhNndIZDVBVk1uYTBBRklaNlNSM2RCaC1GMUIzVzVXY2ZEMjhWcWNKb190Yk45QUxVSENBOWR3X3J5eDdzQ2I3NG5XaDg4WA",
-     "source": "BCCI",
-     "publishedAt": 1797573651000
-    },
-    {
-     "title": "Get Ball by Ball Commentary of Colts Cricket Club vs Kurunegala Youth Cricket Club Group A 2026 | ESPN.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTlXc0lBbDA5RUpmMVRhQlRDWTRaS1RCT1ZFQlA4VjczWl84MkdKS1FUNUxCZ2JWMmVMRnpsTzEyMUxWbDFHOHFkcGlfVWxzNmY1NzhQeTBsUlk2N2M1MHhFOWFrUG9xa2F0d0UyUTc2TWJfc2ZjQk4tRWVJSkZfcC1XM0hnQVVFVTkxS2hyOUUyLU0tUHhiRXl3SGk4amo3d25tLXI0M1Nrb0FsQWRUdE13blZqcndrUWJuQktHbTg",
-     "source": "ESPN",
-     "publishedAt": 1797568585000
     }
    ]
   },
   {
    "search": "Technology",
-   "checkedAt": 1798148054529,
+   "checkedAt": 1798153272132,
    "reports": [
+    {
+     "title": "DXC Technology Co. stock outperforms competitors on strong trading day",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcHI1OUJTbVdubWZWZlZ1OWZTeHBSX1hLcWRHZjVqQUFnSTBual9MZE1XNUt0LS1KMFBqajdBRjNHRGJqT1NJalE5ckVsUTk2MmYxY0dZa3lTUjA2WGpBWkE3WjV2cGhZNXB2LUNGMFIzTkZrSTE2X0R6ODBqMUNZLWxOZDFGQzFpSUoyLV94N1B6d2hjbUNxWnZEQW9tWUY3dXVUYnNTNVp6VlJFRnJzMlZmeVp1U2dPQll0THVIdGhudW5zVFJyVFlBNmdYcTNiWG1tVFZaY2xXUGtTWl9lMw",
+     "source": "MarketWatch",
+     "publishedAt": 1798150920000
+    },
+    {
+     "title": "Canadian officials advise residents to keep cash on hand as AI technology increases the risk of digital cyberattacks. See link below ⬇️ 📸 Geoff Robins, AFP via Getty Images",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSkxpN29sbnNtQUlIMTdSTzBzbFdxRTRkQWZER3Y2aEtkQTdEMkh0dk9peXBDZnJMZGY4SzRvemxrb3NEeVg1cVdpUXgzelVwbmtvd3B2bGx2UWFKRGFzLXBVdWRIOWMxYTh2bmVOeXA4elVwczEzbnktQ2V1NExJSVJRS084RmtVdkg0QlByRFNXd09vT1diMkhkd1FuQmtGbjNhYTlxQ1JSQzVFaU1yTDhwaGpyU3hFRGtBQzA1ajJrZlRTSjdQQml2b0ZwbDBmdzdEa1E5Ynk3LThnNTkweQ",
+     "source": "Facebook",
+     "publishedAt": 1798149615000
+    },
+    {
+     "title": "Technology Development Board backs 23 research projects",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVG1DazBDdmZuMlllVllhR1NnMWZHd0pRbUIzcTdYWHFmTlFGcjZPcG83eHJET0FMT0pKOXowbDNtb3BaM0duQklTamg5Z19GSllwbW9TSlZmZ2VYWGVGWktaX2JvUmY4aldRWl9XbXJMS3pmcm5rb2FuVHhQTjZxN3ZzQVppZw",
+     "source": "www.newsage.in",
+     "publishedAt": 1798149024000
+    },
+    {
+     "title": "Semiconductor and AI Revolution",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3",
+     "source": "Press Information Bureau",
+     "publishedAt": 1798148533000
+    },
     {
      "title": "Zoro Marketing and Technology DWC-LLC Appoints Ammar Towir as Chief Executive Officer",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTlBRVUNaMGZSQ3hzSWRvd2hIY2tXOG9oZXpsWkxicjl6Z2hLNlNxMkpkSjNQUEJEY0NjdkU3UkdKTmc5clhMSFY1NGtyY1lqRXREUkl2RS1pdG1MRTluVWdPcWtCMGlwWkNpaGQ1aTNIMmhMVFlzbEE3RkJMbGlYX0s2NExGTThKM1RkdFJMU3NiM05vOVkzQkpuWm96TDY1SlNuTEFhSDlMekh3Nk50eW9HdjdsQnVkZE9QMFNTMm03VC14bHR3Y3ctd2VYWnQ3TThZMHlCNEFiY0xLcFRBSzc0NHk5THRmRGlKT3p1aHR2c1dMdnh1d1JR",
      "source": "The Globe and Mail",
      "publishedAt": 1798147345000
+    },
+    {
+     "title": "U.S. Eases Export Controls on Commercial Space Technology",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSkFDUDJSOGZadUJaOUdheVdfZTRlUkFlOE5vbWw5NGlSVWMwZEY2Z2J1bjgzS3MzWmRaWXhpREpndlVSUWJOMmJPMUJMQUItNU1rdkF2bXhqUVJxd01RXzF0ZkFpc0xJX0xJLXMwdURTbVNtZWFWc3o1SUdRaHRWVUd2dzVHUW5vRnhkUWdrdFZMd19HcVE",
+     "source": "Hogan Lovells Cadwalader",
+     "publishedAt": 1798146265000
+    },
+    {
+     "title": "China, Controlling 97% of Global Humanoid Robot Shipments, Blocks Core Technology Exports",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU19WRmRYZnBkcnE2Zll5NTdFV3h2YW1mQTBFNVpXZ0J5YUg2c082Nnc3TkdQUm9jLUhnVFY1dHBrME56b2xmSFB0MksxX1A1R3pkWmF2NFM5NE8wXzFCZGtGdlA1X2Uza2loVUQ4NXdDNHhCTE5JeVhndDNHSkRHWlRXWHBDaExa",
+     "source": "조선일보",
+     "publishedAt": 1798145711000
     },
     {
      "title": "Ukraine to Cover 70% of Turbojet Engine Production Costs as Brave1 Expands Defense Technology Grants",
@@ -2196,16 +2232,28 @@
      "publishedAt": 1798145421000
     },
     {
+     "title": "Cots Technology Co. Ltd. Market Cap – KRX:448710",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EVE00dDZFV3dMYjVfb3doMHJHdWJRck1BVTREc2VSYU8wZlhKVHY5bnFiWW4wSy1Pa1VTUzhfZXM5MUNBellTV3lWUS1BSzRUQWVvNmNTenpDNmxyVURsUi00RmxjWWNScXQwdC1zLXFhLWc5dFFOdA",
+     "source": "TradingView",
+     "publishedAt": 1798144748000
+    },
+    {
+     "title": "Information & Networking Technology JSC Market Cap – UPCOM:CMT",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Fa2lTQU1FN3hhekJfOW92Y0h1bzFwbDNkUzBaWnVBV3dOZVRnVGpReGJoT3NJMHhROHAwOXhSM01kWWJheFlUbDNRY1JzQ1JSYnQ3UlJid2VOSG15Q2V3em9Lb1liLVI1a0tobjJ5aDM1MjZPTlZv",
+     "source": "TradingView",
+     "publishedAt": 1798144549000
+    },
+    {
      "title": "National Science and Technology Fair 2026 in Thailand",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EUWd3Y0dFRmJvSVY1aVB4MDVoRmxRLTBpQlBwTFdrcHNrVTlpa2VUWmR4c2t3cG0yMVFOYUkxb0pXSDcwTWVVUVJSTUZQSXZreUI2SjZR",
      "source": "Science Tokyo",
      "publishedAt": 1798143437000
     },
     {
-     "title": "Trump to Sign Bill Restricting China's Access to US Chip Technology, With Rare Earths Retaliation Risk Looming",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2T21JLUdRUlhfWGt3cnFLTUY2THJUWldMTjNKaXBUdlBtRWg5dUpjd3V0QjFWSkh3M3A2dGJPMkdqYTFEWmdCQ3Z0VEVENUxNbkp1T0VTU09NdENHS2pMczdwN1ZxWkR6Unl6eTJDSy00T3AyX3c",
-     "source": "BigGo Finance",
-     "publishedAt": 1798142100000
+     "title": "Shandong Golden Empire Precision Machinery Technology Co. Ltd. Class A Market Cap – SSE:603270",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wZ3pXdHpPWGR2NEtwb3A4aDJqdDVXRDYzR0hIZVBHeFNxcDVEVlJKYWNKa3Z5V0xfY2ExUm9ab1RXTGpHS1NXZkJyaFQzSGhMdjhOaW9fMVVEMlRsYU1LUlFCT05sVW5yem92OWRlcG5RNXdrT1Q1Sw",
+     "source": "TradingView",
+     "publishedAt": 1798142433000
     },
     {
      "title": "Microchip Technology lands $87.6M contract to keep the nation's master clock ticking",
@@ -2220,10 +2268,16 @@
      "publishedAt": 1798140505000
     },
     {
-     "title": "The Most Valuable Gift Technology Can Give Us - TalkMarkets",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nVVNUWmJQanZxLVpQb1U2QnV2MEM5WDFTMUg0UXhDRlFQejgzWlJMNHpLODdHRU1rdllZ",
-     "source": "Howl.link",
-     "publishedAt": 1798139520000
+     "title": "What Is A Data Center And Why Are So Many Being Built?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wcENSV25ialptRXVqa3kyQkk0blJ1aDktS0hIR3ZtdElDZmlacUM2aEJKSTU4TjRFRklxOUwtOE5nZm1xcXRXa1Ixemx3WklsRXpBQlRlZVMzLTF6MlJZQW1Ca3Q5blowT0VydVlpUXNVVHZXcFpZVFln",
+     "source": "Forbes",
+     "publishedAt": 1798140372000
+    },
+    {
+     "title": "The Future of the Hotel Industry in the Age of Technology: Where Physical Limits, Human Warmth and Commercial Logic Meet - By Dr. Tong Yin",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMmt3WEszTGVreGdPeFpabkswX0ltN1V1TTh4VEkxd3JrSHRXV1BLeHpBdnl4LU01Sjlpak1xT1Fva3Q2S1lzamZ6dmF1cEhIYUpaWEh1cG5CQU1CRDBoYlB3",
+     "source": "Hotel News Resource",
+     "publishedAt": 1798139693000
     },
     {
      "title": "What Is Drawing Fresh Attention To Spotify Technology (SPOT)?",
@@ -2238,28 +2292,16 @@
      "publishedAt": 1798139186000
     },
     {
-     "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ",
-     "source": "The Guardian",
-     "publishedAt": 1798138500000
+     "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT3N6VDJZd0JjQjdhb01LSHd4N1J5eUV5N2lFS1d4M3I1TGNzZTBVc3UxREtlQUZZdk90UVdVM294Z3lCVEhjZkw5VEowUEhBOUZ2di1aNnhabEN3R01GZDV5bVNnX2JxRmU2cnIxNmRWOEpSNFRLR2tDRkx2THliR0R4QVowSVF6LWN3NzJYS0VKZGpKcGl5WHVhZzVuREVRcVZiX3hDWDdJLUVqQnFsZGJ4bU9fOU80dWRyU1pBRktxdjNpRElQOXd0Zkh1R3lDVGw2LUx6Uk96QWpjMF9oTi1FNkNjYkJJUGRVZndZODBXdw",
+     "source": "IndyStar",
+     "publishedAt": 1798138382000
     },
     {
      "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2phTlpTdE1RdDNrMl9IQ1VOODRZYU1ZMzZzd2ozeVZncDRQVjdxVU9VUDVYYnZjRGRsUl93VGdFc3hZQUdlXzhLWGFibTczT3pKemFrV0gwZmlFTDRqbGkweDdsVm96WktBdFlEak9xSDlRTFI4aWpLMjh4X3gtUlQwa25UQjFYdzd0ckNLQk1aY1ltSVdKQlNGMkN5MldwUEFORjBBYk5Gel9KZzVRMm9ZZ3p2TXcwelpLbmV5a2I3RWVlaWIxRkUwY055RExoNlhhUGExTdIB3AFBVV95cUxNWkVWMVhoVzJEOHJEYUhmV1ROZng5NTJ6enpPZ2ZXV09jRG1oVXNETHlreDRWOFB5bHNaM1RtZ0lOVURnYWg4LW1DVXZwb0t3TVo1Y3BFaEw5cXdseFhyVEstXzZWVnRPZzg0amxsam92cmk3WC1qdnAtX2JqRmJGX29XUGRlb2Vkc0JvS2dZU2VMVERyT2JfaGk0THRNWW9obERfNXozWlQ3a3o1X0NEeXpNUk1jRkdlRVE5cVppakN3blhnNlpSRmFCQ1d3SzRIWHBMUlRCZjdvTV9R",
      "source": "Business Standard",
      "publishedAt": 1798138189000
-    },
-    {
-     "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYmhaTE9wX2VtLXFkT0dqeHlCVU5GdE1UbnI4dUUtWngweW10WkZMZXltQUxjdmRQQmJCVHN6RG9lNDM1ZGJFRTMybUJya1l6NWo3SVU2VTUzUWVmaV9PaTg2V0dBNWplNUp6aWtscGFkdDVYVGlMVXJSRldKSlRoaG56TEdWX2E4eDdlS29Zcjd4VlJxbzQwU21IVzlmU3BWMnJVR2hWOGZmOE9oaTAtbE1oTmJMZHBnenhrYTVkTjN1VldCb2dCQ0dEaFh1d2hvN3lkTVluOFN4N2xkdTFpcGhtckVvQlA4UUMyQXM2bDl3Zw",
-     "source": "Milwaukee Journal Sentinel",
-     "publishedAt": 1798137542000
-    },
-    {
-     "title": "What Is A Data Center And Why Are So Many Being Built?",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wcENSV25ialptRXVqa3kyQkk0blJ1aDktS0hIR3ZtdElDZmlacUM2aEJKSTU4TjRFRklxOUwtOE5nZm1xcXRXa1Ixemx3WklsRXpBQlRlZVMzLTF6MlJZQW1Ca3Q5blowT0VydVlpUXNVVHZXcFpZVFln",
-     "source": "Forbes",
-     "publishedAt": 1798134972000
     },
     {
      "title": "Wall Street rises with the rebound of technology stocks and extension of the trade truce",
@@ -2352,18 +2394,6 @@
      "publishedAt": 1798128860000
     },
     {
-     "title": "Timotion Technology Breaks Ground on New Dongguan Plant, Consolidating Nine Facilities Into One With Production Targeted Within Two Years",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93NHcxR1BRNjkyME1tR0t5RHBXNnZNWnpNS1ByeGh1VlQzSVktNEloVm42d0d5Q0x4eHlsTFRwOGV5RkR0SFlGckE3MVZvdlR2UkdiYTBZLXY5YkRsUVhHU3I4QlJtR1lLQ3FRT1ZWODBlXzFnaVE",
-     "source": "BigGo Finance",
-     "publishedAt": 1798128515000
-    },
-    {
-     "title": "Big Tech companies must comply with law of the land, says Vaishnaw as India weighs tougher online safety rules",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONW91UGNnYzdCcFNiVkdQVnN6SUZmSGVkQmZpa1ZwR09kQmFKaWRsbVBlSjhXc0FjeVUza1Z3WWdQcVUyNDNyT3UxdkhEWFNHcldIZGpLbWMzanB0ZlY2cjVkbXM4d1B0S1QwQnFOZW1obHRnNE1SQkxFSGVrM0N1RTMxVVJXSDNNcmlXUWd5bDRUYkVvY25yZkFMazNBNnhVQnBPbFM4amd6Qmh5U0RGdVJ6cEdwUVg3YVdhSFJEMWIwRTUwZk5JTFNEa3lwbzRPMGs3aWVhUXBLblJtbGpnQm05U3J5ZWItbm5aY09EdXlCNkE",
-     "source": "ANI News",
-     "publishedAt": 1798128480000
-    },
-    {
      "title": "Telecom firms eye import substitution, quantum technology development at Asia's first Telecom Manufacturing Zone in Gwalior",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYWpnVWVHQTNEeTN5cnF1VUsyUS1lNG45Wlp4QzF5UG9nM3QySDRDRXVlQkpKTUtMVEtOald1dEs3RW1NQzZOTDRiYkZOMXZBNTRtZjdyQzZjVmx0QllFM0puM1Y3NlpaUzZOX3dONTlrRGYxdkVQUUFfazlseTA1MklUTU1aVjdZblFBdVN1R1lnTkZBd0Q1V3hpX25ielhlWF9GZDJ1MEY3cTZtclFtM2kydVhsRHBYT3FkSzBSVG5GeDZRNnFGTU42bVUtc2NtdFc2S2RHM3JIVWhLMUdIYWl3cGU3d1B4eXN2ZmNNTzRUZzRfSlUzaVJuZjlfcV92TmQ4",
      "source": "ANI News",
@@ -2418,12 +2448,6 @@
      "publishedAt": 1798126375000
     },
     {
-     "title": "TSX rises as technology leads shortened Christmas Eve session",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUxrelA3cnh4QmtxV1BBeEg1TF9HQmVWeXF5NHlUOWRmQ2JGWGcyUUpHc0I5MFFwS3lVX01RR2xVUW53VTRuQklSYlVyNGNCODNkZzZuQThUVTdtQVBTZjJXMkEtSHdGRmN5NDZBM0NnLXBzWXhhb2dzQzdHNS13OUdFUktvYlg1d3VMMzg5Q3lBUjJGSTRNQWFvNGh2Vmh3d1NxYlA2SmxRV3RiajB2ck1vei1XMzVHRjBVcW5ZdnBvTWxaNE1kdXJUMA",
-     "source": "TradingView",
-     "publishedAt": 1798125387000
-    },
-    {
      "title": "Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj",
      "source": "Bar and Bench",
@@ -2454,16 +2478,16 @@
      "publishedAt": 1798123260000
     },
     {
+     "title": "Growers Planning to Invest in Structures and Digital Technology in 2027",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeERkYU8yLXBtWHBrczVQS2xoeFBMMXNDaklRVVFMMzdoZF9NaERpV0Nqa0RtTVJ5eTJjR0xUQl9Gb0ZxNGxkS2tLTlg5dkxYMXNadU9fT2FmM1E3Qm11LTZjSmYtak1sWWNzNHoxN1lXcnRMdWVSTDBFRXhUMkZpS2RaNlBGblBjd1d6TmdrT0F5QWV5UEpiZi1qRWUzaGgwS0pMcmR0WWlYMHVSZXFEdGxUX1BGLWs",
+     "source": "Greenhouse Grower",
+     "publishedAt": 1798122480000
+    },
+    {
      "title": "Kaynes Technology Announces PCB Manufacturing Facility Ready For Production",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWE1QVVEOUVIcy1Hc2t0YlMzYk5ob0tNRUI4WlEybUk5eE9PT185ZkRIc2MxdmdCV3llRUtvclhBYXFVVHJsN2dyVFRaTGotdnhEMWtCLXZlZkxJMEQ4MHhGZi02RWVZT19WLXlrQXJvTTZoZ0hLQTQxR2QwRjRvQVNJc1drNTIwZC1FaVg2dTVGMVBCVER4dGU2U1NrNXl0blZN",
      "source": "Sahi",
      "publishedAt": 1798122031000
-    },
-    {
-     "title": "Reviewing Features and Insights to Improve Health Technology Assessment",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTlvNGZrcTQtdU9KZk50RmZkcUtySVVJZkRaRXlYS0QwQUt2SFBmaURvaFY3NjdqQVNWay1mbkNKal9fd3BldUR4anN4WEdycXFabS1vUngxNGU5X1dVN05TWWFzMEYyTS1xZ0JRNzFjU01pVU1pQzM0MTRiUk4xWHAwX0M",
-     "source": "Mirage News",
-     "publishedAt": 1798121940000
     },
     {
      "title": "Primax and Foxconn Technology Establish Strategic Collaboration to Bring Taiwanese Service Robots to the Japanese Market",
@@ -2508,24 +2532,6 @@
      "publishedAt": 1798118953000
     },
     {
-     "title": "Consumer protection gets a technology push: Pralhad Joshi reaffirms commitment to safe products and faster grievance redressal",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQWZZdTFBbDFad2ItY2xYOHJVS1N5RDJtSGRDd29SbW0zdzJYMUkydWduczdyMEFPMUdJcGwyNkYydVhyNGdnbHE3LUhHdXlKcDZ6ekRlTXc4S1VfUW9DcWE5Q2lJajFEemxEVWhaVGtfRE1KdnhnZk9CdzNsdEo3aWhaX19STmd5eU1fVHo2SE1WN1VuVTk3aktWWGdiaHhoaTMwOWhremZaU3dUdzlSRUd2X1VpY2RSTEczSTY1MkdGOTI3b3R1aEg1VnJpbG9BdGduMEJaRUQyR3RPNmZwaUs5cmlnekFZNWVrS1ZfcmZiZmNTZzJKbg",
-     "source": "Hindudayashankar",
-     "publishedAt": 1798118872000
-    },
-    {
-     "title": "Farmers urged to adopt latest technologies in cultivation",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0xjVGdzR2lCNmw5enhNU3hCMFpqZS1RdEZDajI3SzFnWEttMWhqQmRWemlDYldDUm5KSnN5cnk5VC1XTTBwZEpvQ3lSR1RSSWZwZHUwU3loTFlfcEE2STdXM1NocEFiazBwak9ubjZYSnV5dGdVSVM4anpFU2JiazZIY2FUSkRPVEVza3U5QXdacHVOOEthZ0pSVzZlcHRMY3hYb1A1eFJTeDNyMWoydHd0VUxxc0NzaWdOYTZEWXdLZWJkNlRZStIBzwFBVV95cUxObkt4RTBTVlNrdlRLMmhxWURMazlfUjFpV25sREQzTkxVN0pPV0ZIcFVFMFdoTmFRWmIzOV84TkQ4QmZBb09UdzJESGRHZWlXN01OSFJSdFpmX21fYjlJX1FMV1ZjRjRQTHJIWXJhd3h0d3FWY1VOZWlWekhiZkNnNTJHbHlmRm1jdjBjVEN1OGlHN1JZR0ZmWndGcW5zRVZHUTRiY3R0WXhHR21qUG0wTHVYSGl3T29PU0ozRmRBdjktSGE4NmtLR3NNbU1JY2M",
-     "source": "The Hindu",
-     "publishedAt": 1798118141000
-    },
-    {
-     "title": "How India's RDI scheme could boost deep-tech innovation and build indigenous technologies",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnMzZDN0M0VvWXZ4QTIzNlRHVUpGTllCNHFKM1cxTWJRWDZ4VEN2d3hGU09SUTZVX1ZJVDE3NHVNTmNXSGI5cURfS0x4QVJBbEl1ODZyZWEtUmZvNWwtTDNlNHpGa0p0aVR2WVNVT211dDduQnZlMmJENTlwc2FycTNSMzB5TzU2UXBEQnBLTTlNblhEQXg1b3VmM1ZUVVpvOFp4SWxPQ1Y5R2VIWEgxZg",
-     "source": "CNBC TV18",
-     "publishedAt": 1798117757000
-    },
-    {
      "title": "The tech patents that Target, other retailers have pursued to track shopper data",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOXBRYmxZV3ktemJGREFBZF9JQkRqb0pBdXRNS2NxM21uak42S0ptWXpvUHhXNGsxb1EzVjJweGRRa01MRl8yNFJLSVdISGpHblh1cVpGNUVkdmJ4RFpSbEJ3R0VVNmxQX1hiY2ZFT0tNYTVHWUxnNTZXNjAyMEJhM0JYT29tSENSa0lJMF9RZmpET2Q1Y2JBbHBMdnl4Z2JxVHFGU3dFTzRzWWM",
      "source": "The Business Journals",
@@ -2538,10 +2544,22 @@
      "publishedAt": 1798117500000
     },
     {
-     "title": "Caliber Consulting delivers HR and AI transformation for Saudi technology services company",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVowUFN1dEZmdmg3aUFpRXpMdDUxWEZuMVZlRDI5bDhLMTR0UERXTEZBQ3FnQW5SWlVYZS00SWZJV3pjZXBER1k2dTFkc2JETnVXejN2d2Zmb2hQT2Zwa3ljSUIwQy1NSWdVREZNOGhQM0ZqZklqM3pZa21WcHczVUw4WXVLWUJGZ1FyVS1lZXNreThNNWRya0tUN2xDeHZVeF9fZFhJTzAzOFZTSkc3eXJ2UHVRTWZ0eFk1aF9MY2lvcUd5WFRIYnQ3SWHSAdIBQVVfeXFMT3JNRTNUZThJR3FFc2VqZzRSZW0xUlNhMU1zcnp0MV80TzBDZzk0Vl9wNWd2R0Z6UllMX1UxMmtSS1BGck9jUC1heXE3OWp1aGZiYWRNaURPYzVrQWJOTkFldnZQUS1yWjlJMFJNSWI4V2duV2s1WGRpaTJoR3dUZzZtMXBTZktMLUJlNlVIQ1BlVm9yNUc3b1pPVHpGbE8yZjdsek5FNHNmYVNhYnk0M2dyLTRYOGxXbndzc3V5LXpUMUhjaDNCVy04cVFMSlJyTjZn",
-     "source": "Consultancy-me.com",
-     "publishedAt": 1798117271000
+     "title": "Fearing the technology they spent years helping to create",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemtpVUw3bXVIUEY4TFg2S0tZNzJWS3IzSmFHVE9xdlBMMWUtV3JFXzQ1bzRRVW43VkttRERaYXdxYUQ1NV9xMjZ3WGd2VXYwWkRuZG5mTGNXdmdrQ0tuc3BrVEYzeGFla3pOS0h4Wl9qcWN3OXRaejIzeHE2YmVmRUlNRXRHZlg5ZnpTM0lTQVpoekZLOFVGdGdqR0ZRQQ",
+     "source": "The World from PRX",
+     "publishedAt": 1798066079000
+    },
+    {
+     "title": "UN Technology Bank marks 10 years",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDJsM1Vqak9OLTFacjQ0TF9WM1RWbzdRWGN1LWVrbm82VDFqQmVrYWkzWFU2NWZmZXN1SGFwVk9LeEw0RllVTjFtSWt4eUJZdVRNZlI0TkxfU2dkY2hWUUlGanZXN2lWUWR1RFFDT0FuQUdwVFlWanVBUVdNZHI4dmxNcTUxQWhkY09tMGM5Y1F6V3BWLUREMnJB",
+     "source": "Welcome to the United Nations",
+     "publishedAt": 1798063946000
+    },
+    {
+     "title": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGs2am5iVUZ4ejVEc013bDU5c1o2X1A3LXpwWTJYU3U4SlpjLWxvZjU3d2pHWU00dmhYRGRiUjM1X01YNUpPTTJrcVhzSkZ1M1VQRWZJMmNvbUI3ZXZhbWFCUlBIcEEwbHdCTTg3WUpGRjN2YmJ6QnZGR2tmMVFOTU82SXlNYy1Qalk5R1N6UVZRdlZjdk50Q3NTWnl6UzFGT2VtWnpLajFBYkx0UTJ3cTM5VGJRVUtUNWxSNGNZcnFCYzRLcnVOeU5R0gHKAUFVX3lxTE9sTzVTOVhjS1RsX09IcDc0U21tTjVSR1ZUZm5PX2l3NnRnM1BzY0txMVBpV0tpd2R1bjRWT0xBa2tTZTRPU0lHWE9hM2F3ajl4SHlYZXU2ZlFncTFoY21GeXRzWURkTjVhMlJDbEtyWUxZdUZoX013X0tQRF9ad09EYmExb0VIWDIyV2ZINUd3OE1kYTltdWFQSDhpQ2ZFTTA2UDMyVVZyOWtOWFlrQXk1elc0VDNfUzhOYVVlYjc3NWIwcVdZb0JwWUE",
+     "source": "South China Morning Post",
+     "publishedAt": 1798063213000
     },
     {
      "title": "Happy holidays to all Technology Record readers!",
@@ -2554,6 +2572,12 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUtQd1M3RmhLeGI1TUhsbEtNU2hFX2NoZGpmemttT3hFSVE2eWxtay1lSGlUTHhLdkswYk9La1NPLV9oZVhzZ1l0a1BiRV9sczlncVRyVUU3SW5qeW9oY3VOcUNyN2ZWR0NpVVFVSFdBOE0xVjByM3Y4cHh6UGRpanU2YlUyQlpoVEstZU5TWlhtTm9aN1hhNnM4TUJaaS1ucVpmM2lralgtam1CcmV0a3hZNTJOc1E",
      "source": "Ethanol Producer Magazine",
      "publishedAt": 1798052432000
+    },
+    {
+     "title": "The problem with crop-based jet fuel",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0pxY3ZrS2M0UHdWX0pSWmQweVc2OFI5NG5TSk15Qi1acF9qcm94YlJ2RXdyQXA3SmFLblhvcmNNWkVEd0U4dUpaVFpoMWlBOXlwc0pUOHZqc3JPQ014eVh4ZDlRQ1A3bDdZTTVXc3dPdUNYRXhBMGlnR1Vab29ndHlB0gGHAUFVX3lxTE1mOUtSMm9UdzdJb2o5Yl82aUt4eElBWXFqWXgyM3BaYkdsVjZsMkppaHk4aWE1NWNlaDZaY3VJV25aWE9BUDlFazVUdHpycXk4Z21USm0yd1ZYUkpKMW5uT0J2aFMxUmlpazNxaE4zalE1bmR6eFlQZHdTZGlZVkV4QUliUXVUMA",
+     "source": "MIT Technology Review",
+     "publishedAt": 1798045200000
     },
     {
      "title": "Breakout moment for Indian deeptech as capital, technology converge",
@@ -2614,30 +2638,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOURZVDNNMWpOUHZleFFUTHcxYVZRRTFtME5fTUFEQ1hxUEp4Rkh4TEM0YU5SQVpmZmVidmN3ZDdKZWgzdGFoYjVaOFhZZWFVeEhCemM0N2ViRUpneHZsZnp4LUtyb2tEOEY3QVFCTFhkSWhxWDRXNGswMmhiZlk3TTVDYWxEaTBVNkN1RXlZaFVId1dpYmhJTDh1UEsxMWtGUWlITk5XanVoNU5YRXU3UlJiU2o0blBsN2ZTMGVIbUdqeFVXVnNpRmd3LTEwUVplay1HZnJR",
      "source": "Kotak Neo",
      "publishedAt": 1798005637000
-    },
-    {
-     "title": "Kaynes Technology Shares Rise 6%, Dixon And SRF Fall After India Announces Import Measures",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMl9DMmJmZnFSak1pNE9ZbnBKVFFacmV2YmNrTUNTVlctX3A1c1c1bHNyM3JsUTVMSWU3Y1VqVFdPTDJ2UlNUaDBua2VGdndSQ181cnVVMGQ5Q0tROTB6VWJ2UmRDdzlFdjBDQUdfR3VXMlFZWHNXV2t0SmdTR3NQRjlRa1dhb0NQdk1FX1Q1bF9LTGszS3JQLWdtWW4yS2ZnSnUyQVprVlM4TUhsWFJoQTNZajVONHZ0REdwX01GWlhOZU50TzBZcE9UVTHSAdQBQVVfeXFMTjMwOTRyQ1I3c3AxWGg4UWVSVVZnQS1HcDktanBiSmZVX3BHZWkxMUN5SUlMRnJPaXUyZXU3RnNhZWVVWmJzWS1nRmJmTDBsUDVMVXRLbkNRNDVKbkl4WmxGd0JEVHJycDB4M25sT2FCRHlKdC1vM0hjSzFlU2lmMzBvVmNJT1dpWHkwZC1Vb2wyeDUyYXlLSEo5U2JSN05YWEc5WHc2cjZHNHVPdnI3SVZFcDRXR3hSNFZ2eEk2R0dMWHhmWmM0VnNsbGtvUUxQc19rN2Y",
-     "source": "NDTV Profit",
-     "publishedAt": 1797999911000
-    },
-    {
-     "title": "What Joining an AI Cooperative Taught Me About Technology",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlA0S0xqVkpmQTMwN3VaRmFEdGY0OUtudTU0azZ6R2E5eDl5YkRMa2QxN2Nhc3RMako0WXl1eDV3WFd2V0JqU2cxdmNHdm9ITFpYVUh4a1RwUkI5Q0lBbWNwSnhWV2IzaWV4VkdHNXBwNHg5S1pMUmZUQmJSTGJldjVBM1hlSzhyNXRmTDh6R0FnOF9KVW5VM3ZvN0pHTHZVN2Zv",
-     "source": "University of Colorado Boulder",
-     "publishedAt": 1797999371000
-    },
-    {
-     "title": "NRCP, Solapur Technology Takes Root with Trichogramma Lab in Maharashtra ICAR-developed technology to strengthen the regional availability of biological control agents and promote eco-friendly pest management in pomegranate Solapur, Maharashtra",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmFKMjZETmY1d0VIcjhkUzhKX2FEZEhZYnJ6M2xTLV85NHkyVkZMQzUyejRzald0UUJCMHI0eDRyYlEyZml2eEgzZnU0VkN5YjZzT3NIU2VwOUZ0NDJVeHptVFNfZE5zUUt5WnVpUndxeklLdnYtOWVNdEVtcWdMSGRLMzdMdXV1YlJHM0N4YzlYOXdnNmd6dEJ0VHJMdGxGc0NveFJuSU9Sa0psZGMtZzBldkRkWTBy",
-     "source": "Indian Council of Agricultural Research",
-     "publishedAt": 1797998910000
-    },
-    {
-     "title": "From AI to space: Parliamentary panel calls for a unified technology diplomacy strategy for India",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdkVDbjVQT3BSNnFpWE1pN3JkSEs2X3JkbEdYUTJSS2hEcm16RlowLTNqM1BiVW9MbjNfU1JBSDNuWGNyQ0h2YkxWWjE1U082RlJPSkx4SUoyWllsX09FZFY0ZW1ad1RpQUEtenI3d1FWRndFa1ZmNlg1MzEwQW95UHlrbno3QjJxVjlSS2ExTEp2VW40SXBtYnAtSDlKLUJrc183SEF6ME5PYkJ3X1ZJaHU1QlduNVdPVnZmd09WRWRBcmNuUzBfWjRtRk9oLUJoR0JOZDBuX2dGd0tWcG53LXpINVlqSnFCQmlscEh3Y04wT01xN3NoN19qOGIwcVHSAYQCQVVfeXFMTThScmhiUEw0VjlfMUp4cG9iNDBQQWE3elFSQkVSLW5MUThwUVp5OWhpQkp6TFV2MU9jX0lLcW1YVFFoRGFSQk8zbFBrTTRWbVhjaGhsNXg1cG1TX01tc09DTk5namhfeFNvXy1sNTQ0bGc1enZUTlFleG94WllUT0dhY21ZVGJBMkYyUEdkVEpPak1UTlQzb1d3dFU4c25wTUREc20xbjEwQ2FPSlFMaExtUGdIQkRSUWJCRmFBS0NReGxiNFpzd3NpbDEyVGJSZ1FCQll3dk1wM3ZIamhlX3B5N1MxOUtFdGM4VUgyZTBsbl9WZXJyY1FWaXk5RzBNVDBIVXI",
-     "source": "ET Government",
-     "publishedAt": 1797995820000
     },
     {
      "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
@@ -2718,16 +2718,22 @@
      "publishedAt": 1797942951000
     },
     {
-     "title": "BTSG Bets on AI-Driven Efficiency: Can Technology Boost Margins?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWVlRjRmeUhpSElLbDhpcFk4U1gtblprZElyRDR0elBVeGFwZmxFUHpFTzRhZ3ZHckwwZlJxNWprWHVNUzdhZkZqQnZUeTBILUtkR2lXeEFCb3VISHdnYjBIMkIyNDl4bjQ0LWJtNC1uVVptYzR3M0NBbGttaF9rNkU3T2JrQmJCd2J0aWRTWGNjdlVWeHc",
-     "source": "Nasdaq",
-     "publishedAt": 1797942660000
-    },
-    {
      "title": "How Technology Is Transforming the Publisher Landscape",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOek9yRFdiMHZ6SVdLaG00VFU0UXJDTVAzbF9LelJzS3RjWTI2bmxpekR6cVNlXzdnVmt0dU9NTTg2Qm9mN2l0Vm5neHVuTTRDbFZWOGZFWnExb2xseHpzRk5PX2xBSFpRdDN4SE85b19KVHV2TktQUWRmZFJmUlNvaUtKMW1aRGU0emFJRElhdkRhUnZ0blF4MC1LTzJhZw",
      "source": "ExchangeWire",
      "publishedAt": 1797941026000
+    },
+    {
+     "title": "How can technology enable and prevent money laundering?",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlI4R0pibDN1SlhhUm9JNEVZaFhRanBpckpJdDBtVFZjQjlQSm00ZEc3MlM2WHBfZWRCZ1ZBSy1VNTk1LWt3M09HbVh1NXNudjhCcVoybDg5MUNRMGlIUC1iN0N6V25YS3JyN2V4Yy1CLWZ5MHJxTTdXaTZkZU9mbkpNWDUxTnlNM1E",
+     "source": "UK Parliament",
+     "publishedAt": 1797940623000
+    },
+    {
+     "title": "Sectornomics: Technology",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaU0RpY3JxbDJYb1Z4U0hFaWpmdjF5QnZtYlJkVmgzUGwzdFBFU2ZaX0xISjhpNjR0cDhRX2RFNV91TjROa1d3cmZkWDZBN3B0b185eDQ4RnRWYm0tRzJmUDFFcThZVk9jaWN5QmdmR0FweGhn",
+     "source": "CNBC",
+     "publishedAt": 1797939840000
     },
     {
      "title": "M2i Global, Regenerate Technology Global to merge",
@@ -2820,10 +2826,10 @@
      "publishedAt": 1797846600000
     },
     {
-     "title": "Semiconductor and AI Revolution",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3",
-     "source": "Press Information Bureau",
-     "publishedAt": 1797794637000
+     "title": "Landscape Alliance and Papua New Guinea University of Technology strengthen research collaboration",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSDlIOExVWi1TSC1TSEdSODJGTnFaYmZ3T3hJcGtHY2t1NjJKSFRqcFhLU0RFTGlBaVVHV19MSW15N2VUWEhfWDVmcGNRcVNHX2pGNWhNS2hEZ0xwUk4yWWZ0anliUDBjY1l6WEwtejhZLU5saEE0X3hyZy1NVnlRbzNtTEJKWk9xcEo5TkpfQ3BoM2dlaTd0YXp4QmtWRjNLUVBRcmFWQVBZRzlIWENnOWJSa3BxQWZ0ekZFdlpoYnVEX19HZTJhX3ZhWGVzaE1JbTgtMmEwX3pYaElYckx2a0Fic0tDNDly",
+     "source": "Landscape Alliance",
+     "publishedAt": 1797843238000
     },
     {
      "title": "The Banker of 2030: Why Every Finance Professional Must Understand Technology and AI",
@@ -2842,12 +2848,6 @@
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYXVkMnMxc1ZENHItR25CYjNhM09qTkh3UzNjMU9ETmxFQWt2ODhiLTczeE9LSFJwcTgzczJ6UncweDF2RklGRVQ5T3o5SmlzdEpDclNIM3Bocmc4THNwNVF6ZFBHRHhQSG5Qek9NWjV4MFh0ZFBOU3RVdU9QSGNjb25uN2VGS2dPSTZoLWlNZ3hyMFJHV0c4d2pIU3pvR3R2QWE1bDlBbDlvYUpUeDZaMkZ0MHF1bG1yME4xUzZaZ0c1S2ZOWWZONm45d1FfUDNUQWEwMjNRT0U5MXBkcTl0bERhMlJKbDEySlgxZExrZkhnMm5SMWJCcHBUOV9IOGgxNDV0R2xVcGtTSV9q0gGTAkFVX3lxTE1TeFVhQlczY3NZbFFVSEoxOTljRTZpTEw1US1FSER5eTlpNTF6QUVkcnhUUm1wT2R6R2dUT213QkdqcThrdmhfejljeHJGUGt3MmpCMVRrYU1uNmliMzdFd2Q0N05kdTRuZU1wRDliUUtsUXZhMlNOUjZ2OVRTWWVyMHVsU2FBWlJWTUxibW1qaWNZRlhSVDNGaU1fTldHV0M0eVVWS2RUWkFudzBYSmJTVlYwQnZuNlp6U19KOXkyLWgydDlnc0FiWVJ6UkRVemFlMThzNzF4YUctUTBNVG1mVDlLd19rTG94MzMzbV84UDRhUDl4ZTNuRGhTRGk4S3VPSVl3aGVRT0hDNEdySGFQSEV3",
      "source": "BusinessLine",
      "publishedAt": 1797737400000
-    },
-    {
-     "title": "AI Detection Is The Breakout Music Technology Of 2026",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc",
-     "source": "Forbes",
-     "publishedAt": 1797690149000
     },
     {
      "title": "Indian-origin Naveen Manga to lead global technology at Marriott",
