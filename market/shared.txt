@@ -1,0 +1,15 @@
+# Lists for everyone who uses the app.
+# Anyone can read this file and its earlier versions. Write only names of
+# stocks and funds here, never quantities, amounts or people's names.
+#
+# A line in square brackets starts a list. Remove the # in front to try these:
+#
+# [Stocks: Large companies]
+# RELIANCE, INFY, HDFCBANK
+#
+# [Funds: To compare]
+# 122639 the number is the fund's AMFI code, words after it are ignored
+#
+# For Market(Desktop) only. Data > Shared there writes these for you:
+# [Scan: Strong and busy]
+# CHANGE > 2 and VOLUME_X > 2
