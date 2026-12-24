@@ -1,0 +1,5 @@
+# One topic per line.
+Tamil Nadu OR தமிழ்நாடு
+Muscat OR مسقط
+Cricket OR கிரிக்கெட்
+Technology
