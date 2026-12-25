@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798195420569,
+ "updatedAt": 1798196593132,
  "topics": [
   {
    "search": "Tamil Nadu OR தமிழ்நாடு",
@@ -1455,19 +1455,55 @@
   },
   {
    "search": "Cricket OR கிரிக்கெட்",
-   "checkedAt": 1798194063055,
+   "checkedAt": 1798196593132,
    "reports": [
+    {
+     "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZl9hdmM3NDhxWTZWRUo0VnRnNVl3ME5vRnRGSUJvek83eEpkQUc3aFNnOEtFdGIyRFJqQWI1TWdpeERkUFpsYkxUMWlBQlpmSDBUUTc4LVlNNEU5dm55cFhHZ2RHNFVJeURRNklKT2RKSGhBVUpkd3lHZkM1bnhTRzVrR0xNMmhsT1UzNS1GUTl2cnZuVXdPM0FlZVFZdG10cnl6OTlid1NLWDRi",
+     "source": "Houston Chronicle",
+     "publishedAt": 1798196491000
+    },
+    {
+     "title": "County cricket's off-field chaos offers a reminder that sport is best decided on the field",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGFXbk1uSzhsbll1OTRhREF5TnpQcC1VSXZBWVBWMEJJOHVsSndaX3UwR19Id0JyNVIyd0tEWjN6aWFOUVk1ZS1pQTRGSDFaWjliSnZXbWx1Z1ZsUlJVR3ZyeENTZzdGUWxfVWpXZzZHN2FwN3AxN3VCUkhwSHBKaGFtYXAtblljNmRLOEZ3Y2MtVk1lckJneU1XclVjODlMMllRYlNSVm5iTGM0b2dBcW5xMVpVLUtWWC1zeTVMZElfYktTdWVQdnZXU0lEUQ",
+     "source": "The Cricketer",
+     "publishedAt": 1798196435000
+    },
+    {
+     "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdWVQQ3JScFFyYk9zX0RuenZWNERaT3dmRmswLWhmVGtvcEY4WmxMM0NOTzIxOGxIVzRQcERQamVqSmNMZGMyc0U3Z3NVOWZGbnZDZ0ZwUGdka3Y1T2h1eGRzbXlxODRsazJIWGdGQ2h0NEkyazFNeHpzZDNTbFl4dk1NS2pnZWJlREtUU2lndE95c09iMk9lczFEaFhjcnRPNHh1empoQVZLSUlQTXBFQlRxWUFMbk40NU9iM183dEVGUEdWQ2fSAcwBQVVfeXFMT3hGc0lOVy1VS1B6TktuSTZrRDVSSVZqY2JqRXZhVHgyRlk3X1ZPbmxKeWxSYWFjZHVFcjZCTVRBSmFNUk1PTDY1VUdFdVhvakV1QW9rMFRvMUl0RnRYcFl1QmR5UklyMXJvSFU0bFN0aUwxd0JOenA3M2V2dzRfb21iR2tTQ1g4Y2hWYkJjeXFlaTJUZ2c2alBSRjlOWjBHSWk4UFV2aE1URlAxemxuYTBQZ1ZlX054Nk9uUS1BcmRxYjhLaFVadEdfWmhK",
+     "source": "The Indian Express",
+     "publishedAt": 1798195783000
+    },
+    {
+     "title": "England batter Asa Tribe ruled out of South Africa Test series after eye surgery",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU3l4RzBSWGotbTMxLWlTQXpxODF5di03aHA0bUhxcXRBbmJSeTNjMXJCV2puMFFWWkEyeEkzbUlPRUJCNl9MdzhORlltNTdjdThNM1A0aW5xWU5mdU9wZ0FKSG03dzhZOUR2a0ZoWVdHc19xN1YyMFQ0RUVEZU9tVEw0MlFUWmJuZ0Fac0lyTkhvc2RzTG1nYndCQ3JqZzZPSk5jQlBkRTlzeEViTk9LMnVRM2hiUzhtZm9ncWpoU1hNMm1oMy1mNlJpa1hzeEVqWGxzcA",
+     "source": "ANI News",
+     "publishedAt": 1798195740000
+    },
+    {
+     "title": "Cummins, Hazlewood return as Aussies hit panic button before Boxing Day test against NZ",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTk5OMGZ5eFNVSjMwak1YSEVZQUhZSlItZWlhSUU5N29Ob2dQOVZ5enNNNm9ieW9KQWp0NlEwMVZlOVF0NGVhaFY2YUQtM2VEZ3pSNEt3amFCWHd4SWdpcFBROVVPc3VJZHJ4cHo2ZmVuR0JvOFFTUkxPLUNLcEJlZHg0eEEzdVE0TnJUVGlsaDdoRVZ5WHF0dQ",
+     "source": "Onmanorama",
+     "publishedAt": 1798195404000
+    },
+    {
+     "title": "'It wasn't just about IPL': Parthiv Patel explains how domestic cricket shaped Ishan Kishan's comeback",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQODVoRC1CTXpobFU2Zkd5NEt2NkEtemc4V1RJOUdVUGs4R3JkLWVoUVJVeGVycTlfdk1pNVJmTjZ1VmVpZmFZTUdCX1VkdkxRbDFaT1hlSjhiN05rM3hWcTg3UTJnSGtmbW1XX3pyV0RYMXBnaVY3YmhEZkpidTJ0X0JVRjkxenFQdlc4eVJSRk1XUHhGdGJfdVN5X1plNEt5bUJVRWpEYTBWdHJLckE4dmxFdDFwTUJwMzlQMzRSTkdlVzBtQjl3RDBoT09pMkNkdnZrLUZ2NVUtTnJyeW15V3BLRlUxS2FjNm9OaDg4OUNZcXpjUmtZMXU3WGdqX3hSTmJLTlFKdTdTWTlCd3FWSXBvYmtIVnlSM05KalhB",
+     "source": "The Times of India",
+     "publishedAt": 1798194540000
+    },
+    {
+     "title": "Amid batting struggles, Shreyas Iyer staring at Suryakumar Yadav-like predicament | Cricket",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUzJfVnl4Y2tZXy1DTXNUc2QySWRXUWVLbGxDSTVzSy1qY2dZdlZFaTNLZ3ZhZnp1Rk9weUVLdVJYVkxjOVN2UnhfbkhHa0pvS0M5bFpmMkxodm1UMkpwQ01WVkthWGhlamVZcmJ5QUo0NHluMzFEbVpiY1dGbkxSRUlCQWllWmJaU3B1WWhRMC0wQVNjckd5NkNhLUJWaEZvMEQydUdqR3dPMEgzdm9Fa1VyU3NYTFIwQ1VYc2I4UXVMMnZZenpiZngtNWltQkpsbTF2bmNxME55Nm5Y0gHcAUFVX3lxTE5TMl9WeXhja1lfLUNNc1RzZDJJZFdRZUtsbENJNXNLLWpjZ1l2VkVpM0tndmFmenVGT3B5RUt1UlhWTGM5U3ZSeF9uSEdrSm9LQzlsWmYyTGh2bVQySnBDTVZWS2FYaGVqZVlyYnlBSjQ0eW4zMURtWmJjV0ZuTFJFSUJBaWVaYlpTcHVZaFEwLTBBU2NyR3k2Q2EtQlZoRm8wRDJ1R2pHd08wSDN2b0VrVXJTc1hMUjBDVVhzYjhRdUwydll6emJmeC01aW1CSmxtMXZuY3EwTnk2blg",
+     "source": "Hindustan Times",
+     "publishedAt": 1798193914000
+    },
     {
      "title": "England's Asa Tribe to miss remainder of South Africa Tests after surgery",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSWliUXJqUGNkdWx3Z3lGRDhsbVNIV3FYN0xLbHJjUW1oVlVYd25jMm9xRU9DdW5DZnJ3TjhGSFYtSjR2ZzBqTXdidzVIOEgwVy02anJmcWIyTFBBSGdkWWRabVo4a1VUQWxKTXFtQzVzM0lpUDMxbHNHX3JsY2lUVlNVWXdfYkxKLVgydlAtSU5ZNzZoalhBbVRNbzV2RHN4eFBZamdKWjVxeWFORFBTTEhDTml2UGFVOVNjYTJNMFhyUHZTeU82cmRQaUpSYlJGdVlNUzE4eUw5RG81VDlJdWdMWDZQQkZrdmfSAe8BQVVfeXFMT1d1amtHWml1Q1hGX3g1WE9rM1U1NjlxTHhNc3RwdFJ5Vmh5eUhjaGhtX0hEcXZ4M0taWThXYjd5eTNjSk5KOGZmOVc2cUVkZk4yT3M5SkhvTGg5Y2hwNmdDS3BCN180dmJVLXdsR1VuSDAtRW9DZTQ3dFJBblZhZmVsNUpuczhIQndlM2M3QWtYYVgwWHRNVVEybmE0QkpTQ21IeDA0WnU1RnpLLU9wOWxLTF9ZXzVneFBkN3RpWEhWWU5XUkFtSE02bzIyTFQwUGpScHhQamdWVGtiaUY1a2VqejZHVEFGS3BfTDJYNDA",
      "source": "The Times of India",
      "publishedAt": 1798192560000
-    },
-    {
-     "title": "How did Ishan Kishan perform in 2026? Check out international, IPL & domestic stats",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45dXgzYTRfcktIVDJvVXB2ejhHY3poSWRBMVVYdWhIM1dxNjVkckNoZkVwZ1RBbmdxNGdaTHFsWTBtLTJYNkpmOHZBdFJUVWd3VEtxZWl0Y0VaRER0dXFHejdGQjhwOUU0anV1TzVPdDB4Q0ZM",
-     "source": "Khel Now",
-     "publishedAt": 1798192080000
     },
     {
      "title": "Sport | Cricket Kishan Hits 82 as India Beat Sri Lanka by 30 Runs to Seal T20 Series 2-0",
@@ -1494,16 +1530,10 @@
      "publishedAt": 1798190605000
     },
     {
-     "title": "Smriti Mandhana-Led India Face South Africa In Final T20I Test Before Champions Trophy",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlJLazFjUm8xTjFfM2lzeEplMXdUUklCOGVlbTFYbWI3MUFGcTNkcEVRZkYtbF9nWkhfQVFyVnJONzFTSHYweTAxSUcxMFhyWEJ1Tkk2N2V6RmNxVjVOMkVtVEFJWnJ2NHM3b1FvNU9ySlhpVGFfMHg0NWdQQW41bVdWOEQ5ZS1jdnZEajJsYUR5ZnFnU0l4bmtFcEVkaWp4Sk1rZk5UcHZkNlZoUnR1MU9WS3RwM1V3bExwMXhZOFJWQ2h6d1E",
-     "source": "NDTV Sports",
-     "publishedAt": 1798190572000
-    },
-    {
-     "title": "County cricket's off-field chaos offers a reminder that sport is best decided on the field",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcnZYQTlGWDRQUDdzTXlrcm9OcUZ2dUpWdWN6NnNvSmVWWk9LNS12dUNkTERRZzdwMXNVclUyRE4yOHh4ZTljQmZPdlVLdmdGWi02SEE0SDU2ajcwSkRVODBrOElZSi12Q3V1Y2N3OEdqRUs4X1VWeXdhSlMzZTFTNU1BWHJ4TkZyMDNFTGl1WGFnV1FpeTRIeUVTMGt0QnBVUXVpandBb3lua1I4dWh6cDlTTHhULWhjRTFOTkVLdG8zcm9WaVJnOEdPa0pPUQ",
-     "source": "The Cricketer",
-     "publishedAt": 1798190342000
+     "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz",
+     "source": "Cricbuzz",
+     "publishedAt": 1798190104000
     },
     {
      "title": "Asa Tribe ruled out of Test series following successful eye surgery",
@@ -1698,18 +1728,6 @@
      "publishedAt": 1798179520000
     },
     {
-     "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz",
-     "source": "Cricbuzz",
-     "publishedAt": 1798179039000
-    },
-    {
-     "title": "ICC Men's Cricket World Cup 2027 Points Table",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXNud0doME11Nm9QRkpEUHRtX1pFR1RWbC1KbEN1XzczRENnalJpbk1uMHJJWEozLXhLOV9IWXFpMEpQOEFoOEhpakh0U2JpYWExRUt3ZGt5dWVBQjZLckhXQXBDbnl5ZzZBejdaM3hjb3VKRURsVXBNcGtUb2E4RkdrOFIzSXZkRFJESUlpdmtUR3FB",
-     "source": "Cricbuzz",
-     "publishedAt": 1798178791000
-    },
-    {
      "title": "Perth Scorchers v Melbourne Stars: match preview",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNlRPZkhRaWtDY0kyaWxaUXJ0ZWMxMmZiQjZRMXVxVVZUdGRheFRuUmJWNUVKWk5GaXRRT2VjTFF2NW1UanBtZXQzNUhOV1IzYktaOFJZdmcwMml0WmVnZm9XM2RWb25NS0tNa0hzVHlrVTJnZGhxVUwzUTVDMVpDNjIxaE1qckdXYm1tUERIS21fcGVYTng2RTROVnktUnBlQms0ZFJIQWVKMTNEclVLdVFYbG5oRThMWDNTMDFBZlNLTVpqcnRMdlNOaHBpeklBbFJqT1VXRUt6S2tBS3lGel85VXpfOHk2cFU0UUVwQmI5Zw",
      "source": "cricket.com.au",
@@ -1746,10 +1764,16 @@
      "publishedAt": 1798178160000
     },
     {
-     "title": "Tamim Iqbal signals thaw in BCCI-BCB ties, hints at 'big surprises' in new FTP | Cricket",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX2ZOODFVU2lPaWxKd21hUDVOZUdRMVNpYkxTaGE2Tjdtd2U5VFZjUHo0ZHB0dTkyeXpFUU12U3RUeXQ4U29LTzhNY2RKaHI5WW5kc1BsX3czTXI0U3F5OExSTHdDdHRDeVc5ZEY3aFhCYWhoY2VTR3BwM2V2NEFwQlQzc0FSd1pDd1dtWGY0WnF6MkI5LThOYllxbTdlMmttNWpDY2dUZzdCbDVVMTQwTm5pY1NTdnNQTnE0a1EtS3ExUEFXcWxvWVcxQWVPV0tu0gHWAUFVX3lxTE5mQmVHN0V5Z01JRVQ5R05JQXViQzViVUxnek9KU1NiNjhyRVBLMVZwVnIwb212TEhtNlk1WmhBNnJYMnd5dURiRVVHeGxFU0JocWxwLWI3WmxfbWhNbmg5WTRabTVxbzdiSzhFVENFWVZaa1ZkRVZrZjEyYkhxSUtiRG1fWldFQVJSOVRkZklYelRNQ3lpUGRSdndIWjVnZ2FyV3oteTlyV1lPU1J1LXM1S1FDNGZVTHVxeEhwaXdPLVhhZUlqUUZjQnV1OHlhRXRlaUdVU2c",
-     "source": "Hindustan Times",
-     "publishedAt": 1798177353000
+     "title": "VCL expands grassroots talent hunt with fourth player trial in Rewari",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFlKSm92ZXhrNERQcXQza0RJQ1dNaFpkWmFMeFFDTWFtczNvcU4zdUEtT25Bc3ZjZlNXSlhBQ2cyZHJrT09ISGdMUk9BMnBzQVRyeVZiRjcwSTRibWZxVXRWMGVkclpLUTJrZDBZOTJqeHV0STgtRjFUZ2R6NW9POS1pdUZEbWoxZ1VZLVJYVnR0ZDJ1Vk9HZ1V5Q2w2X0c0dDlDd3hNN0xXMDVFdlVBaEdLZmlrend2NTNj",
+     "source": "ANI News",
+     "publishedAt": 1798177800000
+    },
+    {
+     "title": "Odisha Cricket: A Crisis Beyond the Scoreboard!",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11aEYwTE12eVVwcksxcmN0bVFjU2x6VXRObWlLREpWNFdqSFUtbll2bGtkMmNEU1RYX0FuV3lfV0M3UjgwNDhZVFl3dDlvZl9VMkRNdnR5R0ZyQzRpQTgybEdzLTczWDRucElad2tYMnRacXh3SThIN3MzVQ",
+     "source": "The News Insight",
+     "publishedAt": 1798176985000
     },
     {
      "title": "India played brave and positive cricket to outplay us in women's ODI series SA captain Wolvaardt",
@@ -1762,6 +1786,12 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVZJSnEwTTZMWTU2aXAxLTk5UDhhdTd3Umo5RnFMaWxFVjZ5N0NuTWNYNC1mSW1aN1RQRHEwdGZmYzRHbURPSU5TdzZMNnVMVXpwb2FETTlsaXN6TjRESl9mWUJDdDdhSHdwYzQzUEJsY1AxQ2NTUHJlelhKU2pvZk1wcm5pS2N1b1Itd2JLOXdZMnFF",
      "source": "Yahoo Sports",
      "publishedAt": 1798176420000
+    },
+    {
+     "title": "Fast bowlers Cummins, Hazlewood back for Australia in 3rd cricket test against New Zealand",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU1yWURMbTE0cGVYMXZTRU5jeGcwRFpSVjZ6ckFlZjZqODBtbUV6RThCTDdYV0JSZDRpc2JydENMRW9RYng2d3JIcGVIUl9fS2dhQUpQWmVJdVgzcmk1dDcxYk45X2s0cVhzR00yXzVjckw3TUZVWWtjN2Vsa19zQjBOak9SRHd5N2Q5QkI4dGZKM0tUVUF4REdxNW9SY3VpMDBJNy1idVY2SlpEbU5vSTU2Y1ZKR3FCQ3h6NGZDRVDSAc4BQVVfeXFMTWd0TTdOT0RFdGx2bmJBUXRsbm1vTk0zMWxvYndBaGVyV0x3R0xUS2IxWW14MnpyV3o5NnFLMnMtVnMxX0JZc2luZl9qN1NaNy10YnBJOHRHT0hWSEM0djdGb0NTRmVjXzUxaFBlSXh5S1V0VWtyYW5HbnhlMjVCdzVkZERPNFZHVGplZGtfREpqSkZHRmlEbHBGOTlrMkdieHZXVlhIVnRwYTRxQ2dNWHg1aVBhUzJYc0dzTUNnWklrcEpiNWMxNVY0bDZsVFE",
+     "source": "DT Next",
+     "publishedAt": 1798175654000
     },
     {
      "title": "Who is Minu Chithambaram, first woman CEO of Kerala Cricket Association",
@@ -1786,36 +1816,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxHZmFGMlVWZ0NpM0JsdkRzcmRiSFdJTXAtS3dfeGhueHVaVGwtYU83YWQ3eWxuTG56T2xnOG5qNDlhdjVWdkN4UERxUndVMENWclV0dHlrNzc0QWxMODNKeFU0bnQ3TzNEelhUSmhVWDJCX2I5RG13UThCcEFLRUJRMGtQMndCU1VqM01BN2NZcng4WU1odkhLTmpCR3B5MV9uWg",
      "source": "DD News",
      "publishedAt": 1798173513000
-    },
-    {
-     "title": "Cricket match squads | INDWU19 vs PAKWU19, 6th Match, Group A, ACC Women's U19 Asia Cup 2026",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3BuUnlWOW5YWWx2c2FXN19vVWdNYnlvdnJVMHVkWG9VMFI1bkFIUHhCTHZSS0hUZkFzWGR4MEUwOUJ1TjdpRll3V1F4ZWJhRkFha1lIR1ZYTG5Zay11ZzlwNDUtU3JOeDYwd3R0bmNZQXBmbjdfZjZoelhSaExtNWs5OXF6Rm9aRkxqR2h0d1lEZlhqMkxpODdDMG05WEJFRHB3aGoyeEFoU0JqZV9SWG85MjdkWlVUWGc",
-     "source": "Cricbuzz",
-     "publishedAt": 1798173110000
-    },
-    {
-     "title": "Team India Beats Pakistan To Reach Historic Milestone In International Cricket",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTd5YmVsX25HdWtPS3pDWjU3MDRxU1J1SFlyQlhudFI1R0pXVUpJMURqX3V4TVJYRDhCbXYzbnpMRTVGMWdpaWpWU1Y0Ry12RjV2eE81Y0dkcjl4S2NMN0lCbkxLbFAxeFRCemNoS08yMWQ4c2hOcmZ5TFNrMFBkQ1d2bnhDODM1UkJmRWdfbWZ2S0JfY1B3ZmNTRXhNWG8tXzB1Q0hzVkRBYVlnczZ0TTgyOV82Snp2NmpBZlhoUUhlSHZ0OWItYTh3bHJnT3VITFVraw",
-     "source": "NDTV Sports",
-     "publishedAt": 1798173047000
-    },
-    {
-     "title": "Most T20I runs in a calendar year: Full list as Ishan Kishan surpasses Mohammad Rizwan & Suryakumar Yadav",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGhMSHR6bl9UMFB1NTlrLXJjWUZCX2lBVWdmQnZXME11T0xWMGY3ODE1TWJiTzlLV0ZOeHdscjJRMTE3WTBROFRFZmtyVzhORkZ4OHZwUTlMS3h4OUhiNTFIUW5LU3VHc0ljVDBpYTVlMTRJbE9hNW1nQVhac1VWeHU4NmZKaDgzQ1Y5NGhR",
-     "source": "Yahoo Sports",
-     "publishedAt": 1798173020000
-    },
-    {
-     "title": "Australia shake up playing XI for Boxing Day Test",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUdzZHNsTU56ajBKMm8wOTcxcWF6WVFnM05GUmJDMmJKdVM2SzJTbVkybXAxLWNaWjc3eVpfMWhzMTk4ZmlvMmpWOHZXMEJKU2c0SWFHVkp6TXFMTEJLRFVTd28ydG5uM0ZPY1ppQVplWmgzTjRPVFdFcnAtbFE0SjNqSXZVdlV5VFEwX1c4Tm9Nb09PcldwVDI5dmxrNWNxUHIyZnA5N2psdVNoYjRwY1VWcnhia0tNbWc",
-     "source": "ICC",
-     "publishedAt": 1798172986000
-    },
-    {
-     "title": "Jasprit Bumrah on balancing cricket with life's simple joys",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFpRd3Z6a3lwcnlWQ1pGdzFkUFMyRWx2UjNJOGRHSzUtWVlqS3dnSF9KY0N5YnVBYjNuVnZOQXlhdFA1T0VwUURKYlhJV3ZmRk1taDlPMzlWX1FUeVBLc3FGT0o4aGtzN2RXZGZUZnVhVEFNTlFvWGJXNEF6VEtfMmVPRVJjR25UemJwWU5xV0NSX2trTTFvWTk5QzFqN3VTQUFYT2NiZ2FfbTZ1RGxMddIBvgFBVV95cUxOaGtVaXBraUpraE5JS2xzai1CUmducjE0b21yamNsREJ5eWVtVXBKb09MUU1JM1VNT05Fd2MySXVfQXNWNG9aZm5EaGVmMEVnb1VGX084RzhCY2V3aTdEVTd4bkxRcThpZC1sTDZJZWNja1pmY2xGS3VENzhPTkE3Um50eFAyQUFXbVkxTC1yWWItcHMySHFwWWQyU0RpaFhLOFVRcGdkUkVmXzdBTmZuZ0s3aHQ4cG1oTjlpeWFn",
-     "source": "IndulgExpress",
-     "publishedAt": 1798172505000
     },
     {
      "title": "Konstas called up for Boxing Day Test against New Zealand",
@@ -1854,6 +1854,12 @@
      "publishedAt": 1798097031000
     },
     {
+     "title": "New world record for India! Kerala’s Sajana Sajeevan creates cricket history with nine maiden overs",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTmRNMzFwVmVzMVU2c1pwRHNUZW95MDI4VmhuaDZ2S05GUFhNRkhPaXJRemNlZTdPX1BNS0xndEF2QWVadTFlb3ZSOHg2Uk15U2ZWazlDdG9XSVctQzRHdmZmaHhpWGhvaUo3bDBSY3pzQ0E3Zkp3RUxoSXZ1ZWdIS2xtZHBYOE1sN3RIVnF6TVI2X1U",
+     "source": "Yahoo Sports",
+     "publishedAt": 1798094460000
+    },
+    {
      "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdnRDNGtsSWJJbXNTeTlYYzItVzNHTE1EWFYxQWZKTDg1b0tUNmpMYWNpZ3NJUlpGbVZ6NHdfS0RNS3I4UHhhRnhRVVVySzlRcXV0XzFwOC1RTHVZYlJYQ2pIRlBRN3VmZHNsbTRRNlliNmVKeHFmLUhTeEZzODRfbUNNcjhHVTI3M21OUHViZzNFalBZdEJyOEhxQVNMMnJXVms1NEh4Z0hMQ2RuTFhTcFl3ZExlM0ZHYjgzVzA2S3ZmXzJ1azk3bmNnTlpXT3hsQllOZDQ5R0VjQ3hNR3NpcUlsNlh4Wk5oUlY3VUt4bzgzNUNzT3BlQnR2SDJGQmtDYUNMbTFCNWZxSUdZYzJiVjI4TQ",
      "source": "The Guardian",
@@ -1864,12 +1870,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1hCdkh5SEZZTVREN0RDaXRxUDN3MEhkWHY1anVoelRENEVrTlczT3ZhUXlGZ2RiQlZaenNnckFWZmE2Y0Uwakp2V3QzLTE2Z2ptMWVVeVNUUUFxaFp3dDZpbVJPWmJxem8yZFBWOVBKUnNHVmVpcWFzSEtRZko5N2cyLVlVV1hiYmkyY0g2QlVCUlE0OXRzWjZJc2JBRkYybmJoamZxWEPSAboBQVVfeXFMTndSSlFWX3BMUU1mWV9NdjhFMlE3M3VRY2FsLTBBNTVQSkwyWE95OXhUQ3hoaXpfLTI3NWpMTS1LdkE5Nk02Wk4yS3d3ZFNXaDVMeHcxQUNZbGpGT2V0MEJrTUkxemxxWUZDbWxHU3BNV2gzRlR0VFhGekpmdncxQndLNHdydlNzSzV6UVlYUHU5STFQSVR3SUxBdDlOYVlHNVZ2bTI5REpjWEk3b3E1dy1HYk5EQnBEYkpB",
      "source": "Cricinfo",
      "publishedAt": 1798078319000
-    },
-    {
-     "title": "Aussie young guns set to take on Ashes rival in 2027",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORmppWjVJMkZuaTlxUDBQcTN6RWZaQUJVOUQwdTRZSU52OWN2a0h4dG43N2VmVExqekQtcl9YSk9HZXhZVWNGNWdxSTVmUVp2VnlqdGJ6T2tWQ2dGSWFjVUF6MU1QRjdVdm5IYzJKeDdZUmY5VmdYX2wxOHNBNVNlRUQ2V0xZU0QyamNHamk2WE9uVFNuWUNmTGFNbkhuVDJrTVlra3JRU2MxcDRsdkVKNU53TEJEalc3TEtZR2Mxcw",
-     "source": "cricket.com.au",
-     "publishedAt": 1798059600000
     },
     {
      "title": "Australia Under 19 Men’s squads named for England series",
@@ -1918,6 +1918,12 @@
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUThJVlllVVQxWXFQUng4cE84SmJ5OVl1OEdwWGIwZFZsb3ZZQS1WcVh4QnE3c1Z3UzBZQlZkWVkwT0drWUNZUm9iekxFdTJyUXM2MXMyeHFZTjYwa292RUxBOWdWZkVKRVZrV1NZMUJBZTg1OFRxN19VazNWX1BEeXNNRmo2VGdQWUZIMzFfZ3VhTnNVVC00TkR6bE9mSU1STzRoOVZoNnh0aUtGR3RfWXdGdEZaei1yUkRod0l6dVBnNHpJZ0ZyM0RKcDRFalEyR0J3U0g5VXBBUVJWV3JUa3Jjd043OEtQaUpESE5GcGlBUjA",
      "source": "cricket.com.au",
      "publishedAt": 1798010053000
+    },
+    {
+     "title": "India announce strong squad for home Zimbabwe ODI series",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3NhMXZpaUwyMGxjSjFtWTRuNVVaR2N3VWlLZXZlZmMwQk5yU1NKZzUxM1oyaGFBbUw5V1RlTEtDQ3JqWE11UHRvbjRoUkxQWnRfNmk3dVpSQ0VDYUM1YXRWbVNpSk9KRk1zMGJDaFY4ZVJQNncxUmNRd09IczZWMFlYdjZtZmNoYVZJeW1QdTA1b2M",
+     "source": "ICC",
+     "publishedAt": 1798008645000
     },
     {
      "title": "Australia v New Zealand, third Test: match preview",
@@ -1974,12 +1980,6 @@
      "publishedAt": 1797911768000
     },
     {
-     "title": "Minu Chithambaram Makes History As Kerala Cricket Association's First Woman CEO",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV0dLY0RqWTdWRVdEM1JUT0x4M3ZZY1c2Z0pRUlhuYnFzYUpaWXNrSF94OEJBMVhGRFBDQTVvN280N1JaTkYtZkt1c1R1NTd0alJHRWNqVHJUdDEzWE0yQ1FrSEpaaU5pcWV1Y2FFMEFyYkY2M3JpZXUxRFlXX3NHUXZZUXNfVElDenpjajBhV2NNWXJUd1VjeTlKbHlTY2g5dm5TeENUeXR3UEo3bnNIVmtfbW5DSWFzWkczVFV4ZU9oUHZCaWNoSGYtNlBBZ9IB0AFBVV95cUxNTjZRVmJNYVBpZV9UbkdrMjh3a0ZJb2tBMGg0enVFUnhRM2lBOTVQQ0ZGWnBlX1hjN0Ytc05kT2pnMDJENHZ0ZWMtNXJjWnNMT3FobnRHTWJjUjFyWjdKa3pCcTFpVk5GamVxY25CdTZMNlNIOC10NHduQWwwZE1PUEFEYnlHOVllQk5wZEJNOFJkdXd2RUh4bHg4dGxEMXhQRVNTenBmLWU1YmkwOXZ5TWw3bUpyM0FWMl9qTHM4SUhsLXFKZ190Y2NNQWZNWFk4",
-     "source": "Rediff.com",
-     "publishedAt": 1797879063000
-    },
-    {
      "title": "KSCA Cricket Ground, Alur details, matches, stats",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUNLZlFiRjBXNjBESHhEdTFtaUk4alJyMDlXcVVKVUt5cTBzeFBXOTdmTU9uS1VLRlZhWllST2k4ak1aci14SmJUYTlSMkpkbDJVUXNuNVBEa3h1R1NtSV9fS05Cb25RXzdBeW14VXpEaF9fdUhGQ1gzcDhoYVpmTlJKWjM5azlkZGFhU1ZzUDNuRW5FaGNqV1FVTmdQMkJPX1lOMDdRakxLb3ZD",
      "source": "Cricbuzz",
@@ -2028,6 +2028,12 @@
      "publishedAt": 1797849467000
     },
     {
+     "title": "Nepal, Canada sign off CWC Qualifier Play-off with big wins",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3AwTUFEUW1zNHVHQzNRa2djZjQtNUpadmZaaEpQNWs1ajRpeXp0Q0RMN0Q3OG1QdVphal84UVRMd21TLTBtM0FnaWdNTV90UXV3UWttYVRmVXM2SG9BUm9COVI5WUhsZWN6UHZFTElkSE5paUVIWTdVZGdwa3hzUGQ3TC1YdmxYVTJqYlEzUXlRNmdiUGc",
+     "source": "ICC",
+     "publishedAt": 1797847972000
+    },
+    {
      "title": "Fit-again Nahid Rana cleared for return to competitive cricket",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTJkOWhOREIyVHpub0Rsc3RNcnpwMUpndnpkVHQtUGUzMEI3SHgyTkpubWNVbzAzTU5Eak1IZFMwekhBS1BzZlpzWmpNa2ZxYXhTX1pqejB1SkZVUzhpbzF6ZEtJWmpXcWZjSHlhM3dYdElXVlcycFdMTk1LVV93T3dRTlluOEp4Q3pHY2pwQlp6NlhadTkteTVucDQtQ3N4VXVWUzcteDFOcTlvSnZhYzZvQmkyLVQxb1NB",
      "source": "Cricbuzz",
@@ -2038,12 +2044,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c",
      "source": "Al Jazeera",
      "publishedAt": 1797777452000
-    },
-    {
-     "title": "Women’s Cricket: India lift U-19 T20 Asia Cup, defeating Sri Lanka by 65 runs in final",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzdXRUhrTEhBdzY1MWMtdGdJem5QYTZMTUtXREsyOFZybkZfMUJFQnhqYi1IcThwVVkwVE9kNHdKVUVZeXFXREhFcFJMVzgxUkRpVklhQWhsdVBPWWY2dWlHNU1JMDhQWW4wdmxuU0JDc3FZNUhTWjc5QUo3bWFrOGFzWkJHWnVvcjg5VWw4cXJsWXVGd1V1elN0RmlTdk9pU2FLZDhteC0yVU51aFJxSGItUnBrNnBtZkF1UGx3",
-     "source": "News On AIR",
-     "publishedAt": 1797768752000
     },
     {
      "title": "UAE, Namibia seal CWC27 Qualifier spots; Jersey edge Italy",
@@ -2080,6 +2080,12 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjBKTW9IU3pLNzIwTEU1RFhVUTJYa21TSl94MlhFYzJSUHViR2pqcVhyemJWQWZxZVBDX0hnQXpFSjNGUjdfUllMeVFyd0Jucm9lQXU5bXVsRlNtckZtUEJtUWxKd182U0UtcUVTX1A4N1l0LUhUSTljWW5HLWJzempQUnl3RFMwbTRWZHJWOG9YNzZORllIc2tpeFp0RDRIRVdMeFNyX0F5RFRaSnJtV3ZKdHFub2RDeE1KQg",
      "source": "Reuters",
      "publishedAt": 1797748500000
+    },
+    {
+     "title": "Cricket Stats - Colts Cricket Club vs Kurunegala Youth Cricket Club Group A 2026 Cricket Insights | ESPN.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUFDN2M5M0Q3Ni1waGZ6UHd5SU5Gdl9SaW90OXdILUxzNHZJNFEybEFMb3FieWhVbkFCUEVDVWRVXzlCQjF6UFYya3VqT2YxSWtMRVJaRXpncWhRakNvZVZobXF3aG0wazBuaGo2T1JnNGlobWFVNlFRcEJzWG9yREtNUlZKMFc1SWxNTTJWeERWNEJUa2k1YVp6anItZHFMOG00aEhKV0VlWTNZWlh0UWpTalBQUVhUQkxFVHk4NXc",
+     "source": "ESPN",
+     "publishedAt": 1797744600000
     },
     {
      "title": "ICC Cricket World Cup Points Table",
@@ -2128,12 +2134,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVVYR2wyWWdQVzNUa0RFbG1fdFcySW5oNWZMYWZNamtlZnAwRlI1LWFCS0R0c3Bhb2FLZnZiRTRULTFYWndSN1EzcWlFWkp4M3Jka3A0cGsxQWFOcXE1WXNoMW1XUjhWMF9MX1lud0p6OGlCSnNpSThrT3dqSk9LRmRsdFJ4VXJ0NEpSbTQ1V3A4c3owdGkzU3dKYW96bnc0V29IZnhTZ0pRMTkyWjhTNlZPWnBoRDgtSWpmeHpRWGg",
      "source": "BCCI",
      "publishedAt": 1797671242000
-    },
-    {
-     "title": "Men’s Cricket: India to face Sri Lanka in decider ODI at Ahmedabad",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2ZxTUx5ZUExZjViQXR1UTZpNm9rNF9lejE3c2FQZjJZd2pjdW5KYThYMlZOdmlhNFdwVm5EcDk1alpCdDVmZk1qekd0VURlWTBMZmVGdXZUaVdGLWV3TlpmLWluR2dFUnJkMC1jeWk1aWdNU2RfTXhwQTNXZXBoOTJxNmZ3cFNlZXl3UTRScnFHR2Vr",
-     "source": "News On AIR",
-     "publishedAt": 1797649577000
     },
     {
      "title": "Middlesex cricket: Club and former CEO Andrew Cornish guilty of conduct breaches against female staff",
