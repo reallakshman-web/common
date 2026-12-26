@@ -1,0 +1,1 @@
+import{a as r}from"./vendor-react-CFl97r0i.js";import{b3 as s,b4 as i}from"./index-BqJENCrk.js";function n(e,o){const t=JSON.stringify(s(o));r.useEffect(()=>i.register(e,JSON.parse(t)),[e,t])}export{n as u};

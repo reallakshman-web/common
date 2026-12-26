@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta name="nw-app-build" content="assets/index-BqJENCrk.js">
+
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./app-icon.svg" />
+  <link rel="apple-touch-icon" href="./app-icon-180.png" />
+  <meta name="apple-mobile-web-app-title" content="Jannal" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>Jannal · News &amp; Weather</title>
+  <script type="module" crossorigin src="./assets/index-BqJENCrk.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/vendor-react-CFl97r0i.js">
+  <link rel="modulepreload" crossorigin href="./assets/vendor-ui-CnGRlD8n.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DUSLmVPi.css">
+</head>
+
+<body>
+  <div id="root">
+    <div style="
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #0A0D11;
+      color: #FFFFFF;
+      font-family: system-ui, -apple-system, sans-serif;">
+      <img src="./app-icon.svg" alt="" width="88" height="88" />
+      <h1 style="color: #F2A71B; margin: 14px 0 10px;">Jannal</h1>
+      <p style="color: #9CA5B0;">Initializing application...</p>
+      <div style="margin-top: 20px; font-size: 0.8rem; color: #555;">v1.0.1</div>
+    </div>
+  </div>
+  <script>
+    // --- Error Handlers (Minimal Bootstrap) ---
+    // Note: Full debug logging is now handled by the DebugConsole React component.
+    // These listeners ensure we still catch critical startup failures before React mounts.
+
+    // Global Error Handler for Synchronous Errors
+    window.onerror = function() {
+      console.error('Application startup error.');
+      // Fallback display if console is hidden or broken
+      const root = document.getElementById('root');
+      if (root && root.innerText.includes("Initializing")) {
+         const notice = document.createElement("div");
+         notice.style.cssText = "color:red; padding:10px;";
+         notice.textContent = "The application could not initialize. Please reload.";
+         root.appendChild(notice);
+      }
+    };
+
+    // Global Error Handler for Unhandled Promise Rejections (Async)
+    window.addEventListener('unhandledrejection', function() {
+      console.error('Application request failed.');
+    });
+
+    // Capture Resource Loading Errors
+    window.addEventListener('error', function(event) {
+      if (event.target && (event.target.tagName === 'SCRIPT' || event.target.tagName === 'LINK')) {
+        console.error('Application asset could not load.');
+      }
+    }, true);
+  </script>
+</body>
+
+</html>
