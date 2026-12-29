@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798587987549,
+ "updatedAt": 1798588509520,
  "topics": [
   {
    "search": "Tamil Nadu OR தமிழ்நாடு",
@@ -729,8 +729,14 @@
   },
   {
    "search": "Muscat OR مسقط",
-   "checkedAt": 1798583443969,
+   "checkedAt": 1798588504624,
    "reports": [
+    {
+     "title": "Football Australia opens door to Ange Postecoglou’s Socceroos return",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEl5U1hPODhfUi1pR3laZUpCUzRtMzdsOTRpa1hTSUhBSFYwQzhpdi1NRjAyWE9IWkZlLTEtWm9NOURyLVhzdHd6VHVRaENyNGNIVTNyNFJBLUxpX3pocVZCYnBORnMwV0VKOFEyQjdWcUIwdWhYNDBvVG1rSXNQblNkYm5vT1Yxd0lnUnYzQ2tXaXlZVk13cWdNcXAyWHR3TFZkQS1jYkhkSVlsMWtCRQ",
+     "source": "Neos Kosmos",
+     "publishedAt": 1798587503000
+    },
     {
      "title": "Hala Muscat 2027 (Muscat Nights): Dates, Venues and Hotels",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wOXVsMjZ1NE9hUDRSVDgwTmtNQnIxXzVQbzE5ZDhwSUdjQVdURWRkSWdGZ3QxUkpKU1lhcmt5MkV0X3JwU1JwR0xn",
@@ -774,12 +780,6 @@
      "publishedAt": 1798567389000
     },
     {
-     "title": "Muscat Club U19",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FWThzUU5GY0pRSTBzM3hGNWI4SlR2dmNlTVpaakJjNi1QNVFpd3dRdEFSVmMtR1MyMHZVMlFSQTZFNm85clVTSUZFMDdMM0Fyd2k5UVg1aDhLem15V21LaEE5VjRTQmp5TlpoTFA2TnlyWmhtaVJ3alFvTnZWMzA",
-     "source": "Transfermarkt",
-     "publishedAt": 1798564940000
-    },
-    {
      "title": "India: Seven Naga men shot dead in Manipur",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0ptaDlTQTcwZ3J3Zm5jeDRJTFZtY280eGhtWnd6M2V5b3hZWFNISGhVZlZHUUlqSzN2MWxKcTdYOUpCNk1rU0daajRxQWRiTkUtVDFOdXN1WDVKRkdPNVpQd3FVTDI4NDBHWUhDenhRbk9PX0xFclR3NHI5MHhFTFRGNTRxWWE4",
      "source": "Muscat Daily",
@@ -792,6 +792,12 @@
      "publishedAt": 1798564280000
     },
     {
+     "title": "Three renewable energy projects with 327MW capacity inaugurated",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0d1VzYtWEpTc3psOWJhZ3ByVHZRTFZPR1cxck5VSUxfTEZuOWliRkNONnBNYW9qRVc0UVZrRTNWOGNxZFlpWmFTX2hHMEVVcGRjWmRLUUpVcUE0MDRqcW95OXdkQS05VGhpeVQyUlpLTFhvdEdWSk9hejdpQkVxbEJNeTdMenpTTnB6azhDdTFRR1dXX2c0Q0d2dldZVzA5dEstd1NR",
+     "source": "Muscat Daily",
+     "publishedAt": 1798562966000
+    },
+    {
      "title": "Muscat, Tatarstan explore smart city and investment cooperation",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTW4tOUgwWEhOMWNOSXJZYnZXRGFJNmtNQ1pVM1NCMm1mZklZUlV3VU5TYU9FVWk4eU1UUHpzSkcydnhXcEpERV9zSldhcXVkMk1OSUdjanh4ZDlyRHJOQ21Kc0J1M1JVNUthZk5lbWRYRnU5Zng4cXNLY2pOQXVnNzRxa19Pdmhsc2VTaXpiYTI5eW5zT2o1NjFHeTZVTGlWb0VYMg",
      "source": "Muscat Daily",
@@ -802,6 +808,12 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlpETnBNMUpSS2FwM3dFbUVZZm0zQXFfTjNWLWt0YUlKN0k3VkxQRE5NYXZ0dVV1UzNOMG9qSVdhaHhoazZIMjA2MnhVTjVmeV9FaVlaTUtzMFdpYksyb1FlNFVJVHpQMWlxTG5LbDJOMWRyWnJtMkRud1NpTDZBbHN4aFdnUlFIckVQT2tuYVB2cGVfQXpQLWUwa9IBWkFVX3lxTE92dTZlcFFqUWYybmQ3aDBEMlkzYk1qWGpXa3JqaVRXTkpEWUZhaU1aOV9rWWdScDdLUGFYaDhCX2R3U0xqMDFuUW13d1MzQ3dUN2hQaDNXRU1yZw",
      "source": "Oman Observer",
      "publishedAt": 1798557913000
+    },
+    {
+     "title": "MSX index ends lower",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BblpWU1VXZEw3MXZxT012X2hWeW4tc1dLcVd2WmlhYURzNG1Vcm1NM3J5ZGVfemFIdS1TaDJDYkxJYkppbjdUVUVYNklrY0FoWXJXSEpYVnJOQXlueExDWUxwOHlma1lVT0puQTl4aw",
+     "source": "Times of Oman",
+     "publishedAt": 1798557240000
     },
     {
      "title": "Al Khuwair service road switches to one-way traffic",
@@ -840,12 +852,6 @@
      "publishedAt": 1798552413000
     },
     {
-     "title": "Labs of “Muscat Innovation & Development Forum” Seek Ways to Convert Initiatives into Projects",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYTkZ2bU90UEFBNHlDRERUUV9qZmJEM25zTFJmUEpGbnJPQzdGWkZuc3pkeURXcjY5QlRmS0EzOHVrZlpKelREN0llRjJpVllqemRrenRGY2YwU3BlUjkxSFczVEM",
-     "source": "وكالة الأنباء العمانية (العمانية)",
-     "publishedAt": 1798550745000
-    },
-    {
      "title": "Muscat Stock Exchange index drops 0.45%",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GNGRFaFRRVWpYRW51NmlGb1pOcUZ3NFdhX21xaGlodUR3T0Q4TmptRE1vTlBmUDh2eGhXbzNPaTV2X19ndEk4ekRxa0drN00",
      "source": "وكالة سبأ",
@@ -876,12 +882,6 @@
      "publishedAt": 1798547765000
     },
     {
-     "title": "Muscat, Salalah Airports Receive 9 Global Customer Experience Awards",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmOFZKekZTYkZUV0VXR3hBVVdoZWJMYldyVUpObTVIeWRtVFRxUFUzWmtOejljLWlsRW5NaEkwMVFIMXI5Z1pzOWN6aHoyQVB6RTVPY3ppMFQwTzl6",
-     "source": "وكالة الأنباء العمانية (العمانية)",
-     "publishedAt": 1798545946000
-    },
-    {
      "title": "Forum on Using Artificial Intelligence in Diplomatic Work Commences",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ranJtd28xVlY1aFZyWWlGZlA3X0FWSHhEaTBUVUVzQW5NWG5RYTVXaFJBdnFic0FfZUJZZEphZW9wdmZLYUFjQS1Femc3Ym5lR2h2NS1rSVVGNDhM",
      "source": "وكالة الأنباء العمانية (العمانية)",
@@ -894,6 +894,12 @@
      "publishedAt": 1798544925000
     },
     {
+     "title": "MSX Drops 10 Points",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XTmpsVE1lNTZaSExDeTZJUTFJSndNekxBazlhZkVJQ0R1ZEVNbmlwTmllVnRhdTVOS084Z1RUYVFuWVh3Q2hBRy01YVQ1WGphMXJ1R25aUFpBcDgybkc1VWln",
+     "source": "وكالة الأنباء العمانية (العمانية)",
+     "publishedAt": 1798542277000
+    },
+    {
      "title": "Scattered rain forecast across northern Oman",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMlRPMjZNaTBwTFNVcVg5b0NqZXlXS3VyYXZta2YzQmpNcm54WUwzcmpuZEJCVmo3OTg2bGU4RW1Cd25vX3MwY05WeVRldTB3ZXF4ZnRGMGhOZ3J5bVdBa2hWcGcwRnFFY1ZoaXJ2UmpEQ0FSVlJmOWduTy1vanFxNU9jc2dVeFk2cFhaYXo3VlAybFA3dnRjWFdDNjVlVDJ3R1Jz0gFaQVVfeXFMUGNoY0pWY0xibUE5UnJ2cDZuMEs4Sk8zb3BnZklBaURWYW5aUmhsWUNFY3ZtZnh1UWs2dTlzLVk3YmxpRTdEWnctcEEzaUN0WVp6Z2puamhJWnNB",
      "source": "Oman Observer",
@@ -904,6 +910,12 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWi11dTd0c1VoQ1YtTGVDbmVUNzRYUkhWa3pVUjkxbEg4MmE4MTgyR2w4amRZbFk3c0R4NWJHV3BkNzRkbkt0YWRZanEyODdHaDNoSXNOTnM1SlFyS2pFdC1NeFJHT183Vy1DSDd2WTM4Z2VIbS1FQy02TDBDVFdpcWJuV2oyYkctdWNUZjdHRkNOb3NC",
      "source": "Politics Today",
      "publishedAt": 1798531560000
+    },
+    {
+     "title": "First Omani Film Festival opens with 40 local films",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmdaeUxVUUVMVEE3V01BTEttRXoyTFZiMU9jN3JPQU5POTl5eTlHejQ2UkJZbHkyWk9jaUJ3VllZd2loQXRvbFh0TXFvOU1aRlAya0RQR1U3VVoxMkQ0Mmx5OTlwR0trUnVQTWc2NlN6VjRtbTNRb1VqcXpLWXpYa0p5X0MwRzVfVDZnZldKeDdjbVFNQ3c",
+     "source": "Muscat Daily",
+     "publishedAt": 1798530702000
     },
     {
      "title": "Muscat Group Confirms Receipt of 600,184,000 Yen From ANSHIN on Dec. 29, 2026",
@@ -948,6 +960,12 @@
      "publishedAt": 1798518720000
     },
     {
+     "title": "Pakistani community in Oman marks 150th birth anniversary of Muhammad Ali Jinnah - The Arabian Stories News",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DLVpXQmljQ0w2SHZ3ZEhkSV92NkJFTWFNYjR4emhHWk13RUNjVjg3bHFrWngxWlR1ODN3",
+     "source": "Howl.Link",
+     "publishedAt": 1798515326000
+    },
+    {
      "title": "Australia weighs short-term deal to land Shanghai Port's coach in 2028",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlRUZ2VlaHZJZDNhSGhEZGNCYmtUTGlRNGhuYmFqWldJd2Q1Z0d1N3hpQXZqMXVWbWJvODRIRlNQSTlqVEVycmN3UjM5SEVWSFVJYmJmaTYtcXlHYjFWTTNvenM1bVRNR1JNVlJrbGplQ3ZEdmkwTEExUVNpWExLbHRaYVdfX3I1WDhseWRjN3B3dDJyRUhZbDdheU16NmY5SFdDbHMtaDYxMGtJUThjN1oyNXIwQmd4Y0lOUWdNLWh1MVB6a1JDMDd3Yw",
      "source": "Flashscore.com",
@@ -990,10 +1008,10 @@
      "publishedAt": 1798503683000
     },
     {
-     "title": "Spouse of Singaporean President Visits Al Mirani Fort",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UZGhZNHI2QmJycXZiTEpJN2hDQjJfMmJiUjh5QVBXa3M5bzVjNzczY3Ezb0JZaTRSN3d5NjFGMFVIVVVpbURfUTV0YkdUNDlQUkhmWXR2SFhPTk9HTUczZXZYOA",
+     "title": "Duqm Port’s “Laboratory on Enhancing Operational Efficiency” Generates 22 Initiatives",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yX3YwbmRxcDJteW5CWXdBWE1IdC0tNnJiVmpBYWJFWUk0Sl9uRGVod1ladVV2cmtpT25PalNWLW0tSXpJaEtxS3VOUkhwc0t6bloxM0VIZ0J4QU5teHdRSWE3NWM",
      "source": "وكالة الأنباء العمانية (العمانية)",
-     "publishedAt": 1798503384000
+     "publishedAt": 1798502688000
     },
     {
      "title": "MSX Gains 14 Points",
@@ -1074,10 +1092,22 @@
      "publishedAt": 1798475400000
     },
     {
+     "title": "Labs of “Muscat Innovation & Development Forum” Seek Ways to Convert Initiatives into Projects",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OOFdneTM5U0tRSEcxVGp6OUpNYmx2TXdLQ2ZKOHdobkRra25BS1hTSWxBc2M0SmhQUktlLWZHSFQ4M01kOFcyVi0zcEpxS1RQN3RVRUsyVTVlN29aMlhGMGswd3hNQQ",
+     "source": "وكالة الأنباء العمانية (العمانية)",
+     "publishedAt": 1798470921000
+    },
+    {
      "title": "This New Electric Adventure SUV Just Took Over Muscat",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTMtVVFkNTIyTFRqb09VSW0yZmh5bjJyYVhwQmlQMW91MWpueUtWVUxOY3FfOGxkUTBBLUtSajBMajBWSnNKVWRGNmVaZHJKazlEcVdLRWswbGZkbkNESHdpbGFtQnVyMmxKWTQ1WTRDUERKR2h4SXNyV1BuZUNHQnFicl9iMzRL",
      "source": "lovin.co",
      "publishedAt": 1798470446000
+    },
+    {
+     "title": "At HM’s Behest, HH Sayyid Bilarab Patronises Muscat Downtown Launch",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UWDNnLTFucEZObUxiVS1HNkxvRTFkUGJRRDY3b0MtMnFodGRBcXZGTldLdS1oaWhBY21SVjYtQWlOczVtQXExTjNsU2dMTzRWeWx6N3plZ3kzenB5elo0U1VLVQ",
+     "source": "وكالة الأنباء العمانية (العمانية)",
+     "publishedAt": 1798465944000
     },
     {
      "title": "Muscat Stock Exchange Closes Lower",
@@ -1126,18 +1156,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVjlLcURHOF9iVUE1WTdFZmVwOXpMVmw3RTlzcjl1Vi1CQXYyclU2ajVtSTVrZG4tbGEzaExZaFBnRnF2MUNXbFZpTFpLcGtlMl9LWHZFcXM1dE5GNktBbGtaeGVpUm05T09BSlhpcm5pOVdpbm56Z2hDcTcxSERVb2VGT2dJWGx6SUFhaXNFRmtvYkNUQmZsYzduSUMyYnlxWFR2Nmc2WE54UQ",
      "source": "Muscat Daily",
      "publishedAt": 1798446403000
-    },
-    {
-     "title": "Muscat, Ange and life after Popovic: Everything Football Australia said about the Socceroos’ future",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3J4bGcwRVNtM0xTWVlmOC1xNEQ4aFo3bXZheXgzR1NfU1I3ZlMySTFHUElCQVJ5Yy1xQ01aLThrSGFJWGhUQVJmV0dyVWNMT1dwZnBZNnptdHpMRDVhUmJfTHNFUFhGRW96WVhzdlNrY3pMNUJMcklVSW5qejlkRzRRVUlZLVhMdVA5VTgyQWk5dGZMVkZv",
-     "source": "football360.com.au",
-     "publishedAt": 1798431517000
-    },
-    {
-     "title": "A frontrunner, a complication and a potential homecoming: Who replaces Popovic?",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1pFOWc4Z19nbV9pQ1U0NVk0QzJOMmtKTzNjUkpFS2pmOUNmZHhGVGdmQTVSNzBXSGhWOWdiU1pjMmg5a3ZsenF6OWF6WjVmZXV0ZlBLQVU2OGh5dnRZWFpLZzE2OG4zMzVxcDVJdHk1U3JzOURxUjFwcE5rczIzVzU5YldjOFQxS2xPck5B",
-     "source": "football360.com.au",
-     "publishedAt": 1798418841000
     },
     {
      "title": "‘Hindsight’s a beautiful thing’: Popovic’s Socceroos exit leaves Football Australia at the altar",
@@ -1344,16 +1362,16 @@
      "publishedAt": 1798134361000
     },
     {
-     "title": "Fahud (FAU) to Muscat (MCT) August 2027 Flight Schedule",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqbmhHRTJwNmxQZEpNN3l0SXVLRHotbDlrMGFWT2JTTlRiVjZYNFNkcHJETGYxT0xnYTdJbHFSUWsyVF8xOTNQSHhYNHZYMm5STnVlU0ZCZzBMWWYwRkZlLWlZWEw2ZzZKTzh4SUVKckdqVkpNRHc",
-     "source": "FlyTeam",
-     "publishedAt": 1798134358000
-    },
-    {
      "title": "Fahud (FAU) to Muscat (MCT) July 2027 Flight Schedule",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dEUyUmQ0TTg3em42SlhBMTRZdURVTlZ3dmZDaDhMOWhSR19yanlZZDdmcEN1WUJneWVITVp5eTAyUlpVM2dreFZPV2syVEtsT0FWN2JaZFJZMzBnVFNFVVRlN0syQlJ3SjJQNnZDQk9vMktya0E",
      "source": "FlyTeam",
      "publishedAt": 1798133362000
+    },
+    {
+     "title": "Fahud (FAU) to Muscat (MCT) September 2027 Flight Schedule",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGdkNVX0h1MFB4TmlFRnFxZW0xalhxYmRXcUlwV3NoYXUxc2JsTTlkWnhsTXFSMy1DZGtlc2t5cXZ5SkhDNG13VDFPV0ZkdFczYTNMQzdHd2draWpBRGt1RERrTW9qVVR6ZHBZeE93Nl9MNXNIdkE",
+     "source": "FlyTeam",
+     "publishedAt": 1798133278000
     },
     {
      "title": "15 coaches attend WABC Level 2 course in Muscat",
@@ -2163,8 +2181,50 @@
   },
   {
    "search": "Technology",
-   "checkedAt": 1798583453601,
+   "checkedAt": 1798588509519,
    "reports": [
+    {
+     "title": "Form 144 MICRON TECHNOLOGY INC For: 29 December By Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2NGQzM4ZFJUZ1BNNzNsamtVMEVGeDA0d2F6V3dZQmlWdTlBcDU0Mk55R2NLMjJvX0hRTU14Z29hRTJVb214YjF2VFowZDZST0dVb3RUaDNkX0pwbGw2MnZ6RUphbm5raWIzRS1DV3RUdDdsZHV0VUVjOU9SaktSY3NMUzZQbmtXb2lfWGoteXpXODRrYldRTmV6MFE1dFFiQzRxNzREVFRJSnM",
+     "source": "Investing.com India",
+     "publishedAt": 1798585818000
+    },
+    {
+     "title": "Middle powers face licensing uncertainty over China’s next-generation open AI models",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE9kS3JwOTIzUUZvMnRrT0VOMGxNdjJ4X3dLeGtxN25RaV9feFlrdGFKS2dGcVlxWkkwQ1VyY3hPMjhTUE5MV2ZGeUVGZnp3elZjVkpqc2haSjJCR3FVcDFwMXVlQUFrc2g2TnJWNHRwMGxkaWdndnZPV0Q5TUREYWdpaTMyZmEwT3JzNXBFbjZlN0xrVVlDVFN2X0dPRXFmNF9UWVdyOTRXSnhDZHNFcTRVRnk0cFVaZUdkLTBR",
+     "source": "East Asia Forum",
+     "publishedAt": 1798585200000
+    },
+    {
+     "title": "Technology Stocks Lose Ground -- Technology Roundup",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnM5MHFNTGdQRHhUZm5uUjZscWx2eXB1MmpxX2FCWHRZS1drZTd1WmNkREoyXzJWUm9rODlRRzE0bjQ5LWM4T0xSelU5MnlNaFR3X3UtX3lSRDkzZ2JJMXE4bzZNMWpWcVZxYkFwRFc3cm13dnJDenpQbXBlS0ZKU3haa0xzUDJHRTQ1c3NjdTdrSURTc0ZNM21fTzlwS1ltdU80",
+     "source": "marketscreener.com",
+     "publishedAt": 1798584136000
+    },
+    {
+     "title": "Cellebrite DI Ltd. Announces $25 million Write-Down of Licensed Technology",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWhqdXBIMC0zZnF1R0FRVU5mNW9samtZbkhWUEU1NVV0UHVubWFrVjJLbjZVaHFVQmVpeVFyX3kwZ2hfWjFfaTJKSlVZcndYX3pwOWZGYkx1eTN1aHVCMzJ5T0JZdnhlVDRrWVNKcVd2NXYxeGgtZU9ZaG1WUXEyX3NBSFkwVGtxanpvb0JVdnphcWZJbzJia0NVdHpkVHpjeU1n",
+     "source": "Nasdaq",
+     "publishedAt": 1798584000000
+    },
+    {
+     "title": "Parks Associates Names 2026 Top Leaders in Technology",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUdWVUhObENIOFItRW14S0NJYUxJLThWd3NfMlBaSlMtb3laSlpLeWhuWWpfUWhkbk5SNGdZNk9PQXh2UFR6dzRhZUVlOHlwNDhXZURsRmNzU29oLVFfbmVxWllEalBpVm1VeEFna2dETl96NGc3RXp3MURnQjlveEsydERLM3N0ZjU5eHFQMEdseXdPd1FnbjdMZ1NoMHVlZmpwTmhSMk5DSVQxYnZaXzlKSm9sSUpQMlk3RVdncmxSejVHa1cyMDBMaDZzVGp2RW9yUWJQMm1wekl2MUtXUVBialJfbm9ZNWc",
+     "source": "Security Info Watch",
+     "publishedAt": 1798583398000
+    },
+    {
+     "title": "First Breach names Austin Colby and Samuel Brown to technology leadership roles",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbXRZazRvc192RTdoMkkzcFZwMzBGMXhERWJ5QllYZzNWSDNzSGFTVDRKc0NTV0JLVDhIcUc3WTdYSDVNNTlIY3lQVlVybGJLb2poNjAyVERZSTQwY05Wb3RaS1J2YW9sNF9fQkZWQTc3c09pTWNBQTMyeklfeDdoejRsV3ZHeDRiMmJvUkxidXJGOFlLdW9fQVF6YmxMalluM0FjempOR3dfU3JXZEJudFVYcTZRRDNXWkVpQ1JfNTZFQ3kxN19BQ3EyNDdyU2F6OW5ZSFp4elY",
+     "source": "TradingView",
+     "publishedAt": 1798583309000
+    },
+    {
+     "title": "Second Cosin CSP plant at Jixi Base connects to the 1.4 GW Lugu transmission line",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHRkLThTRFRfOUQ2OHBPelNXdUVLU3RVWFU0MERkYlp4NlVnc0dLZmhXR0ZmdWRCNloxQ2NzNk1zWEMzLXBPRlFJNXdyWXBGNG9ndXFTSmZRdTd1WU5FdUJkYWZ6amsxVDU4MFlsRFhZQm9nYURTcTJheTQ5dDlkZGh3eS1MWVp5RDB5MHVUeEluZkxOYlVtWG50T0Y2RXpuY1JTRDU3VHZIWUMxb2c",
+     "source": "SolarPACES",
+     "publishedAt": 1798583069000
+    },
     {
      "title": "How affordable technology can help protect aging parents who live alone",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTnB1TFNBVzg0MXFINF9XbGVsTTd6bExBOUx6a0NwYVRYYmpNVGFFQXZYX3ZIbWFUTF9RbW15MzJRVHN2aF9UX0xDX1BwN1BJVThOSFJ1bUs3UEs5c3VuNlVpdHN3LXVCLUpHMEROOGhfTzcwYXNwbkFJZWxWVDlvVjhxRWhxNnlOTTFua2FOUHFXMjZOcGFOQmxveDZ1WTU1ZmZLd0JlOVdYclhGa1p2ZGhXcThhOEV0V1JnQTNqbS1WVy1wTzh4amh3cm1aY1JQMjlJSDN1azNBdk1T",
@@ -2184,10 +2244,10 @@
      "publishedAt": 1798581600000
     },
     {
-     "title": "Google is the latest victim of a cyberattack",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ",
-     "source": "The Washington Post",
-     "publishedAt": 1798581074000
+     "title": "Amkor Technology (AMKR) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDFXYnZpbmQ1Qk8zN3oyR3NqNFpYeUtQeXdOdTc4Mmd5NDV4LWR5WFFmX09VOEM1T1I1ZGVLVmVQbkszY2o4aDFUc28waVN3VzFIdHNXa2xZNUlMUnNzZVBkMjVPa2dKampJWnljZHM0dFZRTm9RM3F6RG1vMmlobFZBN1VCS21mUzU5UGNYNk51d0ZaNFdzVEoxNEs",
+     "source": "Yahoo Finance",
+     "publishedAt": 1798581003000
     },
     {
      "title": "Form 4 Mind Technology Inc: Peter H. Blum (Director) For: 28 December",
@@ -2202,10 +2262,10 @@
      "publishedAt": 1798580567000
     },
     {
-     "title": "Mind Technology director Peter Blum buys $76,000 in common stock By Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPak5CN1JZT3JyZ0R2SU92U3g5VXdSaGY0eWtBckVPVDRyV0dZTHJpek5EZ1JZRGJZaGJlU2VFbnMyMlpzQkYxRFBNUW02RldYZEhrSmc3OGJRV2tjRlBtcFowMkRMTXpiMktYdzF2WVZpMktMRU4xXzl1dEJlelRvb2FIbmVueGVZSlFyYkc1d2dYSDdUQXJsLXZyUEhjVGVHdVBUWWRjY3Q1SVNoOHl5UmFTcDA3M2ZqU1pEdThEd0k",
-     "source": "Investing.com India",
-     "publishedAt": 1798580335000
+     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj",
+     "source": "The New York Times",
+     "publishedAt": 1798579886000
     },
     {
      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -2228,7 +2288,7 @@
     {
      "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU",
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "publishedAt": 1798579132000
     },
     {
@@ -2236,6 +2296,18 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWi1pMG85ZXRwbWF2c0s2SkE0ZVBLSjFzOW5qNWJXQ1lPTkV1ZlFUX0VkYkNDZG0yVll0ZnBiM0dhOEdTeVByUDlDV1RYT0tmdHdiX25NeHRLSlc2M0czRTZ6UkpacWVyTjNESWVJSkUtMVk2SXNIbDE5QS04QmtOdg",
      "source": "Istituto Figlie di Maria Ausiliatrice",
      "publishedAt": 1798579062000
+    },
+    {
+     "title": "‘When technology brings a superpower to its knees’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yQ05RcWpHNTNhRm5URWxYWHdkcnQ2WjRxb0JXM0ZlQS1PMnVpencySmU2VWRkTEFwX1U0Uk9xc09POFJIYjV3RDJRSFdxRlNHMXZ3TEVn0gFWQVVfeXFMTnJDTlFxakc1M2FGblRFbFhYd2RydDZaNHFvQlczRmVBLU8ydWl6dzJKZTZVZGRMQXBfVTRST3FzT084UkhiNXdEMlFIV3FGU0cxdndMRWc",
+     "source": "Business Recorder",
+     "publishedAt": 1798579001000
+    },
+    {
+     "title": "Luxembourg’s Grand Ducal couple to make first state visit to India; PM Modi talks to focus on trade, investment, technology",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY3ZFSDZuakJ5b3ZNNXdnSkd0VGdLUGVaT1Z2NkRKY3dFSnRodHRXUmhfY0ZEQUVyLTNaX2RnNVctSHFWbDZDeG9JWEFoRmZyTzhfb1RaeTZVQUE2VFdoNGNrNGNhdXVqeUloMkRNek5ZQ3NsV1pwSGFKV1dGalhXbF9xZUhQNkFLbUptekd1QkV3em8wOXo5b1MxSnVGdXQ4VktCTVRPaEROOUx2Z2UxUDJzOV9Zd2Y5XzhwV1dKS0Q4aC1sWUNaZEZYVldEVXVMOGlBb3lUSmtYLS1TMnVLM2NsalI3ZDZPUmR4c2JZbTMzd9IB9gFBVV95cUxObE00T21uNzFJcDdiWk4wdnpFUVdSNG9pN2pQd2thNDI5OWVTenhRcGNMTl9hZVNqQVJ0andQamZWYlhnOXZSRVNyOG5QSnR5SHAtUlJiQUxqY0h5dW12RFJJWU1fSnIzanF2OFNfMzRrWnpiX0tzUFNYSmd0eVFMN0Z1SzV6UnNUaVkzN2xLOGhXUVFEYU5DUVRIVHAtRkphc0J0UXhQdlpNQ1NJNW1fVEl2SFdvX0xXdmFqeG1sck1BX21BeDBQeTh4T0kyYmtzTWZhOG5BNVFjclZHTHY0MkpMOTBLUWt1aWRSWjJBOWVqTW40Q2c",
+     "source": "The Tribune",
+     "publishedAt": 1798578768000
     },
     {
      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
@@ -2325,7 +2397,7 @@
      "title": "2026 Year in Review: Clemson moves teaching and technology Fiercely Forward",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEJQWXdxNHU0QnRBbjd5aV9qV1FsUWdzVEVOVzBxOFFjM0VoOFJldkFvTGlwbUtDQzRWUkVPMHZ0QllQTzRUeE5ySExXSUpyZ3BHZ0dLZTk3c0hYZjNaeUJsajhBSG4xR3FIblhFMW51TjdvTHZsZnJpUTVhTk1wUmdtR1BZQjNzcDNiN3NQNzUxTjJPZHY5VGFvTHdPTlNiRXc",
      "source": "Clemson News",
-     "publishedAt": 1798570759000
+     "publishedAt": 1798570978000
     },
     {
      "title": "Engineering and technology",
@@ -2358,16 +2430,16 @@
      "publishedAt": 1798568691000
     },
     {
+     "title": "Technology One (ASX:TNE) Shares Could Be Above Fair Value As Earnings Face A High Bar",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFJCUGxOcHhFTnRwU2lVZTNkaThuc2t4UV9FYm4tMG1CaXgtOHVSc0hxVS1LR1VrUU01VGVSTTFmT3hPbEg4R0NiNTB5aHhJWlQxcTUxb2xtejhPSVRIOW14N0JyRkZCOGdXNVFPU0k2alhmbE1jRFBfQXoxZDlaemM3OEFtWW5uQjdJdXVqdm9Id2poNFhmaFJn",
+     "source": "Yahoo Finance",
+     "publishedAt": 1798567604000
+    },
+    {
      "title": "Technology's biggest advances in 2026",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUZOczJ1UUdPdUgxSXh5bXo1ZjZCSVNzVW9DRFc2OGxwaGRtSDVuVFlHYy1DN0dBdF9YYjFiNU9rSDQ5T21sVS1wS3lyODJGX2p5REFvYzlYUDBDdGNLaENQRmQ4ZlZtcnJKemdRUHRxanlFaURlOVZ5NEdacEJRcG5HQnQ4X29lc3l2NXRGY1NmRUxJTHhtUmFyRHRUTHRO0gGuAUFVX3lxTE1HNkJtaXJJNV92enhzaXh6RDFraHhwMDRBRlFhb2pkMjh4X0ZnMWlZMkJ4Zi1ZY3VHbXJNMmN4RVhfWlVqdlpxczRhSWdHLWd3X0JKa1R3QlhYVFpHUmRHLU1rNnoyZXVnaVhRZmVSUHVaYVJ6Sm1HRkxmOXdzU01MTXpCVDhGNlMxZ1BscEhfUDZoMUVoZjVGM0o5cjhZOGR2VGFlRXo3bjJiUkVHQQ",
      "source": "The New Indian Express",
      "publishedAt": 1798566396000
-    },
-    {
-     "title": "Microsoft AI Chief Predicts A Major AI Disaster In 2027, Says Only That May Force A Pause",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3RJVnpYeTJINWhXQU1acThWM3VhQjVnQjVfX0xEZFdJVVB5UEFtMUN2UWJPbHl1eXRiU3Y2ZzJVUVgxbkg4Sml4ajNGcUMxOEZlSlJncWNvWGJ0aE1ScTFHX1Jqa082Y1YtdWU0Yjg1SVZ0bkI2QU5nclVGSTloTVlxZmJtNkx0WWlWOV9oZWNOZjhHLURTekxVaVZ5bV9ITEI2UXNvMTh4N3kzTVlfRksyRzBvbXZHUE9DMG9sX09wMXlNdG9CdDZGZkNuWEox",
-     "source": "NDTV Profit",
-     "publishedAt": 1798566008000
     },
     {
      "title": "Science Minister: Iran’s war with US, Israel is a war of technology",
@@ -2382,10 +2454,10 @@
      "publishedAt": 1798565429000
     },
     {
-     "title": "2026 marks a breakthrough year for iPSC technology",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcERyNnpkcFhRbGxpNVdCZ0FJUVUyRjVFZnNPZkxZbzR0TnowR2xwS0dLMEEya0xJbHhjZUhEWHIyLWxfejRER1pMR1hBWmcwUmRPT1JCQVRUaU1JQnprWjY1ZERTbzJON0Y3UkNMQWdyTW9Lbk9IWDI5aVJxd21hODg0N19zb21TQzBsQjBUZmlVSFNvX3c",
-     "source": "BioWorld News",
-     "publishedAt": 1798564816000
+     "title": "Smileyscope VR Technology Coming to Prosser Hospital",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG55Qkt4S2daN0RRbk10amVrWGt4a3hWMUlmZHdvT19OeUdNTy0wcTNkN3pEN185UHpMd2xwWFRDX2czUDBqUGp1eHYyWWdQS1hMNDBHQzVPRjVBOHBZS1pWZzFYc21SQ3lkNG5fTXVJa19kVHo1MEMxa19vM0ZycTVmS19ncE14cGpIVjJteWV2dkh5d2tRaEs5QzhjOFFGdzlfLWxTTV9FQVZNT2xtWnlvWGc3SDVtODhTdjd3TloyODhmTUhJem9Rc3k",
+     "source": "TriYakNews.com",
+     "publishedAt": 1798564381000
     },
     {
      "title": "Drone warfare in the 21st century",
@@ -2424,15 +2496,15 @@
      "publishedAt": 1798561180000
     },
     {
-     "title": "Telecom needs bigger technology companies, not bigger Telcos",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2hBN1dNNFRoRWpHQXRHVXcwaktwd3hJak82M1RLdmY2dVFQb2lfNWYzTFdfaUsybGl0ZFF4aHp1UW1rVWVGcTRzZEItY2VRdFlQVEc5NDQtTXF0RXAxWjY4MW43ZEJZSm8wcFJSLU56YlhyLWVodExLRkdMMFMxMVd5ekVrS2s",
-     "source": "Sebastian Barros Newsletter",
-     "publishedAt": 1798560372000
-    },
-    {
      "title": "Taiwan Tech Arena introduces CES delegation",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BMXFDdHd6Y25BTEJqNTJjMTJrMlZWbmFVQ2oyZVh0VlZrSGd1WWFCMVZhUWpJSGc4WmsybHdQQlBKNXBuVi1pXzBVcF9MMFBHeVMwQ2dKWUJRVXBEQnZOSllxWFlhTTA0TzYzWXdIamU2UXRyQ2c",
      "source": "Taipei Times",
+     "publishedAt": 1798560000000
+    },
+    {
+     "title": "2026 marks a breakthrough year for iPSC technology",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcERyNnpkcFhRbGxpNVdCZ0FJUVUyRjVFZnNPZkxZbzR0TnowR2xwS0dLMEEya0xJbHhjZUhEWHIyLWxfejRER1pMR1hBWmcwUmRPT1JCQVRUaU1JQnprWjY1ZERTbzJON0Y3UkNMQWdyTW9Lbk9IWDI5aVJxd21hODg0N19zb21TQzBsQjBUZmlVSFNvX3c",
+     "source": "BioWorld News",
      "publishedAt": 1798560000000
     },
     {
@@ -2440,18 +2512,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHItM09LZmYyMEQ2dGdSZ0syNGhMRDFCZ3FaZkVuZ0s4ZkhSdHZ5RkhvcFlpcnJMVERLYjd4VmI0RlRaUzNDSDZ1LXhNV2NhSmRxUUxXbzNULUVZZzk2SC1BVlFESXdtNXZBaVdrVnAtM1VWYUJGenotSE5iQzNYX2RMc3huR0pndjJRaXNncmFDMTk3T0lZRg",
      "source": "GenomeWeb",
      "publishedAt": 1798559340000
-    },
-    {
-     "title": "Israel Launches Quantum Technology Sandbox for Finance, Allocates $75M for Computing Center",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTFKS0NxMnJjU3Y5SWpkQjJWTVBwSlJFeloyd1g5TVFNb2VxNHBCd05DNnFtbHZBcWw1aTdIUDdiUHdsaC1XN2hpVVNYUGFhYkhyQ2Z5S2pJaWdJekRqRUlscXhtUUdoc0wwU3BIMEtUVXNvMHJrYmdmNW5Ob2RJaWFDOGFGWTA5UGNKemswTUpJOFFtbGFwOXlSaUNwLW9YdWhJYUxiQnlsMTg5NmxBRm9yUQ",
-     "source": "ForkLog",
-     "publishedAt": 1798558627000
-    },
-    {
-     "title": "Image-Free Robotic Technology Demonstrates High Accuracy in Femoral Implant Sizing During Total Knee Arthroplasty: Study",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcHZxdjJ3NUV0SzBHaTcta0FZSGFxb3gyb1d4UlpLSUxMR21qWjZuNm9KcEk5ZFhGb1BqemlFLXJmbHZJOWlrczlKV3o5R3BRaDhqSldOVjAwZktPNHVNdE9EaExodjE1enJRdjFjelpsZjhBdmZtSXJoczAzY2NVRnpYNk11dWo1ZWhseGo2dkJDaW5Damp3VVFycVhseXFZZm03MXRqUG1ITW9veC1rRkZEZkwzSjRXd0stTjhFOWxiYzdhY1JGNDBDSHhxblVnWFNrZDU2VTh0N1prU2lNdE1JOTJld1RrbVZSYVFrUEtrd3l1QjlXNldxcG5sTFF3V0E",
-     "source": "Medical Dialogues",
-     "publishedAt": 1798557321000
     },
     {
      "title": "The future of AI: a technology for all, not a privilege for a select few",
@@ -2484,46 +2544,10 @@
      "publishedAt": 1798555669000
     },
     {
-     "title": "Poland's next economic breakthrough ‘could come from technology’",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEw5T2s2XzI3VUdYdVdYTlhpSng2TGU0S2pCaGZkU09nT1lLNnotRWhIelhqX0FBLVhLQmVwS3cyU1hDdmpyQVAzSkIxZFhqclJvYkxnUm92bWFQRThUSS03aS1kamlBamkzd01kcVg0YlpCT1FxZk1MWk9CRHExSzB0dFdiY0tFeDhXdnZPSQ",
-     "source": "TVP World",
-     "publishedAt": 1798554360000
-    },
-    {
-     "title": "Syrma SGS Technology Limited Raises Elcome Stake to 73.33%",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXpRd0p5TENORWk4RmFOSWN3ampNaURjV3lxMzFwQ0syZVVCQTBvVzVLQTdSc0dJYTA2ZEtWN0draDJ1RUVybWNSb0xkSEZ0RDlPMnNISU5WWkxwREl5TTBkYzd4NmozaXBrM08tendzaER4djZRcUhELVJFd1lhVEdMRmI",
-     "source": "Multibagg AI",
-     "publishedAt": 1798553744000
-    },
-    {
-     "title": "RBI updates digital banking rules, brings four technology risk frameworks under compliance requirements",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjVfamVnOV9DVHVuZHVvRS00eHBCTjhMMm1YUDV1R0dLYjBFMEhOQkYySFJJUnFIS2ZRLXdIZ2lfc1RGeVRGN0xHUkExUmxmNWhXTldscnk3QXhvSzZDVVZ4SHZQYXc5X2Y4Zm85dW9OSHJqck5UQmZEV3RtTDZyMnVSWVJnWW4zUE1JVDB3NHQ3Yks5b0ZuNDF6NXAyVTNIaG9TV0xCS1M5SElaRXVobzgwT2pNZmpZMEhYMU5rc1EtTUpJUE1VME5tTHlzUUF1UnBMdk1UY0Q1Z1hRWXhUVy1rQ202dm9WQ09OcEo3WERqbkg1bXBkNg",
-     "source": "TradingView",
-     "publishedAt": 1798553677000
-    },
-    {
-     "title": "RBI updates digital banking rules, brings four technology risk frameworks under compliance requirements",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ2ZfMFRxbmNQRVlOR09yMk13LTdtQTRPWms4cDItWlh4Vlo2d01zN1lSMUdNNXh3UF9QTFA0NmJvWXFiVWVmOG1uUXM3Zm5DdGNGSXhnLW5PYWd2QTVwaTh0UHh1VUFBcjNKTTZ4RmJLTzdZSlJ6b01DMWg5TklUXzJHYjktLWdOaHQwR29qNEJ0SUI2c1NmNDRndjJfZmVCV2ZWRGxDanBXUW1JaVVMMklSdGp1bHl4TlB3SWpOTWY1YXFYd21ITXI2QnoweVVrMWFzdjN4TXpRRkNiLW1PYW5VV291a2RiT1ZqUWRTbkxleGdUSDRXbtIB_gFBVV95cUxNSTlmck9OYVE1UVEtc1JHTEE5SW5JSEwtR05wNjZsWFZiRUVhTWN2TFZ6WXlQb0xBQ1dnOWlERndKYkYtRTVoYU94d1R2eFI1QWcxaHUzX1pDM3NoaW16WHlZS0FZYURpLTJsOFBqbmx4NmtRTElVRDdLVkNYU2hZTGxxbF9WS1pGRDZKQTFZZ1UwZFBGVmNxYTZHU1ZoSF8tZXBuRjA0TVluOGRLTlk5c3NKSmVPZ3JvM19ZZWZXb2t5ZXFiVi10NGQtMHk3Wkd4LXZOV3VXQ1h2clNtcTZSWk5jVzhfR1NBWmdld3ZPWEc2TnNRVkpJSzFEQ1hhQQ",
-     "source": "Moneycontrol.com",
-     "publishedAt": 1798553677000
-    },
-    {
-     "title": "Aero India 2027: Fighter jets, defence technology and flying displays to watch out for",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWVHMmFsYkxSSEdhcGY0U0Z5MVVZeHRvSElRM3JwNXJZdlZNUFRxdkQ4eG5VUmc1TVRPcEV2MW4tLWg3eldfNVpsQ2VJNFRHdzZmQWhoSW8yaVR2VnBoeW5KVVJlcE5TRjhoc0lfbTk5NWE2MEpLWUF1Q2Uybk5SUGZyTnNyeXdlYmZ0MENKVjhwNy0zU0E2azM5OC0wLTNEM045bnBLUU9wTHQ0ek1jNk9Pb091Uks1alVFTHhHejE3OTNwa0RV0gHMAUFVX3lxTE0zWlFKd25CanJaMVVFNzJtMXJJaTRTOTBxQVhOOGM2ZWFuX2dmS2U2eWVtSzlTZlVEUmFqeGJVRUthaWRKaGh4VXdYSk54U0s0Z2hkN19DN1FoZml0bjZGRy1uQjNBM2VkcWFmaE5MYUZTWnpZTUdsV2xzLVcyUTd3RHd0YTMxNnkwWE9BemhlbF9qUUQycVFJTi1wWmVKR3dKYVA5T0tBaVJIdzlMZzhwdkc0aU9CSENMLWV5QTNzLUp4X0trS19mLUtZeQ",
-     "source": "CNBC TV18",
-     "publishedAt": 1798551853000
-    },
-    {
-     "title": "Jinxin Technology (NASDAQ: NAMI) Huixue AI Cloud: 100+ Clients...",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdW02aEtmZjQ2SjhMbVFLMUdwa2tmVGxHcU9icW9QajhoUkJkWWlpQy1xVHV4NHduTld1WjRDUHdhVmsxUjgydExXcU5ybldVZkRpT3BaX0hNSG9sbE0tdjdWMTFIZFVBOUlNa2lsSkZpXzFOTkFFRXRzT3p6WFVpelZFQ0pXU3V2VDl3U3lHWDlQQ3JiWm1iYWhtZE01VkpOcEZJb2RvUTA",
-     "source": "Quantisnow",
-     "publishedAt": 1798551588000
-    },
-    {
-     "title": "Hang Feng Technology Innovation surges after suspending equity offering",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGJrbFhSbFpoQ2IyMWhTTE1FWDFNbmFFUUNLd2JHOXk3NkVXa0NaLXR4RHVXaTNpNVRtejRxVDRUcXRqcVl3LWJpelJjZ0oxVE81RjV6RUlhaTVuZFVtTjVkbGZ0RXlURnhXWEJSZ09wSm5zbkJvaGNOOVdQeHBBZW9fZkN3Tmk5LTBmalNMWU9QWUVzalY0MnpzdncwVjNtZjZvUWZrX2toRlFiczJmUHlHTXR3dmFncXc5aXJqUDVlX3cxQ3lSaXVNRV91Sms",
-     "source": "TradingView",
-     "publishedAt": 1798550831000
+     "title": "KULR Technology Group, Inc. Furnishes Investor Presentation",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUNEZ253N1B4VUF5RlRDbnZqUWs5YXIwbENSUGlwQlVycldjV3dEdkF6TWJOZWFINWVPckRBcHp6d2s3STNtbzFNWFEzOUU2S3FFQ0E3b2xNTW0xVXZRaTRwWFFGWVdFcWVVSEMzeXhYYXpBM0xtRFgwVno4c3FNcXlObFFlRUZKSVVvMnQ3VExaWGc",
+     "source": "Nasdaq",
+     "publishedAt": 1798499340000
     },
     {
      "title": "Understanding Digital Civic Space: Why Technology Matters for Democracy, Participation and Human Rights",
@@ -2584,12 +2608,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybzBteWczZEVhTV90bUpMQjI2OVlpZzlqd1RwUmRXZGNKRHZwTTQ3aTFtYjNQdHd4WE9oRi0yQW5vWEFZSDJscDVjZTcwZk5MYkhDSmNIazFlYjljdGt4aGVxTi1fZjRCczlZZ2k0Rk84WmN2amc",
      "source": "ESA",
      "publishedAt": 1798470958000
-    },
-    {
-     "title": "WHOI Ocean Innovation Accelerator Advances Ocean Technology",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckk5a1E0MEwwVTB5VzI1LVJOb0cybURQR1RKcWNwVDd2Vk91di1Wc29MWF9XajRpTkFoWGdadXppcTVpOEJra3J3eDdQTFMxWDB2VV9uc2xCR2FKLXJ2aHNNbUVCUlJlcnpHeF9DNm5nX1lkT0VHUWpUVktja0c2RkRKYzlZM2c2UGhyVjloRWdOaDEyRERyUzdn",
-     "source": "Woods Hole Oceanographic Institution",
-     "publishedAt": 1798459562000
     },
     {
      "title": "Oracle Volunteers present technology career paths to students at Panorama Business Day in Greece",
@@ -2748,10 +2766,10 @@
      "publishedAt": 1798177880000
     },
     {
-     "title": "EIB Provides Financing to Shipbuilder Fincantieri for Smart Ship Technology",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzBoRHY1RmdoN25UVUkzdDU5bkFOMFYzd1Ytck1Mc1B2QmVlZVFocThROG1KdzlyMEZzVmh5QTF6TzR4NDFVb3JmZHRHZUJCV3dUQ3lKSzYyWEtqLVp4Njh0QkZ1eVRDQTJjQzIyNV9qdVFraUh4NGdORDFnaTJtTnZSVHRkT1NvdmRyeWZhSGliU2NWUkM4aEp0eERtblZGMVRGbTZLQ2owTDRLdlRyVXd6WUlsbFBqWUE",
-     "source": "Ship & Bunker",
-     "publishedAt": 1798168799000
+     "title": "Can Healthcare Technology Bridge India's Urban-Rural Divide?",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2FvNUYtNzFMeHNkMWtMc1RkejQ4Q2t1a0sxZFpCUTh3LU1TV1lOenN5aXU2MXMxM0JRQ1JycmUtWGRjMXFUeDVJREdabUdiUWQzTFpveFd3ejdDN3U4dm82NzBDb3hXcWQ0VWpiSEdTNnRnR05fUnJ5QjRmSnkxZmdpWDBRSzFkM0JBMWdwVTJCR2QxZktmTDAwcmNydGc0WGswU0xCN3JlNms1",
+     "source": "BW Healthcare World",
+     "publishedAt": 1798177880000
     },
     {
      "title": "What Should Be Local in AI? Global Technology, Domestic Needs",
@@ -2761,7 +2779,7 @@
     },
     {
      "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2phTlpTdE1RdDNrMl9IQ1VOODRZYU1ZMzZzd2ozeVZncDRQVjdxVU9VUDVYYnZjRGRsUl93VGdFc3hZQUdlXzhLWGFibTczT3pKemFrV0gwZmlFTDRqbGkweDdsVm96WktBdFlEak9xSDlRTFI4aWpLMjh4X3gtUlQwa25UQjFYdzd0ckNLQk1aY1ltSVdKQlNGMkN5MldwUEFORjBBYk5Gel9KZzVRMm9ZZ3p2TXcwelpLbmV5a2I3RWVlaWIxRkUwY055RExoNlhhUGExTQ",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2phTlpTdE1RdDNrMl9IQ1VOODRZYU1ZMzZzd2ozeVZncDRQVjdxVU9VUDVYYnZjRGRsUl93VGdFc3hZQUdlXzhLWGFibTczT3pKemFrV0gwZmlFTDRqbGkweDdsVm96WktBdFlEak9xSDlRTFI4aWpLMjh4X3gtUlQwa25UQjFYdzd0ckNLQk1aY1ltSVdKQlNGMkN5MldwUEFORjBBYk5Gel9KZzVRMm9ZZ3p2TXcwelpLbmV5a2I3RWVlaWIxRkUwY055RExoNlhhUGExTdIB3AFBVV95cUxNWkVWMVhoVzJEOHJEYUhmV1ROZng5NTJ6enpPZ2ZXV09jRG1oVXNETHlreDRWOFB5bHNaM1RtZ0lOVURnYWg4LW1DVXZwb0t3TVo1Y3BFaEw5cXdseFhyVEstXzZWVnRPZzg0amxsam92cmk3WC1qdnAtX2JqRmJGX29XUGRlb2Vkc0JvS2dZU2VMVERyT2JfaGk0THRNWW9obERfNXozWlQ3a3o1X0NEeXpNUk1jRkdlRVE5cVppakN3blhnNlpSRmFCQ1d3SzRIWHBMUlRCZjdvTV9R",
      "source": "Business Standard",
      "publishedAt": 1798138156000
     },
@@ -2790,12 +2808,6 @@
      "publishedAt": 1798117500000
     },
     {
-     "title": "The AI debate in rail is changing: ‘Trust matters more than technology’",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlJTZ3FEbWtNV1oyZW0zbktUc2pEd0dJVUd2cHBDOXpHWmNqaThwZGhCcTI5Wkw0TGJ5NTRjRlE0Vm5haU1pNW1mN2Q2LVg5YjRxODRyUG40Tk5kY0FCVmJ0cE50czZMeXoxTm1ycDdYSEp5Qk5UbEs2bkFhRnJhcTZLWlhDX1dPOUNPZXlqcnJjZmN4TWU3bjJTMHNjRGRCajJWUFp4OVFiRUdIOWdhRGNlVnpkRGJqSWd0OA",
-     "source": "Railway Gazette International",
-     "publishedAt": 1798116175000
-    },
-    {
      "title": "From AI-Ready Laboratories to Manufacturing: Closing the Technology Transfer Gap in Biopharma",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODhyczdKY1dyMGpYQ25BblZrMlRaRDNUMm1XQzd5VDk2SDI3TlV2TXJHZG41RzRrSnBKM0NfT0s5OW5hWE9Ibkpsc3RGMDJTTExkWUVtQnE2RGg1UzdWQUl1X1N5LXY2SzE1cVRXb3pTTm02b3J3cjZUZmY0NmRzOWtKdG1BenhCcjk4aHhDZHFZRFM4XzR1MG9ncTlyQVZSNjVEVEEtMlY",
      "source": "ARC Advisory",
@@ -2818,6 +2830,12 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp",
      "source": "MIT Technology Review",
      "publishedAt": 1798106400000
+    },
+    {
+     "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw",
+     "source": "CNBC",
+     "publishedAt": 1798089474000
     },
     {
      "title": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
@@ -2880,10 +2898,10 @@
      "publishedAt": 1797995820000
     },
     {
-     "title": "Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference. | News",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjJHLXJvZEJtRHctOHp4c3c2bnZsY1JjdWFvN0JzNTZ2YjJWelVCWno2MVY3Y1J6RVFqTVpzdjJaSHhacWFyaUpLeHJ4Q0Qwbk9tZXhfdzNqcFA0MWpXWlJqWU5EbXBjcE8zelR6WmEzdy1Sc01Zd2JiMG9tZDFfTkJiUHZFZjJ3OUZpSHZLOC11aWJGenh5cl9Fbm1scTJaR2VINA",
-     "source": "Hyundai Motor Group",
-     "publishedAt": 1797982200000
+     "title": "Micron Technology (MU) After The House Passed New AI Chip Export Controls",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDJiQ212eVBxei1nOUY4cWhpR0Y1V1liNjFOWF9Ha3VEVUZpNlRVa0E1MTdXVFdwR3pybXNIYmllRXJKWnZQTXVRWDRtcGotcjYyc09ReGhEUTlFOENJTmVGbm93Z1lzSWNiQ244MGxvbU5peEdBN0k5TzJGbXJiZXR3eGJzZ25EaXk4ZjFrODBxLW1uSm1ULUJYV2pSUQ",
+     "source": "Yahoo Finance",
+     "publishedAt": 1797988200000
     }
    ]
   }
