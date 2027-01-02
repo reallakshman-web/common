@@ -1,0 +1,1 @@
+import{a as n}from"./vendor-react-CFl97r0i.js";function a(e,o=1500){const[r,t]=n.useState(!!e);return n.useEffect(()=>{if(r)return;const u=setTimeout(()=>t(!0),e?0:o);return()=>clearTimeout(u)},[r,e,o]),r||!!e}export{a as u};

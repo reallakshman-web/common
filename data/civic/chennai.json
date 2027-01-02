@@ -1,0 +1,2457 @@
+{
+  "schemaVersion": 1,
+  "cityId": "chennai",
+  "city": "Chennai",
+  "fetchedAt": 1798909592790,
+  "runReceipt": {
+    "schemaVersion": 1,
+    "runId": "civic-chennai-1798909592790",
+    "observedAt": 1798909592790,
+    "offline": false,
+    "decisionAudit": {
+      "schemaVersion": 1,
+      "total": 74,
+      "captured": 74,
+      "phaseCounts": {
+        "join": 31,
+        "recognition": 31,
+        "merge": 12
+      },
+      "phaseCaptured": {
+        "join": 31,
+        "recognition": 31,
+        "merge": 12
+      },
+      "rows": [
+        {
+          "ordinal": 1,
+          "phase": "join",
+          "recordDigest": "1a744911cda896183f41e72f13dad2c1b95c9310a51d7dd96c42f40d2aa92ec0",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "46de0dfa1fb21ececbec5840c2d6721ca87aeddb56021805223664c7ec37a584"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 2,
+          "phase": "join",
+          "recordDigest": "6748383e18b9ca1816e9563fede0cd4eb9d859c623189d9d59e9f1109fb57fa7",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "97d2ffda4538455f0f5963643306ba1ebb25a42ea35284ba707f6a13028daa34"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 3,
+          "phase": "join",
+          "recordDigest": "a4b6529cf7ca82408b20aa88744d831555f3925813e811a46008ac7358203038",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "5776648b026373d2f7c636a43643a04fe581e64f570c6bcf60fd8dde7ccbf523"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 4,
+          "phase": "join",
+          "recordDigest": "e22ecda3fd2360ab1d959cd681351677267b9b3cd2faa4a0c902d2211ac47c0f",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "daf3c02980f8019f37dee33205b19be03a7eb33d27eea3e0681b9c482b0d75c6"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 5,
+          "phase": "join",
+          "recordDigest": "de492e3f8e95b067efe26e0370d290cb68c399c8cebba0e48d527b4326611e33",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "9ba811751225acba6242a2ca6838c8c82c454e0066309238366b596fdd3d3b22"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 6,
+          "phase": "join",
+          "recordDigest": "b061ce4b1ca0bc3959c465413a50773b5f0887b6a693a313e009ecd59ce1d683",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "081389f4af0491b60f906416e8b5c807c5a1527432461b1f167ad0cf32b5700c"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 7,
+          "phase": "join",
+          "recordDigest": "9da13a931c63f27dd3efb9d1aefc27c1d32b0d8989663635a356d84ecfa0b7cc",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "cb37b5a106ec880541a41286a8c4eb94090db97758287823e075dbd45146d039"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 8,
+          "phase": "join",
+          "recordDigest": "e077ff6a88e1a758d33cb1e99a0325483daa7533adf70212264e8443a651296a",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "5a67de5ff5539000a67b2fb4808f1096128611846390d12cb9e1ae7a8136da77"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 9,
+          "phase": "join",
+          "recordDigest": "0e79cb62c49494bd02d9f7d38d004ba8ae38788f1e67e1fb03c0b54e57388b00",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "ebc7d1359c7bc2096a5a113c9b4e56469a54307a2919733e3a8b25979f2a3c63"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 10,
+          "phase": "join",
+          "recordDigest": "c7dca8cb1792f19936be753d7907e95c07abdbb9070952ef9d515c8e496c90db",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "7a121f2a84adaaf18affab3d5c014c05ba437e606b303969ef43ac75a6354fc7"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 11,
+          "phase": "join",
+          "recordDigest": "369ebfbdad9c45a36e3d361d489869ef6c526817e05eb068217eb3258e510831",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "665dcfc7e3aa671ba7473232cfbeeb165b1fb13efcfb435ad95e3db901cacb53"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 12,
+          "phase": "join",
+          "recordDigest": "04841074d6c072889198f0a206209d253ce57919cb83a63f30c0bd74c2deb589",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "3e66de10826ae314430c7f41695a6de1776bda0ee3baa33912f85049e1c77626"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 13,
+          "phase": "join",
+          "recordDigest": "ba82550e3134a3c7ded241ff6610dccc7440c87cd737b1f1c78d98f5f407b4e4",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "23ba0b41194533da26f6ac21e4dba128ad34a7d7a73c6161f688e86ee890e271"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 14,
+          "phase": "join",
+          "recordDigest": "58b7672e95275d0be5c91b11ea4b9e4f0db2e1f4b283965b0af47f75c8d1a9e8",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "87287e917ce390f7ef8f28be4931fc170feedde86f59ff9a9c6079d930f89581"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 15,
+          "phase": "join",
+          "recordDigest": "7894137bdd4c2556090c64115ff409a84ed33da9bab1f81a1dbe7ad1c622740c",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "8f3f0b2bec7f2be4e06fadd450fa4a1ded851669e31cf47f763fdbc87b1b491a"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 16,
+          "phase": "join",
+          "recordDigest": "9b1119dba35406766861c86e0794b9841bb1c3a0f1dc52673815f77dc903ee19",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "63d41be8443c47cf4fe62b982c86e96cc0a05fc3b4b99b4a0ab791639df5205c"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 17,
+          "phase": "join",
+          "recordDigest": "87aa2cfb1ae17b3ade49325b0e3dc698c8af760446a109ab111c42c41af808c9",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "81ae5f97674c824466efc1f383a845a159f237775a3c9f0a4f528e03e43181fb"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 18,
+          "phase": "join",
+          "recordDigest": "e75092ea13e96184f6ae42ff3dd9ff6c1813c0240c5bc745c59728071a406d54",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "78b12c333e8a6df2370c3a96a0f61e44164ebfb8ba916d8d6940e8aff2d38b36"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 19,
+          "phase": "join",
+          "recordDigest": "21c5795ea1a17839886e43b28a43604e24938cef60e91bac71490fd9c7b5a99f",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "17812efdc42ecf7dc158f13a88e596ae32207616e7819e4abd22580615b4415e"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 20,
+          "phase": "join",
+          "recordDigest": "118f1e0d5e33140edaf563731af3eee43fa314d70c0bad5dd9a4bb6e814d6e20",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "2fbd7c29bd9eccd592fec98eddca4dad10f232e0df53ac97ec27dede08966f31"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 21,
+          "phase": "join",
+          "recordDigest": "8dfb0ba88682719012b4545460197aa8a25f1e80cb240e932d85bd71d2610730",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "367ba1a436daea3ead77701d9be341bb48a0c09f203c4e13f76bbd938582f3e0"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 22,
+          "phase": "join",
+          "recordDigest": "fa6940c1ed98a579848da4e900a60f4756d0abb32cb26fee3f9d3f7618014039",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "9e9e0e22f1f4519c8c0853f223f0cec98c8c100c153db19245eafa7c885eb7b2"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 23,
+          "phase": "join",
+          "recordDigest": "3b21155dd99abfec38d058eb4e97e98e0e1e45ebb16efca3813a00c095dc4060",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "8d847803f7253b2e7050c19366e764bb4a4f286101a988bbecef799b784014a2"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 24,
+          "phase": "join",
+          "recordDigest": "dad2fd92cdd53d3a2822cd0c547685c0c6d04ad81ed786e559bfe30484d5c01e",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "cd0268b0a01002734734dcc01dbd938e165a3fb467f6d1bc4a881e47b74a4df2"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 25,
+          "phase": "join",
+          "recordDigest": "0e495a02debe7f3e036d662effb273ec89b84b09a1d4a3c93759cfb1273e0188",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "75c85f73c65c651ba2a524d6d9071ac78984a648ecf8617f086af05773a2a5c1"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 26,
+          "phase": "join",
+          "recordDigest": "05e380d48ebb1d8fc8dd2387011c502497be98a356e5e0d61d3e16a526f77894",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "57e029234c9a3d02867f276bcd0ff59da22735054a8cd5c06a663c32e140dade"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 27,
+          "phase": "join",
+          "recordDigest": "9d67274daafe4ca23b77c27759ba35e3d541aaee1bcac8a5c1b4ae1d5083089a",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "7306a2e1891376e463f3f5376ef32fbdf73da305d49c09d54259c49c590d548a"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 28,
+          "phase": "join",
+          "recordDigest": "4ff8e959867c993f3e5782647742466bc6911473c01b6dfa78e445e43ba969b2",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "09ac0d73ae8fdd8a19fff598ba5e3d2b95e6e823641a34f9dfb758a67e7b4bbf"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 29,
+          "phase": "join",
+          "recordDigest": "0419f5e0f1acc00902eebb735a691863d6b2bc630636cf0a7c63a7e373dc67b4",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "d78ad4e0d57ea780c10156de5900242e734701fa4366e895bb28a13ba03ec1c7"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 30,
+          "phase": "join",
+          "recordDigest": "76b64a22b0128f78b068956adadbf076680df72b41b36f6aebabf56a6381d70f",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "17b4cc1a8ee418de04f61d7bd71127147d65357ffe28cf90211e49db4c4390ac"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 31,
+          "phase": "join",
+          "recordDigest": "43bca49501d03d6bc850658478b98192be6a9f529824c57bd072e9a220865d14",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "document_accepted"
+          ],
+          "outputDigests": [
+            "bd1822751456603b207ec09941480c572501031213596662d8c62f0dbbcdc1c2"
+          ],
+          "values": {}
+        },
+        {
+          "ordinal": 32,
+          "phase": "recognition",
+          "recordDigest": "46de0dfa1fb21ececbec5840c2d6721ca87aeddb56021805223664c7ec37a584",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-82af24842ec4f51dc15fa3c4"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 33,
+          "phase": "recognition",
+          "recordDigest": "97d2ffda4538455f0f5963643306ba1ebb25a42ea35284ba707f6a13028daa34",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-867998e1ed2a8af6fc08830f"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 34,
+          "phase": "recognition",
+          "recordDigest": "5776648b026373d2f7c636a43643a04fe581e64f570c6bcf60fd8dde7ccbf523",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 35,
+          "phase": "recognition",
+          "recordDigest": "daf3c02980f8019f37dee33205b19be03a7eb33d27eea3e0681b9c482b0d75c6",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 36,
+          "phase": "recognition",
+          "recordDigest": "9ba811751225acba6242a2ca6838c8c82c454e0066309238366b596fdd3d3b22",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 37,
+          "phase": "recognition",
+          "recordDigest": "081389f4af0491b60f906416e8b5c807c5a1527432461b1f167ad0cf32b5700c",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-3edf2554298b175f7a538be4"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 38,
+          "phase": "recognition",
+          "recordDigest": "cb37b5a106ec880541a41286a8c4eb94090db97758287823e075dbd45146d039",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 39,
+          "phase": "recognition",
+          "recordDigest": "5a67de5ff5539000a67b2fb4808f1096128611846390d12cb9e1ae7a8136da77",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-0914c4b7337bd61a4570ee62"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 40,
+          "phase": "recognition",
+          "recordDigest": "ebc7d1359c7bc2096a5a113c9b4e56469a54307a2919733e3a8b25979f2a3c63",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 41,
+          "phase": "recognition",
+          "recordDigest": "7a121f2a84adaaf18affab3d5c014c05ba437e606b303969ef43ac75a6354fc7",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 42,
+          "phase": "recognition",
+          "recordDigest": "665dcfc7e3aa671ba7473232cfbeeb165b1fb13efcfb435ad95e3db901cacb53",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 43,
+          "phase": "recognition",
+          "recordDigest": "3e66de10826ae314430c7f41695a6de1776bda0ee3baa33912f85049e1c77626",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 44,
+          "phase": "recognition",
+          "recordDigest": "23ba0b41194533da26f6ac21e4dba128ad34a7d7a73c6161f688e86ee890e271",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 45,
+          "phase": "recognition",
+          "recordDigest": "87287e917ce390f7ef8f28be4931fc170feedde86f59ff9a9c6079d930f89581",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-f8b9b4c95c8244eb8f60d86f"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 46,
+          "phase": "recognition",
+          "recordDigest": "8f3f0b2bec7f2be4e06fadd450fa4a1ded851669e31cf47f763fdbc87b1b491a",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 47,
+          "phase": "recognition",
+          "recordDigest": "63d41be8443c47cf4fe62b982c86e96cc0a05fc3b4b99b4a0ab791639df5205c",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-62057a77e37728e39d7249ec"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 48,
+          "phase": "recognition",
+          "recordDigest": "81ae5f97674c824466efc1f383a845a159f237775a3c9f0a4f528e03e43181fb",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-dffafd8ab31f04395079af98"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 49,
+          "phase": "recognition",
+          "recordDigest": "78b12c333e8a6df2370c3a96a0f61e44164ebfb8ba916d8d6940e8aff2d38b36",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 50,
+          "phase": "recognition",
+          "recordDigest": "17812efdc42ecf7dc158f13a88e596ae32207616e7819e4abd22580615b4415e",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-c0ad29739039e10608faed99"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 51,
+          "phase": "recognition",
+          "recordDigest": "2fbd7c29bd9eccd592fec98eddca4dad10f232e0df53ac97ec27dede08966f31",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-6d21c9365ae7df78acda216d"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 52,
+          "phase": "recognition",
+          "recordDigest": "367ba1a436daea3ead77701d9be341bb48a0c09f203c4e13f76bbd938582f3e0",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 53,
+          "phase": "recognition",
+          "recordDigest": "9e9e0e22f1f4519c8c0853f223f0cec98c8c100c153db19245eafa7c885eb7b2",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 54,
+          "phase": "recognition",
+          "recordDigest": "8d847803f7253b2e7050c19366e764bb4a4f286101a988bbecef799b784014a2",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-dc5e0c906416d7582a95541e"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 55,
+          "phase": "recognition",
+          "recordDigest": "cd0268b0a01002734734dcc01dbd938e165a3fb467f6d1bc4a881e47b74a4df2",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 56,
+          "phase": "recognition",
+          "recordDigest": "75c85f73c65c651ba2a524d6d9071ac78984a648ecf8617f086af05773a2a5c1",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-eca6a33587116eb08db87e3d"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 57,
+          "phase": "recognition",
+          "recordDigest": "57e029234c9a3d02867f276bcd0ff59da22735054a8cd5c06a663c32e140dade",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 58,
+          "phase": "recognition",
+          "recordDigest": "7306a2e1891376e463f3f5376ef32fbdf73da305d49c09d54259c49c590d548a",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 59,
+          "phase": "recognition",
+          "recordDigest": "09ac0d73ae8fdd8a19fff598ba5e3d2b95e6e823641a34f9dfb758a67e7b4bbf",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 60,
+          "phase": "recognition",
+          "recordDigest": "d78ad4e0d57ea780c10156de5900242e734701fa4366e895bb28a13ba03ec1c7",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 61,
+          "phase": "recognition",
+          "recordDigest": "17b4cc1a8ee418de04f61d7bd71127147d65357ffe28cf90211e49db4c4390ac",
+          "disposition": "REJECTED",
+          "reasons": [
+            "no_relevant_civic_kind"
+          ],
+          "outputDigests": [],
+          "values": {
+            "outputCount": 0
+          }
+        },
+        {
+          "ordinal": 62,
+          "phase": "recognition",
+          "recordDigest": "bd1822751456603b207ec09941480c572501031213596662d8c62f0dbbcdc1c2",
+          "disposition": "RECOGNIZED",
+          "reasons": [
+            "recognized"
+          ],
+          "outputDigests": [
+            "civic-2d7caa64d029890b9da8afb6"
+          ],
+          "values": {
+            "outputCount": 1
+          }
+        },
+        {
+          "ordinal": 63,
+          "phase": "merge",
+          "recordDigest": "civic-2d7caa64d029890b9da8afb6",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-2d7caa64d029890b9da8afb6"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 64,
+          "phase": "merge",
+          "recordDigest": "civic-eca6a33587116eb08db87e3d",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-eca6a33587116eb08db87e3d"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 65,
+          "phase": "merge",
+          "recordDigest": "civic-dc5e0c906416d7582a95541e",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-dc5e0c906416d7582a95541e"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 66,
+          "phase": "merge",
+          "recordDigest": "civic-6d21c9365ae7df78acda216d",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-6d21c9365ae7df78acda216d"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 67,
+          "phase": "merge",
+          "recordDigest": "civic-c0ad29739039e10608faed99",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-c0ad29739039e10608faed99"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 68,
+          "phase": "merge",
+          "recordDigest": "civic-dffafd8ab31f04395079af98",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-dffafd8ab31f04395079af98"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 69,
+          "phase": "merge",
+          "recordDigest": "civic-62057a77e37728e39d7249ec",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-62057a77e37728e39d7249ec"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 70,
+          "phase": "merge",
+          "recordDigest": "civic-f8b9b4c95c8244eb8f60d86f",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-f8b9b4c95c8244eb8f60d86f"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 71,
+          "phase": "merge",
+          "recordDigest": "civic-0914c4b7337bd61a4570ee62",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-02b91f6a50080176616607a0"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 72,
+          "phase": "merge",
+          "recordDigest": "civic-3edf2554298b175f7a538be4",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-3edf2554298b175f7a538be4"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 73,
+          "phase": "merge",
+          "recordDigest": "civic-867998e1ed2a8af6fc08830f",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-207729cf1fd9f32219240087"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        },
+        {
+          "ordinal": 74,
+          "phase": "merge",
+          "recordDigest": "civic-82af24842ec4f51dc15fa3c4",
+          "disposition": "MERGED",
+          "reasons": [
+            "merged_into_notice"
+          ],
+          "outputDigests": [
+            "civic-82af24842ec4f51dc15fa3c4"
+          ],
+          "values": {
+            "visibleCount": 1
+          }
+        }
+      ]
+    },
+    "expectedCount": 21,
+    "checkedCount": 0,
+    "successfulCount": 0,
+    "failedCount": 0,
+    "skippedCount": 21,
+    "inputCount": 31,
+    "normalizedCount": 31,
+    "suppressedCount": 0,
+    "rejectedCount": 19,
+    "outputCount": 12,
+    "visibleCount": 25,
+    "acquisitionMs": 0,
+    "processingMs": 44
+  },
+  "items": [
+    {
+      "id": "civic-8a119073514573b5a316404b",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "weather",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Cyclone Murasu: Orange Alert for Chennai and Tiruvallur; Heavy Rain Expected â€“ Will Schools Declare Holiday?",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82M3pBZlZZdGRnSW1IREF1a21DRGFiQUttNXVTNUtTUnZmTGhzNXlnZERITjFGV2dRaXU2TnhpYzBlWDB1TlVKem9fVmZ3akxDXzhoX3VqaFNYRzI0OXdxVm9jUlRpRTBOMTFlamRLeVE",
+      "source": "LiveChennai",
+      "publishedAt": 1798816058000,
+      "firstSeenAt": 1798841887544,
+      "lastSeenAt": 1798884958695,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798945658000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82M3pBZlZZdGRnSW1IREF1a21DRGFiQUttNXVTNUtTUnZmTGhzNXlnZERITjFGV2dRaXU2TnhpYzBlWDB1TlVKem9fVmZ3akxDXzhoX3VqaFNYRzI0OXdxVm9jUlRpRTBOMTFlamRLeVE",
+          "title": "Cyclone Murasu: Orange Alert for Chennai and Tiruvallur; Heavy Rain Expected â€“ Will Schools Declare Holiday?",
+          "source": "LiveChennai",
+          "publishedAt": 1798816058000
+        }
+      ],
+      "lineageIds": [
+        "civic-8a119073514573b5a316404b"
+      ]
+    },
+    {
+      "id": "civic-2d7caa64d029890b9da8afb6",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "weather",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Tamil Nadu Northeast Monsoon 2026: Heavy Rain Alert for Chennai and 25 Districts",
+      "description": "Tamil Nadu Northeast Monsoon 2026: Heavy Rain Alert for Chennai and 25 Districts    LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSFpRLVBGcEk4Mnl4a3BrVkltRGQ0ZE4wdkVRZG80QmNGUXpCNFRNb0UtcE11TFA5VG9OU25uT0huMTBsWDl0U3F0bi04T285NDZaNy1yQTZqVzB0X1hCOFpQbDdEZldJOHJFN3VTYTdjQmtRT09YSzd3",
+      "source": "LiveChennai",
+      "publishedAt": 1798828833000,
+      "firstSeenAt": 1798869491686,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798958433000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSFpRLVBGcEk4Mnl4a3BrVkltRGQ0ZE4wdkVRZG80QmNGUXpCNFRNb0UtcE11TFA5VG9OU25uT0huMTBsWDl0U3F0bi04T285NDZaNy1yQTZqVzB0X1hCOFpQbDdEZldJOHJFN3VTYTdjQmtRT09YSzd3",
+          "title": "Tamil Nadu Northeast Monsoon 2026: Heavy Rain Alert for Chennai and 25 Districts",
+          "source": "LiveChennai",
+          "publishedAt": 1798828833000
+        }
+      ],
+      "lineageIds": [
+        "civic-2d7caa64d029890b9da8afb6"
+      ]
+    },
+    {
+      "id": "civic-02b91f6a50080176616607a0",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Marathon: Traffic diversions announced in city; you can’t drive on these roads on Sunday morning",
+      "description": "The routes will pass through Kamarajar Salai, Santhome High Road, Dr D G S Dinakaran Road, Sardar Patel Road, Old Mahabalipuram Road, K K Salai and East Coast Road, before concluding at the Indian Maritime University.",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-marathon-traffic-diversions-announced-in-city-you-cant-use-these-roads-on-sunday-morning/articleshow/137246452.cms",
+      "source": "toi",
+      "publishedAt": 1798887470000,
+      "firstSeenAt": 1798896603331,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-marathon-traffic-diversions-announced-in-city-you-cant-use-these-roads-on-sunday-morning/articleshow/137246452.cms",
+        "source": "toi"
+      },
+      "partialTiming": [],
+      "relatedEventId": "75b6fd41ab5fd86bfe7023ed",
+      "relatedEventStartAt": 1798943400000,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-marathon-traffic-diversions-announced-in-city-you-cant-use-these-roads-on-sunday-morning/articleshow/137246452.cms",
+          "title": "Chennai Marathon: Traffic diversions announced in city; you can’t drive on these roads on Sunday morning",
+          "source": "toi",
+          "publishedAt": 1798887470000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPenZ1N2ZmLWFXV0lTRWxkdE5qQmcyN3NsbTAzR1pPN3NoM1RackN1RFdpV29aU0I1dWRHSnpmZkcyTF83ZEpPNjZTZ2tjOGVHckREcjJtT3duVkZualNkcFhJWGExUmw4ZkhUTWVJZ3Z1djBFTVlVS0VCUk1YOVZjaWp0a2VtbDZ1T3ZjbE9ZYUxXOVZ4RW5oNEtRTzM3NHRlMEJENTJwLWs4b2poUHFmZWdoNnBtc2lmTHkydTRXV29NX2Y2VVE5Z1JVcjkyWnFJZGlyZExJaXkxYmU2ZnBEbThJX3NRRVQ3cUZvRjlvMzduVGZtVmlzWTFtMGc1VmFu0gGGAkFVX3lxTFBTWm5sSUx5NVRLVHBOSS1ydDBmclJlU2pvWHFSdmRkREQtYzRQREtuT25oOUdzV1g2UnJJS2g5TkYtZnN6M243dndJNkNMZHhGLXVwQVh5cURRNDhuR2pMZUpxNU4zWENRUEdCRlk1c0Z3bUVpM05TVUtzd0UxLUJNNEVNZjIwOHZEVWhKbjkzUE5oRjJZRE1GSVZ1Sk5nY1RvS210SG0wRHRvblo4d1VCalY4azFmZG15VmVHZncxWlhjVmRQbmlLbTRBZHduNnZkZzNsdnBxR3FMaHB0T01CZzVCVVBmcHNBT3ExVExwVjdJZVAzRGpqNG5TX0pmalp4VG12cmc",
+          "title": "Chennai Marathon: Traffic diversions announced in city; you can’t drive on these roads on Sunday morning",
+          "source": "The Times of India",
+          "publishedAt": 1798887420000
+        }
+      ],
+      "lineageIds": [
+        "civic-02b91f6a50080176616607a0",
+        "civic-0914c4b7337bd61a4570ee62"
+      ]
+    },
+    {
+      "id": "civic-3c8fa69adc3c708513f0e1ea",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "சென்னைவாசிகளே கவனம்! நாளை அதிகாலை 3 மணி முதல் போக்குவரத்து மாற்றம்! மெட்ரோ ரயில்களும் சிறப்பு இயக்கம்.. முழு விவரம்! - Dailyhunt",
+      "description": "சென்னைவாசிகளே கவனம்! நாளை அதிகாலை 3 மணி முதல் போக்குவரத்து மாற்றம்! மெட்ரோ ரயில்களும் சிறப்பு இயக்கம்.. முழு விவரம்! Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTVU1WTR3UUxNekdLYndPMXdzVGNiY2cyVURPd0xuTXloWGZRTndNYy05Wm1uaGNVZ1l1aHZlU1lmc0xTY04zTzdURGtqcUFQSkxEOTk1V1pueWREZTVNSlBNcEFlaFh6SVRoM1N4ZVVpOEloZnRSV3JnaXVIaEZyOTh1UFpZZEhyTkFjZWwteWtZaDZzUmw1bTZkczNVQk4wN0VsWTBSa3lZZk93OEFjVXZiNnlpMDVZdTVEdDVrQ2xoRjdOWERCR2hOcGQtQ19oTEVuREptaWZWOVVXNldab2JPUkwwNjBsaTNDdWxaT19wa1pGMzFvZlh3LTFTVklDTDFuNUM5SEJZZ3VVdjNlcHE0NkRGR1BLNUxiRl9ZV3JPSmxFZ0I1cVdteW9XUQ",
+      "source": "Dailyhunt",
+      "publishedAt": 1798899797000,
+      "firstSeenAt": 1798907874967,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "சென்னை"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTVU1WTR3UUxNekdLYndPMXdzVGNiY2cyVURPd0xuTXloWGZRTndNYy05Wm1uaGNVZ1l1aHZlU1lmc0xTY04zTzdURGtqcUFQSkxEOTk1V1pueWREZTVNSlBNcEFlaFh6SVRoM1N4ZVVpOEloZnRSV3JnaXVIaEZyOTh1UFpZZEhyTkFjZWwteWtZaDZzUmw1bTZkczNVQk4wN0VsWTBSa3lZZk93OEFjVXZiNnlpMDVZdTVEdDVrQ2xoRjdOWERCR2hOcGQtQ19oTEVuREptaWZWOVVXNldab2JPUkwwNjBsaTNDdWxaT19wa1pGMzFvZlh3LTFTVklDTDFuNUM5SEJZZ3VVdjNlcHE0NkRGR1BLNUxiRl9ZV3JPSmxFZ0I1cVdteW9XUQ",
+        "source": "Dailyhunt"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTVU1WTR3UUxNekdLYndPMXdzVGNiY2cyVURPd0xuTXloWGZRTndNYy05Wm1uaGNVZ1l1aHZlU1lmc0xTY04zTzdURGtqcUFQSkxEOTk1V1pueWREZTVNSlBNcEFlaFh6SVRoM1N4ZVVpOEloZnRSV3JnaXVIaEZyOTh1UFpZZEhyTkFjZWwteWtZaDZzUmw1bTZkczNVQk4wN0VsWTBSa3lZZk93OEFjVXZiNnlpMDVZdTVEdDVrQ2xoRjdOWERCR2hOcGQtQ19oTEVuREptaWZWOVVXNldab2JPUkwwNjBsaTNDdWxaT19wa1pGMzFvZlh3LTFTVklDTDFuNUM5SEJZZ3VVdjNlcHE0NkRGR1BLNUxiRl9ZV3JPSmxFZ0I1cVdteW9XUQ",
+          "title": "சென்னைவாசிகளே கவனம்! நாளை அதிகாலை 3 மணி முதல் போக்குவரத்து மாற்றம்! மெட்ரோ ரயில்களும் சிறப்பு இயக்கம்.. முழு விவரம்! - Dailyhunt",
+          "source": "Dailyhunt",
+          "publishedAt": 1798899797000
+        }
+      ]
+    },
+    {
+      "id": "civic-5078d2e72dddeedb51cfc341",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Traffic Diversions on January 3 for Chennai Marathon 2027: Check Road Closures and Alternate Routes",
+      "description": "Chennai Traffic Diversions on January 3 for Chennai Marathon 2027: Check Road Closures and Alternate Routes LiveChennai",
+      "url": "https://www.livechennai.com/detailnews.asp?newsid=86106",
+      "source": "LiveChennai",
+      "publishedAt": 1798866660000,
+      "firstSeenAt": 1798863253815,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://www.livechennai.com/detailnews.asp?newsid=86106",
+        "source": "LiveChennai"
+      },
+      "partialTiming": [],
+      "relatedEventId": "bfde644594aa6308",
+      "relatedEventStartAt": 1799452800000,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://www.livechennai.com/detailnews.asp?newsid=86106",
+          "title": "Chennai Traffic Diversions on January 3 for Chennai Marathon 2027: Check Road Closures and Alternate Routes",
+          "source": "LiveChennai",
+          "publishedAt": 1798850220000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxODM2M09BZnJSdXdsNDhTRG1FRTdLemNuNGpnbE01TWpnZnhKbUg3cENXME5nU0hGZDNfdmpjSEFwM09YWXI0ZEZfNW9uRFJxdDVEcVVGa29oZ2pBTEFZWjJPS0NZQQ",
+          "title": "Chennai Traffic Diversions on January 3 for Chennai Marathon 2027: Check Road Closures and Alternate Routes - LiveChennai",
+          "source": "LiveChennai",
+          "publishedAt": 1798862482000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92MlBNWHNNdGEyWWRtWUV0Q250U2NYb1Y2QWhNZUVmSC1hTWpPajVHT1ktbTdRVXNZQmJWRk13YzhhMTlSWE5xREIwTlZKa1R6OHZvNTQtU2lSVm1sMW9JS3hoVGQ3MFNRYUg5S016NA",
+          "title": "Chennai Traffic Diversions on January 3 for Chennai Marathon 2027: Check Road Closures and Alternate Routes - LiveChennai",
+          "source": "LiveChennai",
+          "publishedAt": 1798862517000
+        }
+      ],
+      "lineageIds": [
+        "civic-5078d2e72dddeedb51cfc341",
+        "civic-39bb72666c0bbd4e1d1f68c7",
+        "civic-5dd2d8d1ed8644053bc27c76"
+      ]
+    },
+    {
+      "id": "civic-82af24842ec4f51dc15fa3c4",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Marathon Traffic Advisory: Diversions, Special Metro Services Announced On Jan 3; Check Routes, Train Timings",
+      "description": "Chennai Marathon Traffic Advisory: Diversions, Special Metro Services Announced On Jan 3; Check Routes, Train Timings The Daily Jagran",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaXZ1NDAzX25oNS1rLV9RT2s0X3FnTDU0WTltT1BOeS1sZHJnZHJ6S3FSUlZzTHN2d25Nbmg3Rkk2NTlPSThVYXlDM0d4bm52YmttMnR0WUZ5N0dBSXRyMENDQktPYWZSYTZuU2dCWUlPbkRnS0JmamJmQmYtVFFlR1NzNXlYSTlfV0RWNVZoYXQ4ajdwSWc2UkMwYnNPbktaeUttSHk0V0hETkZsTWdMNXFnWTV1OWRnaFZZaTlVaXhCb0docndrUlpueWNrZUtEMFZLRDJpNWhzbnVCdHVvVFE3aDUwMHI4QW9LdnhZUGvSAfcBQVVfeXFMT1NNeTNpNXZDUTlUTlJZRzhnb3RvQkM1YjVwU0tsdC1nbnYwN0c2Uk53aWF3b080SDlKeVlSbUM0dXdzOFk0Zm9DeDFNQTJhUEtMRG1FTHZtUlh5c3pyRG9ZWURleV82ejV4Uk1lb3VrUkQyakt1LUFwbE5rZU0wVGRhX2ZvV3BBSnRKZTI5LWh5Y1JYelJnR3d6NjQ1SUdETmdEMjJUb19fVlI1NzhZUy1TNWdLQjNVTDJLQWFsU0dQOUU1X0tWUC1tTTlzbVNMOXNEeG43dTRDWW9NS0R5MmV4aGlIbk5PZXp4QWxoVWVIRzBTSGZxSQ",
+      "source": "The Daily Jagran",
+      "publishedAt": 1798893600000,
+      "firstSeenAt": 1798896603331,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaXZ1NDAzX25oNS1rLV9RT2s0X3FnTDU0WTltT1BOeS1sZHJnZHJ6S3FSUlZzTHN2d25Nbmg3Rkk2NTlPSThVYXlDM0d4bm52YmttMnR0WUZ5N0dBSXRyMENDQktPYWZSYTZuU2dCWUlPbkRnS0JmamJmQmYtVFFlR1NzNXlYSTlfV0RWNVZoYXQ4ajdwSWc2UkMwYnNPbktaeUttSHk0V0hETkZsTWdMNXFnWTV1OWRnaFZZaTlVaXhCb0docndrUlpueWNrZUtEMFZLRDJpNWhzbnVCdHVvVFE3aDUwMHI4QW9LdnhZUGvSAfcBQVVfeXFMT1NNeTNpNXZDUTlUTlJZRzhnb3RvQkM1YjVwU0tsdC1nbnYwN0c2Uk53aWF3b080SDlKeVlSbUM0dXdzOFk0Zm9DeDFNQTJhUEtMRG1FTHZtUlh5c3pyRG9ZWURleV82ejV4Uk1lb3VrUkQyakt1LUFwbE5rZU0wVGRhX2ZvV3BBSnRKZTI5LWh5Y1JYelJnR3d6NjQ1SUdETmdEMjJUb19fVlI1NzhZUy1TNWdLQjNVTDJLQWFsU0dQOUU1X0tWUC1tTTlzbVNMOXNEeG43dTRDWW9NS0R5MmV4aGlIbk5PZXp4QWxoVWVIRzBTSGZxSQ",
+        "source": "The Daily Jagran"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaXZ1NDAzX25oNS1rLV9RT2s0X3FnTDU0WTltT1BOeS1sZHJnZHJ6S3FSUlZzTHN2d25Nbmg3Rkk2NTlPSThVYXlDM0d4bm52YmttMnR0WUZ5N0dBSXRyMENDQktPYWZSYTZuU2dCWUlPbkRnS0JmamJmQmYtVFFlR1NzNXlYSTlfV0RWNVZoYXQ4ajdwSWc2UkMwYnNPbktaeUttSHk0V0hETkZsTWdMNXFnWTV1OWRnaFZZaTlVaXhCb0docndrUlpueWNrZUtEMFZLRDJpNWhzbnVCdHVvVFE3aDUwMHI4QW9LdnhZUGvSAfcBQVVfeXFMT1NNeTNpNXZDUTlUTlJZRzhnb3RvQkM1YjVwU0tsdC1nbnYwN0c2Uk53aWF3b080SDlKeVlSbUM0dXdzOFk0Zm9DeDFNQTJhUEtMRG1FTHZtUlh5c3pyRG9ZWURleV82ejV4Uk1lb3VrUkQyakt1LUFwbE5rZU0wVGRhX2ZvV3BBSnRKZTI5LWh5Y1JYelJnR3d6NjQ1SUdETmdEMjJUb19fVlI1NzhZUy1TNWdLQjNVTDJLQWFsU0dQOUU1X0tWUC1tTTlzbVNMOXNEeG43dTRDWW9NS0R5MmV4aGlIbk5PZXp4QWxoVWVIRzBTSGZxSQ",
+          "title": "Chennai Marathon Traffic Advisory: Diversions, Special Metro Services Announced On Jan 3; Check Routes, Train Timings",
+          "source": "The Daily Jagran",
+          "publishedAt": 1798893600000
+        }
+      ],
+      "lineageIds": [
+        "civic-82af24842ec4f51dc15fa3c4"
+      ]
+    },
+    {
+      "id": "civic-9a47a0eb5f0ce4d041e9045c",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas",
+      "description": "Chennai Marathon on Jan 3: Traffic diversions across key areas DT Next",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1N3WFBVUkp3Yi1ETmRiTnpXM0pGQjhQQUR4ZnhxU0JkR2dqMUhzdXRsbUdvM05zQjVmajl6NDkxeEZkRTI2NEJ1d09KdGx6aW9DcHctSms3d2ZZc2VzVTc0bUNId1hoYUlqS1VuUDdBcFpkb0lVUnNReGlud2JWMUQtSmhEaFJDdktmUVU2VFh4OHR1aUFhazlLY0w",
+      "source": "DT Next",
+      "publishedAt": 1798822081000,
+      "firstSeenAt": 1798823977372,
+      "lastSeenAt": 1798884958695,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1N3WFBVUkp3Yi1ETmRiTnpXM0pGQjhQQUR4ZnhxU0JkR2dqMUhzdXRsbUdvM05zQjVmajl6NDkxeEZkRTI2NEJ1d09KdGx6aW9DcHctSms3d2ZZc2VzVTc0bUNId1hoYUlqS1VuUDdBcFpkb0lVUnNReGlud2JWMUQtSmhEaFJDdktmUVU2VFh4OHR1aUFhazlLY0w",
+        "source": "DT Next"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1N3WFBVUkp3Yi1ETmRiTnpXM0pGQjhQQUR4ZnhxU0JkR2dqMUhzdXRsbUdvM05zQjVmajl6NDkxeEZkRTI2NEJ1d09KdGx6aW9DcHctSms3d2ZZc2VzVTc0bUNId1hoYUlqS1VuUDdBcFpkb0lVUnNReGlud2JWMUQtSmhEaFJDdktmUVU2VFh4OHR1aUFhazlLY0w",
+          "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas",
+          "source": "DT Next",
+          "publishedAt": 1798822081000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1N3WFBVUkp3Yi1ETmRiTnpXM0pGQjhQQUR4ZnhxU0JkR2dqMUhzdXRsbUdvM05zQjVmajl6NDkxeEZkRTI2NEJ1d09KdGx6aW9DcHctSms3d2ZZc2VzVTc0bUNId1hoYUlqS1VuUDdBcFpkb0lVUnNReGlud2JWMUQtSmhEaFJDdktmUVU2VFh4OHR1aUFhazlLY0zSAaoBQVVfeXFMUDkwZFdXUmxrUWUwak5DdlhHZVFUbU8xc2xtbWRKc0tTVWVUVkZxTmhROEFBSV9hS200LVRRNlVjY3Bac1p6bTdRUnpNNXJzNHYwcXVNM1JGcS1GLVBEbS03ZlFrNlNaZHVHZk56dXlWRlN2NGt4cEJBN2VySXMzVG5CdlFBNENoRFhjYmIwUDhHejZZajBnLW16N0dISGkxNlI0Tl9ZQXBTa1E",
+          "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas - DT Next",
+          "source": "DT Next",
+          "publishedAt": 1798822081000
+        }
+      ],
+      "lineageIds": [
+        "civic-9a47a0eb5f0ce4d041e9045c",
+        "civic-611463cea141b6c5ab5c119d"
+      ]
+    },
+    {
+      "id": "civic-e653718b72727e37433d94b2",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai marathon on January 3: Police announce road closures and alternative routes - Chennai Patrika",
+      "description": "Chennai marathon on January 3: Police announce road closures and alternative routes Chennai Patrika",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZW9pUklzRl9ScVl3M240dVJrSDk5NHBBVXJwV0N6d2tpRHhqMU5HNkF4MmoyUXMybXNndTV5M19ETWM0cmVBYjFSSDJrWkpXekZXcmVhdlNWdUNXOTV4UVcyMm9QTHllMW4xM3BWMnF6aUpfNHBzMVJYWEtMWW5EeHY3a1BQa0ZoUVFYUEdLQXBlcF85X3pMelZqcDA2RGxLVG03a3VIdk5FWXQ2eDFGbU5PQU4",
+      "source": "Chennai Patrika",
+      "publishedAt": 1798879453000,
+      "firstSeenAt": 1798896603331,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZW9pUklzRl9ScVl3M240dVJrSDk5NHBBVXJwV0N6d2tpRHhqMU5HNkF4MmoyUXMybXNndTV5M19ETWM0cmVBYjFSSDJrWkpXekZXcmVhdlNWdUNXOTV4UVcyMm9QTHllMW4xM3BWMnF6aUpfNHBzMVJYWEtMWW5EeHY3a1BQa0ZoUVFYUEdLQXBlcF85X3pMelZqcDA2RGxLVG03a3VIdk5FWXQ2eDFGbU5PQU4",
+        "source": "Chennai Patrika"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZW9pUklzRl9ScVl3M240dVJrSDk5NHBBVXJwV0N6d2tpRHhqMU5HNkF4MmoyUXMybXNndTV5M19ETWM0cmVBYjFSSDJrWkpXekZXcmVhdlNWdUNXOTV4UVcyMm9QTHllMW4xM3BWMnF6aUpfNHBzMVJYWEtMWW5EeHY3a1BQa0ZoUVFYUEdLQXBlcF85X3pMelZqcDA2RGxLVG03a3VIdk5FWXQ2eDFGbU5PQU4",
+          "title": "Chennai marathon on January 3: Police announce road closures and alternative routes - Chennai Patrika",
+          "source": "Chennai Patrika",
+          "publishedAt": 1798879453000
+        }
+      ],
+      "lineageIds": [
+        "civic-e653718b72727e37433d94b2"
+      ]
+    },
+    {
+      "id": "civic-f0d6ff9d4371d80aef47f98f",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Marathon Traffic Diversions Set for January 3 - Urban Acres",
+      "description": "Chennai Marathon Traffic Diversions Set for January 3 Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Welh4bmpzN3VEdmRDdzVkUFRkSEN4ZjVRYnU0RFhPS3dPTThBRW1OV1dBZkR2X2MxZjZVSkVyMHc2QV9ReWIwMDRfeklWa25mQUQwZkNTQ2l3aVNZdTBxeEZEbWlhMjA0aFVBcmN0ZEY3SXliVnBrNQ",
+      "source": "Urban Acres",
+      "publishedAt": 1798824882000,
+      "firstSeenAt": 1798827446945,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Welh4bmpzN3VEdmRDdzVkUFRkSEN4ZjVRYnU0RFhPS3dPTThBRW1OV1dBZkR2X2MxZjZVSkVyMHc2QV9ReWIwMDRfeklWa25mQUQwZkNTQ2l3aVNZdTBxeEZEbWlhMjA0aFVBcmN0ZEY3SXliVnBrNQ",
+        "source": "Urban Acres"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Welh4bmpzN3VEdmRDdzVkUFRkSEN4ZjVRYnU0RFhPS3dPTThBRW1OV1dBZkR2X2MxZjZVSkVyMHc2QV9ReWIwMDRfeklWa25mQUQwZkNTQ2l3aVNZdTBxeEZEbWlhMjA0aFVBcmN0ZEY3SXliVnBrNQ",
+          "title": "Chennai Marathon Traffic Diversions Set for January 3 - Urban Acres",
+          "source": "Urban Acres",
+          "publishedAt": 1798824882000
+        }
+      ],
+      "lineageIds": [
+        "civic-f0d6ff9d4371d80aef47f98f"
+      ]
+    },
+    {
+      "id": "civic-f8b9b4c95c8244eb8f60d86f",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai marathon on Jan 3 Traffic diversions on key roads",
+      "description": "Chennai marathon on Jan 3 Traffic diversions on key roads News Today",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWtBNnZtUE5Od3RJRjZiUnBxaVBEX0hsY2c1TnV4RE9WY2hKMFZ3bEhVZmRXY2E4NHhwSTRLeklPeWNKSW50WGk3dWxqX3U2clJiZG9VS3UtN0IyazBoQ1M1U2JodWc0WUFtNC1sb2wyeVpBYU1IZEtMbGVpWmxWMDNpRHp3Rlp1VWZ5WGpKS3Jsd2NKVzEwWmh3",
+      "source": "News Today",
+      "publishedAt": 1798881826000,
+      "firstSeenAt": 1798869491686,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798914600000,
+          "endAt": 1799001000000,
+          "precision": "day",
+          "label": "2027-01-03"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWtBNnZtUE5Od3RJRjZiUnBxaVBEX0hsY2c1TnV4RE9WY2hKMFZ3bEhVZmRXY2E4NHhwSTRLeklPeWNKSW50WGk3dWxqX3U2clJiZG9VS3UtN0IyazBoQ1M1U2JodWc0WUFtNC1sb2wyeVpBYU1IZEtMbGVpWmxWMDNpRHp3Rlp1VWZ5WGpKS3Jsd2NKVzEwWmh3",
+        "source": "News Today"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799001000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWtBNnZtUE5Od3RJRjZiUnBxaVBEX0hsY2c1TnV4RE9WY2hKMFZ3bEhVZmRXY2E4NHhwSTRLeklPeWNKSW50WGk3dWxqX3U2clJiZG9VS3UtN0IyazBoQ1M1U2JodWc0WUFtNC1sb2wyeVpBYU1IZEtMbGVpWmxWMDNpRHp3Rlp1VWZ5WGpKS3Jsd2NKVzEwWmh3",
+          "title": "Chennai marathon on Jan 3 Traffic diversions on key roads",
+          "source": "News Today",
+          "publishedAt": 1798881826000
+        }
+      ],
+      "lineageIds": [
+        "civic-f8b9b4c95c8244eb8f60d86f"
+      ]
+    },
+    {
+      "id": "civic-25f75be03ca7bbb289da50db",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Marathon | சென்னை மாரத்தான்: காமராஜர் சாலை முதல் ECR வரை போக்குவரத்து மாற்றம்.. மாற்றுப் பாதைகள் விவரம்! - Times Now Tamil",
+      "description": "Chennai Marathon | சென்னை மாரத்தான்: காமராஜர் சாலை முதல் ECR வரை போக்குவரத்து மாற்றம்.. மாற்றுப் பாதைகள் விவரம்! Times Now Tamil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUlMX3prYkx5cV8zd1B2YzYwNDVrQTl0UHVXdWRrZTJEMXZwNEs0NnJEVVhDZmZKQld5aWhFdWRjSUpSVnZqYUJWU19nVXJIZEFHejZCVUJGSl9VT2ZpanByb2N4T2U2eUFDVTlLcUg4RS14UDYyYXg5WVV5OHBUbXFrY3VoMVUza3hxRlAzX0FCMzZtbmRlQUlmVHhUckpqX0hzd0EzWnVicVpCa3JZdXZYZlUyR010TS02TTJIR28",
+      "source": "Times Now Tamil",
+      "publishedAt": 1798876089000,
+      "firstSeenAt": 1798878627017,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai",
+        "சென்னை",
+        "ECR"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799005689000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUlMX3prYkx5cV8zd1B2YzYwNDVrQTl0UHVXdWRrZTJEMXZwNEs0NnJEVVhDZmZKQld5aWhFdWRjSUpSVnZqYUJWU19nVXJIZEFHejZCVUJGSl9VT2ZpanByb2N4T2U2eUFDVTlLcUg4RS14UDYyYXg5WVV5OHBUbXFrY3VoMVUza3hxRlAzX0FCMzZtbmRlQUlmVHhUckpqX0hzd0EzWnVicVpCa3JZdXZYZlUyR010TS02TTJIR28",
+          "title": "Chennai Marathon | சென்னை மாரத்தான்: காமராஜர் சாலை முதல் ECR வரை போக்குவரத்து மாற்றம்.. மாற்றுப் பாதைகள் விவரம்! - Times Now Tamil",
+          "source": "Times Now Tamil",
+          "publishedAt": 1798876089000
+        }
+      ],
+      "lineageIds": [
+        "civic-25f75be03ca7bbb289da50db"
+      ]
+    },
+    {
+      "id": "civic-9488a98b08358c8b9fdc6c86",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced,Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced, Chennai - LiveChennai",
+      "description": "Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced,Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced, Chennai LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EaXlfa1U2WFQ3MXMzRUk2bkdudFdrNEdyOVdNMG1HLTRGV0ZvSnRUYmE2YXNBQmZoTUgtS3hNTEp2d0MtV1dhRC1xX1EzelB4YjJncy1VYjd6RmVSSWM0ZVlkUGRrbjFoeTRYU1ROcw",
+      "source": "LiveChennai",
+      "publishedAt": 1798688967000,
+      "firstSeenAt": 1798701445781,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": "9a0fc2e1bfbf981d2bfe7872",
+      "relatedEventStartAt": 1798878600000,
+      "expiresAt": 1799293767000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EaXlfa1U2WFQ3MXMzRUk2bkdudFdrNEdyOVdNMG1HLTRGV0ZvSnRUYmE2YXNBQmZoTUgtS3hNTEp2d0MtV1dhRC1xX1EzelB4YjJncy1VYjd6RmVSSWM0ZVlkUGRrbjFoeTRYU1ROcw",
+          "title": "Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced,Chennai New Year 2027 Traffic Restrictions: Marina Beach, Besant Nagar Road Closures and Major Diversions Announced, Chennai - LiveChennai",
+          "source": "LiveChennai",
+          "publishedAt": 1798688967000
+        }
+      ],
+      "lineageIds": [
+        "civic-9488a98b08358c8b9fdc6c86"
+      ]
+    },
+    {
+      "id": "civic-73a80102beff807a39868a72",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Traffic Diversion | சென்னையில் 2 முக்கிய சாலைகளில் போக்குவரத்து மாற்றம்.. ஜனவரி 7 வரை மாற்றுப் பாதைகள் அறிவிப்பு! - Times Now Tamil",
+      "description": "Chennai Traffic Diversion | சென்னையில் 2 முக்கிய சாலைகளில் போக்குவரத்து மாற்றம்.. ஜனவரி 7 வரை மாற்றுப் பாதைகள் அறிவிப்பு! Times Now Tamil",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXNFckkwZzNVYTdveVdPWXAwN1kwTzZvcGFIaFRHY3R6T1dKZ1JvXzI5dkdhd1NKcmw2ZXkxeHFLWUQ5ZHRINDZFNzRQNUxDRkJ5OTY3Wm9wSzZJRWRjYVhBeVFONTdrc0kxd0NPNTNac1lycm5rcFRoRzJEMVJEVlNRbVlld0ozVzVTSkhzc1dsRTNoVG5zMFZ2MlQ5cVBweFhWcEdFQXhpZ1JJZ2s0T0NYRTZEQ3NwWWc",
+      "source": "Times Now Tamil",
+      "publishedAt": 1798900234000,
+      "firstSeenAt": 1798904164866,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai",
+        "சென்னை"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1799260200000,
+          "endAt": 1799346600000,
+          "precision": "day",
+          "label": "2027-01-07"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXNFckkwZzNVYTdveVdPWXAwN1kwTzZvcGFIaFRHY3R6T1dKZ1JvXzI5dkdhd1NKcmw2ZXkxeHFLWUQ5ZHRINDZFNzRQNUxDRkJ5OTY3Wm9wSzZJRWRjYVhBeVFONTdrc0kxd0NPNTNac1lycm5rcFRoRzJEMVJEVlNRbVlld0ozVzVTSkhzc1dsRTNoVG5zMFZ2MlQ5cVBweFhWcEdFQXhpZ1JJZ2s0T0NYRTZEQ3NwWWc",
+        "source": "Times Now Tamil"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799346600000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXNFckkwZzNVYTdveVdPWXAwN1kwTzZvcGFIaFRHY3R6T1dKZ1JvXzI5dkdhd1NKcmw2ZXkxeHFLWUQ5ZHRINDZFNzRQNUxDRkJ5OTY3Wm9wSzZJRWRjYVhBeVFONTdrc0kxd0NPNTNac1lycm5rcFRoRzJEMVJEVlNRbVlld0ozVzVTSkhzc1dsRTNoVG5zMFZ2MlQ5cVBweFhWcEdFQXhpZ1JJZ2s0T0NYRTZEQ3NwWWc",
+          "title": "Chennai Traffic Diversion | சென்னையில் 2 முக்கிய சாலைகளில் போக்குவரத்து மாற்றம்.. ஜனவரி 7 வரை மாற்றுப் பாதைகள் அறிவிப்பு! - Times Now Tamil",
+          "source": "Times Now Tamil",
+          "publishedAt": 1798900234000
+        }
+      ],
+      "lineageIds": [
+        "civic-73a80102beff807a39868a72"
+      ]
+    },
+    {
+      "id": "civic-6d21c9365ae7df78acda216d",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "weather",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Rain Alert: Heavy Rain Likely Until October 25 as Low-Pressure System Moves North",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56d0w1VUNhSXc5T3VGbHRua1NXUXNscnFSWFBsa2ZjS3FKMGRZY0V2T2F2QWp3Z2lJN2Q3WGljR1paa0pWUTU0a2hvY0tmYk9Rd0VXdUpWdjRnR2NoRnFPQUdNakVDVF9nTjljTWRzRXZ0TXg1VE56eXB3",
+      "source": "LiveChennai",
+      "publishedAt": 1798874739000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1824402600000,
+          "endAt": 1824489000000,
+          "precision": "day",
+          "label": "2027-10-25"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56d0w1VUNhSXc5T3VGbHRua1NXUXNscnFSWFBsa2ZjS3FKMGRZY0V2T2F2QWp3Z2lJN2Q3WGljR1paa0pWUTU0a2hvY0tmYk9Rd0VXdUpWdjRnR2NoRnFPQUdNakVDVF9nTjljTWRzRXZ0TXg1VE56eXB3",
+        "source": "LiveChennai"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1824489000000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56d0w1VUNhSXc5T3VGbHRua1NXUXNscnFSWFBsa2ZjS3FKMGRZY0V2T2F2QWp3Z2lJN2Q3WGljR1paa0pWUTU0a2hvY0tmYk9Rd0VXdUpWdjRnR2NoRnFPQUdNakVDVF9nTjljTWRzRXZ0TXg1VE56eXB3",
+          "title": "Chennai Rain Alert: Heavy Rain Likely Until October 25 as Low-Pressure System Moves North",
+          "source": "LiveChennai",
+          "publishedAt": 1798874739000
+        }
+      ],
+      "lineageIds": [
+        "civic-6d21c9365ae7df78acda216d"
+      ]
+    },
+    {
+      "id": "civic-eca6a33587116eb08db87e3d",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "weather",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Tamil Nadu Weather Alert: Heavy Rain Expected in Southern Districts Until November 10; Light Rain Forecast for Chennai,Tamil Nadu Weather Alert: Heavy Rain Expected in Southern Districts Until November 10; Light Rain Forecast for Chennai, Tamil Nadu",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sN1FDQ3Z3YXhjUHZxWXNIM2pWRnZVNGQ0Q1FIczBDMGdDcVhFNV9VYmZvcEJJbEh3R0llS012UGd4UWJ6NkJZNXpuQVBmQXpIdWpHYV91Q194MGM0LS1IdlZjY2U1VDFSRmtNTWZRUzFKSGc",
+      "source": "LiveChennai",
+      "publishedAt": 1798866667000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1825785000000,
+          "endAt": 1825871400000,
+          "precision": "day",
+          "label": "2027-11-10"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sN1FDQ3Z3YXhjUHZxWXNIM2pWRnZVNGQ0Q1FIczBDMGdDcVhFNV9VYmZvcEJJbEh3R0llS012UGd4UWJ6NkJZNXpuQVBmQXpIdWpHYV91Q194MGM0LS1IdlZjY2U1VDFSRmtNTWZRUzFKSGc",
+        "source": "LiveChennai"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1825871400000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sN1FDQ3Z3YXhjUHZxWXNIM2pWRnZVNGQ0Q1FIczBDMGdDcVhFNV9VYmZvcEJJbEh3R0llS012UGd4UWJ6NkJZNXpuQVBmQXpIdWpHYV91Q194MGM0LS1IdlZjY2U1VDFSRmtNTWZRUzFKSGc",
+          "title": "Tamil Nadu Weather Alert: Heavy Rain Expected in Southern Districts Until November 10; Light Rain Forecast for Chennai,Tamil Nadu Weather Alert: Heavy Rain Expected in Southern Districts Until November 10; Light Rain Forecast for Chennai, Tamil Nadu",
+          "source": "LiveChennai",
+          "publishedAt": 1798866667000
+        }
+      ],
+      "lineageIds": [
+        "civic-eca6a33587116eb08db87e3d"
+      ]
+    },
+    {
+      "id": "civic-a86464da547d1c3d0ff73e03",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "road",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Traffic Diversion in Adambakkam for 5 Days from November 11 - LiveChennai",
+      "description": "Chennai Traffic Diversion in Adambakkam for 5 Days from November 11 LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TUWR4ejhYR0E1QkJ6ZHd0RmQ4RXktb01QZjJFN0ozR09tc1BIOE9tSkJCcDRiZWtuVEEzb05pTWpmYW9aQkI3ZnVrV0N0dVNNYXFNbko3TENoaUFwMlMtSDhIUnQtVVZUdlBKRFBBT3hhdHM",
+      "source": "LiveChennai",
+      "publishedAt": 1798879330000,
+      "firstSeenAt": 1798896603331,
+      "lastSeenAt": 1798904164866,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1825871400000,
+          "endAt": 1825957800000,
+          "precision": "day",
+          "label": "2027-11-11"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TUWR4ejhYR0E1QkJ6ZHd0RmQ4RXktb01QZjJFN0ozR09tc1BIOE9tSkJCcDRiZWtuVEEzb05pTWpmYW9aQkI3ZnVrV0N0dVNNYXFNbko3TENoaUFwMlMtSDhIUnQtVVZUdlBKRFBBT3hhdHM",
+        "source": "LiveChennai"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1825957800000,
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TUWR4ejhYR0E1QkJ6ZHd0RmQ4RXktb01QZjJFN0ozR09tc1BIOE9tSkJCcDRiZWtuVEEzb05pTWpmYW9aQkI3ZnVrV0N0dVNNYXFNbko3TENoaUFwMlMtSDhIUnQtVVZUdlBKRFBBT3hhdHM",
+          "title": "Chennai Traffic Diversion in Adambakkam for 5 Days from November 11 - LiveChennai",
+          "source": "LiveChennai",
+          "publishedAt": 1798879330000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xb1hzMjFzY0s4NVY4YzYtQXVfY0RmQjAxUkd2NzJubUtRZ056R1lfd0w5Zl9SQl84R3hONTF4T0NpakFwVnZBX09TZkRRWTlJS1doS0xPaFVKX1ZrTmVxVmdpNzBUUUQ0LXhwY3Z1WjNYMkl1eWFZdjQ5dw",
+          "title": "Chennai Traffic Diversion in Adambakkam for 5 Days from November 11 - LiveChennai",
+          "source": "LiveChennai",
+          "publishedAt": 1798859726000
+        }
+      ],
+      "lineageIds": [
+        "civic-a86464da547d1c3d0ff73e03",
+        "civic-c5ab193eaf12a604580e848b"
+      ]
+    },
+    {
+      "id": "civic-40b632ae9237fd2453424d2b",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "lifecycleIntent": "updated",
+      "referenceDates": [
+        "2027-01-02"
+      ],
+      "sourceOccurrenceId": null,
+      "title": "Chennai flights to Dubai, Abu Dhabi, Doha, Kuwait, Sharjah delayed or cancelled amid Middle East airspace restrictions after US strikes on Iran; Emirates Dubai flight moved to 2pm, IndiGo Dubai arrival cancelled; check flight status",
+      "description": "Flight operations between Chennai and Gulf destinations including Dubai, Abu Dhabi, Doha, Kuwait and Sharjah were disrupted on Saturday after fresh US and Israeli strikes on Iran. The UAE temporarily imposed partial airspace restrictions. Emirates' Dubai flight was pushed to 2pm and IndiGo's Dubai arrival was cancelled. Air India and IndiGo asked passengers to check flight status before leaving for airports.",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-flights-to-dubai-abu-dhabi-doha-kuwait-sharjah-delayed-or-cancelled-amid-middle-east-airspace-restrictions-after-us-strikes-on-iran-emirates-dubai-flight-moved-to-2pm-indigo-dubai-arrival-cancelled-check-flight-status/articleshow/137241977.cms",
+      "source": "toi",
+      "publishedAt": 1798873962000,
+      "firstSeenAt": 1798878627017,
+      "lastSeenAt": 1798907874967,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798828200000,
+          "endAt": 1798914600000,
+          "precision": "day",
+          "label": "2027-01-02"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-flights-to-dubai-abu-dhabi-doha-kuwait-sharjah-delayed-or-cancelled-amid-middle-east-airspace-restrictions-after-us-strikes-on-iran-emirates-dubai-flight-moved-to-2pm-indigo-dubai-arrival-cancelled-check-flight-status/articleshow/137241977.cms",
+        "source": "toi"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798914600000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-flights-to-dubai-abu-dhabi-doha-kuwait-sharjah-delayed-or-cancelled-amid-middle-east-airspace-restrictions-after-us-strikes-on-iran-emirates-dubai-flight-moved-to-2pm-indigo-dubai-arrival-cancelled-check-flight-status/articleshow/137241977.cms",
+          "title": "Chennai flights to Dubai, Abu Dhabi, Doha, Kuwait, Sharjah delayed or cancelled amid Middle East airspace restrictions after US strikes on Iran; Emirates Dubai flight moved to 2pm, IndiGo Dubai arrival cancelled; check flight status",
+          "source": "toi",
+          "publishedAt": 1798873962000
+        }
+      ],
+      "lineageIds": [
+        "civic-40b632ae9237fd2453424d2b"
+      ]
+    },
+    {
+      "id": "civic-dffafd8ab31f04395079af98",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Fourteen flights were cancelled at Chennai International Airport today due to rising West Asia tensions.",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XMHNpMWNfc2Z1R3RzeGtkcWd2b0Z4X1Z1U285eXl0eDVHczdwOEtYdC1ta2NYMk0tcGdTa1NlamJLQ0JSUTBIRkxldGpoMVg5YnZv",
+      "source": "Erithazhal News",
+      "publishedAt": 1798878225000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [
+        {
+          "startAt": 1798828200000,
+          "endAt": 1798914600000,
+          "precision": "day",
+          "label": "2027-01-02"
+        }
+      ],
+      "scheduleSource": {
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XMHNpMWNfc2Z1R3RzeGtkcWd2b0Z4X1Z1U285eXl0eDVHczdwOEtYdC1ta2NYMk0tcGdTa1NlamJLQ0JSUTBIRkxldGpoMVg5YnZv",
+        "source": "Erithazhal News"
+      },
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798914600000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XMHNpMWNfc2Z1R3RzeGtkcWd2b0Z4X1Z1U285eXl0eDVHczdwOEtYdC1ta2NYMk0tcGdTa1NlamJLQ0JSUTBIRkxldGpoMVg5YnZv",
+          "title": "Fourteen flights were cancelled at Chennai International Airport today due to rising West Asia tensions.",
+          "source": "Erithazhal News",
+          "publishedAt": 1798878225000
+        }
+      ],
+      "lineageIds": [
+        "civic-dffafd8ab31f04395079af98"
+      ]
+    },
+    {
+      "id": "civic-b95a7bc94d6ca9e02dd0f8d0",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Cyclone Murasu: 4 Flights to Vijayawada and Rajahmundry Cancelled at Chennai Airport",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UVTJhdlZLaWVNVkRBREhNMzdRdFVfeW9STUFsSDhRN2dJMUFuRlNwRnpXczFYOTVWQ2JFaVNKYWM4NjhvSGxlaTV4aDlEUU1waHdkVnJDN0lNbjlUZnpjengzYkJyczR5WGEyRkVYYTloWm92VTNaMnRR",
+      "source": "LiveChennai",
+      "publishedAt": 1798841801000,
+      "firstSeenAt": 1798841887544,
+      "lastSeenAt": 1798884958695,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798971401000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRLThzOE1WQ2NkamFndWNvQXNQZG9CTVZUck9weDBHQ21VaDlud3N4cFdfdlJTYTk3X2NUTzZlOVRnRV9Qb1J0bndsUHE4RVVpMFRIU2NUdUJja25PRHlKZVBjdm5VOUhNWURRdU93ZktnR2dqQlpjZ21nVQ",
+          "title": "Cyclone Murasu: 4 Flights to Vijayawada and Rajahmundry Cancelled at Chennai Airport",
+          "source": "LiveChennai",
+          "publishedAt": 1798803912000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UVTJhdlZLaWVNVkRBREhNMzdRdFVfeW9STUFsSDhRN2dJMUFuRlNwRnpXczFYOTVWQ2JFaVNKYWM4NjhvSGxlaTV4aDlEUU1waHdkVnJDN0lNbjlUZnpjengzYkJyczR5WGEyRkVYYTloWm92VTNaMnRR",
+          "title": "Cyclone Murasu: 4 Flights to Vijayawada and Rajahmundry Cancelled at Chennai Airport",
+          "source": "LiveChennai",
+          "publishedAt": 1798841801000
+        }
+      ],
+      "lineageIds": [
+        "civic-b95a7bc94d6ca9e02dd0f8d0",
+        "civic-4f6632139d61039d6412461b"
+      ]
+    },
+    {
+      "id": "civic-c85d91007ca079a123ff1645",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "IndiGo Cancels 38 Flights in Chennai Amid Microsoft Service Outage: Passengers Face Disruption",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55SkxXRzN2YkpnbERPNHNINks2aHI0b1V6ODBKZE1JX3RsaTdsdmV1VE42LTVjQ2gyb2l2WWlIeFJ6T1JZZlliaEQyaGMzTVBFcGdtNlFkd3JzZDA5X0VRengxYWRrS2U3VmlIVDFPSEMxWWxFT2M4",
+      "source": "LiveChennai",
+      "publishedAt": 1798846651000,
+      "firstSeenAt": 1798861792607,
+      "lastSeenAt": 1798884958695,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1798976251000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55SkxXRzN2YkpnbERPNHNINks2aHI0b1V6ODBKZE1JX3RsaTdsdmV1VE42LTVjQ2gyb2l2WWlIeFJ6T1JZZlliaEQyaGMzTVBFcGdtNlFkd3JzZDA5X0VRengxYWRrS2U3VmlIVDFPSEMxWWxFT2M4",
+          "title": "IndiGo Cancels 38 Flights in Chennai Amid Microsoft Service Outage: Passengers Face Disruption",
+          "source": "LiveChennai",
+          "publishedAt": 1798846651000
+        }
+      ],
+      "lineageIds": [
+        "civic-c85d91007ca079a123ff1645"
+      ]
+    },
+    {
+      "id": "civic-dc5e0c906416d7582a95541e",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai flights to Dubai, Abu Dhabi, Doha, Kuwait, Sharjah delayed or cancelled amid Middle East airspace",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPWkZqaThtUDRjYXNyMWpzTEhpZkVSWG9HUURwVzZlZWhBcVphVDNYZ05NOUFhcm5NTHhTSWk3OXM4UGcwVUhhR0liVDVEQVY5blIwYjVBMW5oV1k3LU9iUzBMRWpGQUxtcWJNU3Ffb20yTHZXNXdzRDd6dDZVZThzYlRnUC13bzNackpOSHltU25UMXUzbG1SYU4tQkF0Z242UnBsdGNfS09BTTZ0ek81Wm44OXdWYXFSdWc4Z29BSW9Mc1BTNVRONnlacExhdGdpZHNMQS1YNDNDSmlzbGhtY2x4VXUxa2JjVDRYUmp5RWpVU2Jya3laTzEtenBYM2tSVEdDUUVpWVRuSFVpM2xFRDU4bFVhV19nYkFiSHdwdHdla2h4VkhQMmtRUWw3OTZURUlFd3lacndMZjhQSHRFWGtQUVI1VldPRXhvNl91VlgweTFnTHhBd19NS21NbHhfRkVZTFV0QzZhSWZkRk5UaGQ2YXF5cXFjLTgxYUVkUFR2QklfNkhva0F0U3BReE9vRlR3VTZzNjJ3dTROcEZ5bTdHM21BMzU3X2JObdIBsgNBVV95cUxOUDRXajBkU2QxUjkxVVRCR1BEa21vR2w3c2d1QWo1dGxrTWFWcDg5TlFTRTJyMEJaNDZoV0J6d1JtTFl0ZnBCczJMNElmYW9XODBxeGUtSW5HNjNyc2d4RmZMTUpHcVhWT1hwb2o5TEhiYmE5NW5MMEVvS0ZfLVVGOXNiRFBWck4weG9LT05BdGNiZ0dUY3lHN3ZXcUpLeXJmQVpSZC1VY0NpNDRrcXlYcWg4TnNqNzVzTVFmQmZFSU1PZThVaUpIVllHY2dCM0k3VnA2dUNSRk05UEFCQTdFNmdLZ1hZV3hrYnJick54a0RPM2Yxa29VQmhzYzdYUTUzM1VjSGxuMFp4SERSTmdBVGZIZGsyMGhtMlItUEVoZXZUS2tKOWdVTTNvQWVCMjRqNEVCN0tiT1JUZXNYNE5uZ3R6VFpyOVhUcnFPZ19tQkVyYjQxclIteEMwWWN3MTlOOXNrd3VRRW5WVUZPaER1YW5zVG1qVzJORFI2ZzVmakJZVVZ0M3IxdVpSNEctX3lZa3I0eFJQelRRTlNsN19ZSjhzd2IzWmlsckt2dXNmTkFkZw",
+      "source": "The Times of India",
+      "publishedAt": 1798873920000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799003520000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPWkZqaThtUDRjYXNyMWpzTEhpZkVSWG9HUURwVzZlZWhBcVphVDNYZ05NOUFhcm5NTHhTSWk3OXM4UGcwVUhhR0liVDVEQVY5blIwYjVBMW5oV1k3LU9iUzBMRWpGQUxtcWJNU3Ffb20yTHZXNXdzRDd6dDZVZThzYlRnUC13bzNackpOSHltU25UMXUzbG1SYU4tQkF0Z242UnBsdGNfS09BTTZ0ek81Wm44OXdWYXFSdWc4Z29BSW9Mc1BTNVRONnlacExhdGdpZHNMQS1YNDNDSmlzbGhtY2x4VXUxa2JjVDRYUmp5RWpVU2Jya3laTzEtenBYM2tSVEdDUUVpWVRuSFVpM2xFRDU4bFVhV19nYkFiSHdwdHdla2h4VkhQMmtRUWw3OTZURUlFd3lacndMZjhQSHRFWGtQUVI1VldPRXhvNl91VlgweTFnTHhBd19NS21NbHhfRkVZTFV0QzZhSWZkRk5UaGQ2YXF5cXFjLTgxYUVkUFR2QklfNkhva0F0U3BReE9vRlR3VTZzNjJ3dTROcEZ5bTdHM21BMzU3X2JObdIBsgNBVV95cUxOUDRXajBkU2QxUjkxVVRCR1BEa21vR2w3c2d1QWo1dGxrTWFWcDg5TlFTRTJyMEJaNDZoV0J6d1JtTFl0ZnBCczJMNElmYW9XODBxeGUtSW5HNjNyc2d4RmZMTUpHcVhWT1hwb2o5TEhiYmE5NW5MMEVvS0ZfLVVGOXNiRFBWck4weG9LT05BdGNiZ0dUY3lHN3ZXcUpLeXJmQVpSZC1VY0NpNDRrcXlYcWg4TnNqNzVzTVFmQmZFSU1PZThVaUpIVllHY2dCM0k3VnA2dUNSRk05UEFCQTdFNmdLZ1hZV3hrYnJick54a0RPM2Yxa29VQmhzYzdYUTUzM1VjSGxuMFp4SERSTmdBVGZIZGsyMGhtMlItUEVoZXZUS2tKOWdVTTNvQWVCMjRqNEVCN0tiT1JUZXNYNE5uZ3R6VFpyOVhUcnFPZ19tQkVyYjQxclIteEMwWWN3MTlOOXNrd3VRRW5WVUZPaER1YW5zVG1qVzJORFI2ZzVmakJZVVZ0M3IxdVpSNEctX3lZa3I0eFJQelRRTlNsN19ZSjhzd2IzWmlsckt2dXNmTkFkZw",
+          "title": "Chennai flights to Dubai, Abu Dhabi, Doha, Kuwait, Sharjah delayed or cancelled amid Middle East airspace",
+          "source": "The Times of India",
+          "publishedAt": 1798873920000
+        }
+      ],
+      "lineageIds": [
+        "civic-dc5e0c906416d7582a95541e"
+      ]
+    },
+    {
+      "id": "civic-c0ad29739039e10608faed99",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Flight Cancellations: 14 Services Hit by Tensions",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JN0JOQUVjNUp4NFJGS0JqQUxhWVYzOVJYRUNkdk55LVhTd3JIUTl0d2dwYlotcEFYNGJETlVUbjNrNmVwRTlGYnJOMWp2VUFMcGM0em9VdjlHcW9BYkFDWUpZclR5LUljSzJWdUtMSkVfa1A1RmpqdG53",
+      "source": "Urban Acres",
+      "publishedAt": 1798876257000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799005857000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JN0JOQUVjNUp4NFJGS0JqQUxhWVYzOVJYRUNkdk55LVhTd3JIUTl0d2dwYlotcEFYNGJETlVUbjNrNmVwRTlGYnJOMWp2VUFMcGM0em9VdjlHcW9BYkFDWUpZclR5LUljSzJWdUtMSkVfa1A1RmpqdG53",
+          "title": "Chennai Flight Cancellations: 14 Services Hit by Tensions",
+          "source": "Urban Acres",
+          "publishedAt": 1798876257000
+        }
+      ],
+      "lineageIds": [
+        "civic-c0ad29739039e10608faed99"
+      ]
+    },
+    {
+      "id": "civic-62057a77e37728e39d7249ec",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai’s evening Dubai flight cancelled amid curbs",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFVkRlhHNlZaTm5raGt3SXZkQm5DQ2JIY0tLcl9aWUViNzBUamN4UGlTZUNYZEdaeDF5bV82RkVvdnBhUjE4ZU5oRWptVHV2VExIUzNvbGFHemE4M2ZRWVN0aXdpSmxVakJydzBaUmFTU3hqeHFTNDN0NjhNUE9rbDBpcTMyb1ctelV2dDV5OXI",
+      "source": "News Today",
+      "publishedAt": 1798878736000,
+      "firstSeenAt": 1798885172998,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799008336000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFVkRlhHNlZaTm5raGt3SXZkQm5DQ2JIY0tLcl9aWUViNzBUamN4UGlTZUNYZEdaeDF5bV82RkVvdnBhUjE4ZU5oRWptVHV2VExIUzNvbGFHemE4M2ZRWVN0aXdpSmxVakJydzBaUmFTU3hqeHFTNDN0NjhNUE9rbDBpcTMyb1ctelV2dDV5OXI",
+          "title": "Chennai’s evening Dubai flight cancelled amid curbs",
+          "source": "News Today",
+          "publishedAt": 1798878736000
+        }
+      ],
+      "lineageIds": [
+        "civic-62057a77e37728e39d7249ec"
+      ]
+    },
+    {
+      "id": "civic-3edf2554298b175f7a538be4",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Airport News: 14 Flights Cancelled Amid Rising West Asia Tensions",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Ftc0VaeGMtcUhoanhZcEJTN0cta0R5akZ5QkFwSkxWR2lhU1plRV9pRi1Rb3A0MHRyRG10dFVwZnE3YUpKOE9xN05xSkp2S2ZmVFNDVGRzZGdzcElXUUd5TkNSQU1NTnctY2lnVGV5UUxCNmdsRkFmbEFBMjFORzNSay1SVExXNkFITjBSU0JseFpkRldyTmJWMUdLWEU",
+      "source": "Aviation Jeta",
+      "publishedAt": 1798887927000,
+      "firstSeenAt": 1798896746460,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799017527000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Ftc0VaeGMtcUhoanhZcEJTN0cta0R5akZ5QkFwSkxWR2lhU1plRV9pRi1Rb3A0MHRyRG10dFVwZnE3YUpKOE9xN05xSkp2S2ZmVFNDVGRzZGdzcElXUUd5TkNSQU1NTnctY2lnVGV5UUxCNmdsRkFmbEFBMjFORzNSay1SVExXNkFITjBSU0JseFpkRldyTmJWMUdLWEU",
+          "title": "Chennai Airport News: 14 Flights Cancelled Amid Rising West Asia Tensions",
+          "source": "Aviation Jeta",
+          "publishedAt": 1798887927000
+        }
+      ],
+      "lineageIds": [
+        "civic-3edf2554298b175f7a538be4"
+      ]
+    },
+    {
+      "id": "civic-207729cf1fd9f32219240087",
+      "city": "Chennai",
+      "cityId": "chennai",
+      "timezone": "Asia/Kolkata",
+      "kind": "transport",
+      "status": "notice",
+      "sourceOccurrenceId": null,
+      "title": "Chennai Airport: 14 Flights Cancelled Due to West Asia War Tensions, Passengers Stranded",
+      "description": "Chennai Airport: 14 Flights Cancelled Due to West Asia War Tensions, Passengers Stranded",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02Xzgxbk9wSF8zTGlYVm5pTVFBY0lBS3hLSnFsbHlOOGNDeXBiY3NVRkExQVRYa3gxdE9mUGZkSk1GYm9QNnA1Vjd1dDV4UHhwYnlKV0ZubFAyTTBpdFlHTXZTRGo0b1RZYjRZa1hfYw",
+      "source": "LiveChennai",
+      "publishedAt": 1798892003000,
+      "firstSeenAt": 1798896603331,
+      "lastSeenAt": 1798909592790,
+      "areas": [
+        "Chennai"
+      ],
+      "impactWindows": [],
+      "scheduleSource": null,
+      "partialTiming": [],
+      "relatedEventId": null,
+      "relatedEventStartAt": null,
+      "expiresAt": 1799021603000,
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://www.livechennai.com/detailnews.asp?newsid=86120",
+          "title": "Chennai Airport: 14 Flights Cancelled Due to West Asia War Tensions, Passengers Stranded",
+          "source": "LiveChennai",
+          "publishedAt": 1798850220000
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02Xzgxbk9wSF8zTGlYVm5pTVFBY0lBS3hLSnFsbHlOOGNDeXBiY3NVRkExQVRYa3gxdE9mUGZkSk1GYm9QNnA1Vjd1dDV4UHhwYnlKV0ZubFAyTTBpdFlHTXZTRGo0b1RZYjRZa1hfYw",
+          "title": "Chennai Airport: 14 Flights Cancelled Due to West Asia War Tensions, Passengers Stranded",
+          "source": "LiveChennai",
+          "publishedAt": 1798892003000
+        }
+      ],
+      "lineageIds": [
+        "civic-207729cf1fd9f32219240087",
+        "civic-867998e1ed2a8af6fc08830f"
+      ]
+    }
+  ],
+  "plannerUpdates": [
+    {
+      "id": "civic-d21ef6d87dca50c1f155764c",
+      "cityId": "chennai",
+      "title": "Chennai Metro’s Parandur extension deferred; Centre releases ₹17,846 crore for Phase-II",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObVBWZjY5WExTVWhfM0xDU3hlRW5jLVBNVmpkSUdnYk1CcWVjeEdZeXY0aGxhaWw1aE9iY05GbTFSaE9qWG9LY0RwVFpaTWR4QVIzMWlIMWRyeEp2QXRQbjFtVy1WT1NTQWhKVWtjUlZSanhHUzgzNG56OVg3S1psekZMTTI3WE84aWV6emlVcUU2TjhuZFJkNXpmeS1Xa3JfM2RNS09XX3hLN3hqUWs5SnV5b1VXLWZobWtEcTZGMktzVG5Xc1B2US1LQ3FPMXZiUEdMcjcxaFRSM28tRXZSaU5YQURRUVAxUTZUZ1NXMlVzbDd5Q1c3S2dBWdIBggJBVV95cUxNWWszbmMxb1c5dHRZcTlUbmtVdk9wT1QxalZwUklobFRLNTc1ODl4T1BTLS1kSFBYV1RaakZGU25lT3dJMU4yeEVfa0pMVFV0anhnemRHNkd4WnVZTVd1bUh3MWtTZEhDYW5FNVBrdkNNQ2I0Qk03cjFxOWUxM1phRmppZ3FwVVZlU2tQemNVamdzdDU5bWhIVjAxMGRwbmgzRTFrN01IV3RIVGRMaFhWNUYtSGV6Q09Qc25vMVlDaUtsei1TR1l1SmV6U3l2cVVoVlllYTJkLThtNUtPMGp6Z29xTXVqa0NtREJLejZYQXF4cEFvcnU5NEFmM0hDTDUtQ2c",
+      "source": "BusinessLine",
+      "lineageIds": [
+        "civic-d21ef6d87dca50c1f155764c"
+      ],
+      "updatedAt": 1798525122000,
+      "updateKind": "postponed",
+      "timezone": "Asia/Kolkata",
+      "impactWindows": []
+    }
+  ],
+  "observations": {
+    "https://chennaimetrorail.org/wp-content/uploads/2023/11/Line-Map.pdf|Line Map": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2024/06/Phase-1-With-Extension-Map-new.pdf|Phase I Route Map": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2026/11/Phase-I-II-Updated-Map_Name-change-28.07.2026.pdf|Phase II Route Map": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2023/11/NOC-policy-guidelines.pdf|NOC Policy": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2026/10/Parking-Facility-at-Stations.pdf|Parking Facility at Stations": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2026/10/Parking-Tariff.pdf|Parking Tariff": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2023/11/Cycle-Pamplet.pdf|Bicycle Facilities": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2023/12/CMRL-Brochrue.pdf|Brochure": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2026/10/GESI-Newsletter-Issue-01-1.pdf|Newsletter Issue 01": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2023/12/fraud_prevention.pdf|Fraud Prevention Policy": {
+      "firstSeenAt": 1796408336142,
+      "lastSeenAt": 1798904164866
+    },
+    "https://chennaimetrorail.org/wp-content/uploads/2026/12/Media-wise-Ridership-details_April_2023-to-November_2026.pdf|Monthly Ridership": {
+      "firstSeenAt": 1797349627233,
+      "lastSeenAt": 1798904164866
+    }
+  },
+  "retired": {
+    "resolved:civic-d21ef6d87dca50c1f155764c": 1798525122000
+  },
+  "sourceStatus": {
+    "toi": {
+      "state": "available",
+      "documents": 20,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "toi",
+      "refreshMinutes": 60,
+      "nextExpectedAt": 1798911474967
+    },
+    "cmrl": {
+      "state": "available",
+      "documents": 12,
+      "checkedAt": 1798904164866,
+      "lastSuccessAt": 1798904164866,
+      "failures": 0,
+      "name": "cmrl",
+      "refreshMinutes": 120,
+      "nextExpectedAt": 1798911364866,
+      "message": "page.goto: Timeout 18000ms exceeded.\nCall log:\n  - navigating to \"https://chennaimetrorail.org/press-release/\", waiting until \"domcontentloaded\"\n"
+    },
+    "chennai-police": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798904164866,
+      "lastSuccessAt": 1798904164866,
+      "failures": 0,
+      "message": "browser response too large",
+      "name": "chennai-police",
+      "refreshMinutes": 120,
+      "nextExpectedAt": 1798911364866
+    },
+    "tneb-shutdowns": {
+      "state": "unavailable",
+      "documents": 0,
+      "checkedAt": 1798904164866,
+      "lastSuccessAt": 1796408336142,
+      "failures": 137,
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)>",
+      "name": "tneb-shutdowns",
+      "refreshMinutes": 30,
+      "nextExpectedAt": 1798911364866
+    },
+    "imd-nowcast": {
+      "state": "unavailable",
+      "documents": 0,
+      "checkedAt": 1798904164866,
+      "lastSuccessAt": 1797816826047,
+      "failures": 89,
+      "name": "imd-nowcast",
+      "refreshMinutes": 30,
+      "message": "<urlopen error timed out>",
+      "nextExpectedAt": 1798911364866
+    },
+    "cmrl-road-diversions": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798904164866,
+      "lastSuccessAt": 1798904164866,
+      "failures": 0,
+      "name": "cmrl-road-diversions",
+      "refreshMinutes": 120,
+      "nextExpectedAt": 1798911364866,
+      "message": "page.goto: Timeout 18000ms exceeded.\nCall log:\n  - navigating to \"https://chennaimetrorail.org/road-diversion/\", waiting until \"domcontentloaded\"\n"
+    },
+    "livechennai-power": {
+      "state": "available",
+      "documents": 12,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "LiveChennai",
+      "refreshMinutes": 60,
+      "nextExpectedAt": 1798911474967,
+      "message": "page.goto: Timeout 18000ms exceeded.\nCall log:\n  - navigating to \"https://www.livechennai.com/powercut_schedule.asp?page=1\", waiting until \"domcontentloaded\"\n"
+    },
+    "maalai-tamilnadu": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "Maalai Malar",
+      "refreshMinutes": 60,
+      "nextExpectedAt": 1798911474967
+    },
+    "spirit-power": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "Spirit of Chennai",
+      "refreshMinutes": 60,
+      "nextExpectedAt": 1798911474967
+    },
+    "oneindia-power": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "Oneindia",
+      "refreshMinutes": 60,
+      "nextExpectedAt": 1798911474967
+    },
+    "discovery-en-0": {
+      "state": "available",
+      "documents": 51,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-en-0",
+      "message": "HTTP 429",
+      "nextExpectedAt": 1798911474967
+    },
+    "discovery-en-1": {
+      "state": "available",
+      "documents": 27,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-en-1",
+      "message": "HTTP 503",
+      "nextExpectedAt": 1798911474967
+    },
+    "discovery-en-2": {
+      "state": "empty",
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-en-2",
+      "nextExpectedAt": 1798911474967,
+      "message": "HTTP 503"
+    },
+    "discovery-en-3": {
+      "state": "available",
+      "documents": 7,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-en-3",
+      "message": "HTTP 503",
+      "nextExpectedAt": 1798911474967
+    },
+    "discovery-ta-0": {
+      "state": "available",
+      "documents": 54,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-ta-0",
+      "nextExpectedAt": 1798911474967,
+      "message": "HTTP 503"
+    },
+    "discovery-ta-1": {
+      "state": "available",
+      "documents": 18,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-ta-1",
+      "nextExpectedAt": 1798911474967,
+      "message": "HTTP 429"
+    },
+    "discovery-ta-2": {
+      "state": "available",
+      "documents": 8,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "name": "discovery-ta-2",
+      "nextExpectedAt": 1798911474967,
+      "message": "HTTP 503"
+    },
+    "event-c8d6732b6992": {
+      "state": "available",
+      "name": "event-c8d6732b6992",
+      "refreshMinutes": 30,
+      "documents": 6,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "nextExpectedAt": 1798909674967
+    },
+    "event-bf00971b1f4e": {
+      "state": "empty",
+      "name": "event-bf00971b1f4e",
+      "refreshMinutes": 30,
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "nextExpectedAt": 1798909674967
+    },
+    "event-0a482738aa48": {
+      "state": "available",
+      "name": "event-0a482738aa48",
+      "refreshMinutes": 30,
+      "documents": 1,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "nextExpectedAt": 1798909674967,
+      "message": "HTTP 503"
+    },
+    "event-beb356fc7769": {
+      "state": "empty",
+      "name": "event-beb356fc7769",
+      "refreshMinutes": 30,
+      "documents": 0,
+      "checkedAt": 1798907874967,
+      "lastSuccessAt": 1798907874967,
+      "failures": 0,
+      "nextExpectedAt": 1798909674967,
+      "message": "HTTP 503"
+    }
+  }
+}

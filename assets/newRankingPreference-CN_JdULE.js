@@ -1,0 +1,1 @@
+const r="newsapp.main.newRanking";function a(t=()=>globalThis.localStorage){let e=!1;try{e=t()?.getItem(r)==="on"}catch{}const o=new Set;return{get:()=>e,subscribe(n){return o.add(n),()=>o.delete(n)},set(n){if(!!n!==e){e=!!n;try{e?t()?.setItem(r,"on"):t()?.removeItem(r)}catch{}for(const s of o)s()}}}}const c=a();export{c as n};

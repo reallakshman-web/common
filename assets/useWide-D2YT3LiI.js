@@ -1,0 +1,1 @@
+import{a as r}from"./vendor-react-CFl97r0i.js";const n=()=>typeof window>"u"?null:window.matchMedia?.("(min-width: 900px)"),s=e=>{const t=n();return t?.addEventListener?.("change",e),()=>t?.removeEventListener?.("change",e)},a=()=>r.useSyncExternalStore(s,()=>n()?.matches??!0,()=>!0);export{a as u};

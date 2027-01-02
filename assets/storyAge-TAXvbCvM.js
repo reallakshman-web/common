@@ -1,0 +1,1 @@
+function o(t,n=Date.now()){const r=Math.max(0,Math.round((n-Number(t))/6e4));return Number(t)?r<60?r<2?"Just now":`${r}m ago`:r<2880?`${Math.round(r/60)}h ago`:`${Math.round(r/1440)}d ago`:""}export{o as s};

@@ -1,0 +1,167 @@
+{
+  "angleHintCoverage": 1.0,
+  "collectorVersion": "insight-collector-json-v5",
+  "contentHash": "1f7c63048ea35d75",
+  "errors": [],
+  "eventSketchCount": 12,
+  "fetchedAt": 1798907239733,
+  "generatedAt": 1798907389180,
+  "multiAngleEventSketchCount": 10,
+  "multiSourceEventSketchCount": 11,
+  "nonBaseAngleStoryCount": 675,
+  "richnessSummary": {
+    "eventSketchCount": 12,
+    "hasClusterablePool": true,
+    "multiAngleSketchCount": 10,
+    "multiSourceSketchCount": 11,
+    "storyCount": 1000
+  },
+  "schemaVersion": 3,
+  "slotHealth": {
+    "minus12h": {
+      "fetchedAt": 1798897210415,
+      "linkedStories": 306,
+      "qualityStoryCount": 306,
+      "sourceGroupCount": 8,
+      "storyIds": 306,
+      "thin": false
+    },
+    "minus24h": {
+      "fetchedAt": 1798907239733,
+      "linkedStories": 115,
+      "qualityStoryCount": 115,
+      "sourceGroupCount": 4,
+      "storyIds": 115,
+      "thin": false
+    },
+    "minus4h": {
+      "fetchedAt": 1798907239733,
+      "linkedStories": 422,
+      "qualityStoryCount": 422,
+      "sourceGroupCount": 4,
+      "storyIds": 422,
+      "thin": false
+    },
+    "now": {
+      "fetchedAt": 1798907239733,
+      "linkedStories": 466,
+      "qualityStoryCount": 466,
+      "sourceGroupCount": 5,
+      "storyIds": 466,
+      "thin": false
+    }
+  },
+  "sourceGroupCount": 15,
+  "status": "WARN",
+  "storyCount": 1000,
+  "thresholds": {
+    "minAngleHintCoverage": 0.35,
+    "minEventSketches": 3,
+    "minMultiSourceEventSketches": 2,
+    "minNonBaseAngleStories": 6,
+    "minSourceGroups": 5,
+    "minTotalStories": 24,
+    "minUsable36hStories": 18
+  },
+  "topAngles": [
+    {
+      "angle": "base_report",
+      "count": 325
+    },
+    {
+      "angle": "official_response",
+      "count": 244
+    },
+    {
+      "angle": "fact_update",
+      "count": 160
+    },
+    {
+      "angle": "regional_followup",
+      "count": 114
+    },
+    {
+      "angle": "market_reaction",
+      "count": 61
+    },
+    {
+      "angle": "investigative_detail",
+      "count": 35
+    },
+    {
+      "angle": "reaction_public",
+      "count": 25
+    },
+    {
+      "angle": "expert_analysis",
+      "count": 19
+    },
+    {
+      "angle": "background_context",
+      "count": 8
+    },
+    {
+      "angle": "correction",
+      "count": 6
+    },
+    {
+      "angle": "opinion_editorial",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "count": 268,
+      "sourceGroup": "the_hindu"
+    },
+    {
+      "count": 127,
+      "sourceGroup": "ndtv"
+    },
+    {
+      "count": 92,
+      "sourceGroup": "google_news"
+    },
+    {
+      "count": 86,
+      "sourceGroup": "times_of_india"
+    },
+    {
+      "count": 86,
+      "sourceGroup": "hindustan_times"
+    },
+    {
+      "count": 86,
+      "sourceGroup": "al_jazeera"
+    },
+    {
+      "count": 49,
+      "sourceGroup": "business_line"
+    },
+    {
+      "count": 43,
+      "sourceGroup": "mint"
+    },
+    {
+      "count": 39,
+      "sourceGroup": "economic_times"
+    },
+    {
+      "count": 36,
+      "sourceGroup": "bbc"
+    },
+    {
+      "count": 31,
+      "sourceGroup": "gadgets360"
+    },
+    {
+      "count": 20,
+      "sourceGroup": "espn"
+    }
+  ],
+  "usable36hStoryCount": 800,
+  "warnings": [
+    "feed 'indian_express' has returned zero items for 6 consecutive runs",
+    "feed 'dw' has returned zero items for 105 consecutive runs (last zero at 1798885031527)"
+  ]
+}

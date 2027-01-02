@@ -1,0 +1,1 @@
+import{a as e}from"./vendor-react-CFl97r0i.js";import{C as o}from"./index-CMvQBU33.js";function s(t){return{showStaticHostBadge:!!t?.isStaticHost,staticHostBadgeTitle:"Static-host mode: snapshot/cache-first behavior is active.",staticHostBadgeLabel:"Static-host mode",staticHostBadgeIcon:"📦"}}function r(){const t=e.useMemo(()=>o(),[]);return e.useMemo(()=>s(t),[t])}export{r as u};

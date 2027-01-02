@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "travel-source-policy-index",
+  "description": "Source policy seed for four city-specific Travel Local prefetch feeds; headlines are accepted only with authentic city evidence and publication date within 36h.",
+  "locations": [
+    {
+      "key": "colombo",
+      "display": "Colombo",
+      "countryCode": "LK",
+      "countryLabel": "Sri Lanka",
+      "acceptedAliases": [
+        "colombo",
+        "columbo",
+        "sri lanka",
+        "srilanka",
+        "ceylon"
+      ],
+      "edition": {
+        "country": "LK",
+        "lang": "en",
+        "timeRange": "2d"
+      },
+      "queries": [
+        "Colombo news",
+        "Colombo local news",
+        "Sri Lanka breaking news",
+        "Colombo travel advisory",
+        "Colombo airport",
+        "Colombo weather alert",
+        "Sri Lanka tourism",
+        "Sri Lanka transport"
+      ]
+    },
+    {
+      "key": "muscat",
+      "display": "Muscat",
+      "countryCode": "OM",
+      "countryLabel": "Oman",
+      "acceptedAliases": [
+        "muscat",
+        "masqat",
+        "oman"
+      ],
+      "edition": {
+        "country": "OM",
+        "lang": "en",
+        "timeRange": "2d"
+      },
+      "queries": [
+        "Muscat news",
+        "Muscat local news",
+        "Oman breaking news",
+        "Muscat travel advisory",
+        "Muscat airport"
+      ]
+    },
+    {
+      "key": "chennai",
+      "display": "Chennai",
+      "countryCode": "IN",
+      "countryLabel": "India",
+      "acceptedAliases": [
+        "chennai",
+        "madras",
+        "tamil nadu"
+      ],
+      "edition": {
+        "country": "IN",
+        "lang": "en",
+        "timeRange": "2d"
+      },
+      "queries": [
+        "Chennai news",
+        "Chennai local news",
+        "Tamil Nadu breaking news",
+        "Chennai travel advisory"
+      ]
+    },
+    {
+      "key": "trichy",
+      "display": "Trichy",
+      "countryCode": "IN",
+      "countryLabel": "India",
+      "acceptedAliases": [
+        "trichy",
+        "tiruchirappalli",
+        "tiruchirapalli",
+        "tiruchi"
+      ],
+      "edition": {
+        "country": "IN",
+        "lang": "en",
+        "timeRange": "2d"
+      },
+      "queries": [
+        "Trichy news",
+        "Trichy local news",
+        "Tiruchi news",
+        "Tiruchirappalli news",
+        "Trichy travel advisory"
+      ]
+    }
+  ]
+}
